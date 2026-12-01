@@ -35,6 +35,7 @@
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
 | [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI. Parses common log formats and flags error-rate spikes per error type; CLI output and tail mode are next. |
+| [playwright-qa-demo](https://github.com/dkupratis-debug/playwright-qa-demo) | pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI. |
 
 <p align="center">
   <a href="https://github.com/dkupratis-debug/support-qa-toolkit">
@@ -65,7 +66,8 @@
 
 <p align="center">
   Currently learning<br />
-  <img src="https://img.shields.io/badge/learning-Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo"><img src="https://img.shields.io/badge/learning-Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" /></a><br />
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo">playwright-qa-demo</a>: pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI.
 </p>
 
 <details>
