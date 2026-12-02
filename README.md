@@ -24,7 +24,7 @@
 - **Consulting & teaching:** IT consulting through CR8Haven LLC; taught at Cybrary.
 
 <p align="center">
-  <strong>Now building:</strong> <a href="https://github.com/dkupratis-debug/log-watcher">log-watcher</a>, a log-watching CLI. Parses common log formats and flags error-rate spikes per error type; CLI output and tail mode are next.
+  <strong>Now building:</strong> <a href="https://github.com/dkupratis-debug/log-watcher">log-watcher</a>, a log-watching CLI (v1.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file.
 </p>
 
 <h2 align="center">Featured work</h2>
@@ -34,7 +34,7 @@
 | [support-qa-toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | `sqt ticket2bug` and `sqt triage`. Stdlib only at runtime. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
-| [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI. Parses common log formats and flags error-rate spikes per error type; CLI output and tail mode are next. |
+| [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (v1.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
 | [playwright-qa-demo](https://github.com/dkupratis-debug/playwright-qa-demo) | pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI. |
 
 <p align="center">
