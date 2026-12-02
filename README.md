@@ -18,6 +18,7 @@
 
 <h2 align="center">What I do</h2>
 
+- **Customer support (current):** Customer support at SoundTraxx; handle 100+ customer emails and tickets a week (DCC decoder setup, CV programming, install troubleshooting, repairs and returns), and built reply templates, KB docs, a QA test setup, and support automation scripts.
 - **Support engineering:** Senior Support Consultant / Support Engineer at SAP; I take customer issues from first report to root cause.
 - **Systems & cloud:** Cloud System Engineer at Medidata.
 - **ERP & automation:** NetSuite Lead at Open Society Foundations; SuiteScript and integrations.
