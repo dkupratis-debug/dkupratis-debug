@@ -19,10 +19,10 @@
 <h2 align="center">What I do</h2>
 
 - **Customer support (current):** Customer support at SoundTraxx; handle 100+ customer emails and tickets a week (DCC decoder setup, CV programming, install troubleshooting, repairs and returns), and built reply templates, KB docs, a QA test setup, and support automation scripts.
-- **Support engineering:** Senior Support Consultant / Support Engineer at SAP; I take customer issues from first report to root cause.
-- **Systems & cloud:** Cloud System Engineer at Medidata.
-- **ERP & automation:** NetSuite Lead at Open Society Foundations; SuiteScript and integrations.
-- **Consulting & teaching:** IT consulting through CR8Haven LLC; taught at Cybrary.
+- **Support engineering:** Senior Support Consultant / Support Engineer at SAP (Active Global Support); resolved 50–100 cases a month across SAP ERP (ECC), BusinessObjects, and Basis, with escalations and root-cause work alongside dev teams.
+- **Systems & cloud:** Cloud System Engineer at Medidata; AWS, Windows Server, and VMware with monitoring, on-call incident response, migrations, and automation scripts.
+- **ERP & automation:** NetSuite Lead at Open Society Foundations for 200+ users; SuiteScript, integrations, workflows and approvals, and reporting.
+- **Consulting & teaching:** Founder of CR8Haven LLC, IT consulting since 2017 (support, Microsoft 365 and Google Workspace, security hardening); taught ethical hacking and cybersecurity at Cybrary.
 
 <p align="center">
   <strong>Now building:</strong> <a href="https://github.com/dkupratis-debug/log-watcher">log-watcher</a>, a log-watching CLI (v1.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file.
