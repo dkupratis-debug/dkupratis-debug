@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  Older work: <a href="https://github.com/DavidKupratis">github.com/DavidKupratis</a>
+</p>
+
+<p align="center">
   Support engineer who turns messy tickets and logs into clear bug reports, tests, and fixes.<br />
   <strong>Open to support engineering, QA, tooling, and automation roles.</strong><br />
   About 22 years in IT, with an MBA.
@@ -28,10 +32,30 @@
   <strong>Now building:</strong> <a href="https://github.com/dkupratis-debug/log-watcher">log-watcher</a>, a log-watching CLI (v1.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file.
 </p>
 
+<h2 align="center">Featured project</h2>
+
+<p align="center">
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service"><strong>ticket-triage-service</strong></a><br />
+  Support ticket triage API and web app: FastAPI, SQLAlchemy/Alembic, PostgreSQL, JWT roles (agent/admin), React + TypeScript UI, Docker, GitHub Actions CI; deployed on Render + Neon + GitHub Pages.<br />
+  <a href="https://dkupratis-debug.github.io/ticket-triage-service/">Live demo</a>
+  ·
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service">Code</a>
+  ·
+  <a href="https://ticket-triage-service-9me2.onrender.com/docs">API docs</a><br />
+  Demo login is in the <a href="https://github.com/dkupratis-debug/ticket-triage-service#try-it-live">project README</a>.
+</p>
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/ticket-triage-service/">
+    <img src="https://raw.githubusercontent.com/dkupratis-debug/ticket-triage-service/main/docs/screenshots/ticket-list.png" alt="Ticket list with status, category, and priority" width="720" />
+  </a>
+</p>
+
 <h2 align="center">Featured work</h2>
 
 | Project | What it does |
 | --- | --- |
+| [ticket-triage-service](https://github.com/dkupratis-debug/ticket-triage-service) | Support ticket triage API and web app. FastAPI, PostgreSQL, JWT roles (agent/admin), React + TypeScript UI. |
 | [support-qa-toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | `sqt ticket2bug` and `sqt triage`. Stdlib only at runtime. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
