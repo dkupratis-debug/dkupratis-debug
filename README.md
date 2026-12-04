@@ -16,8 +16,14 @@
 
 <p align="center">
   Support engineer who turns messy tickets and logs into clear bug reports, tests, and fixes.<br />
-  <strong>Open to support engineering, QA, tooling, and automation roles.</strong><br />
   About 22 years in IT, with an MBA.
+</p>
+
+<h2 align="center">What I'm looking for</h2>
+
+<p align="center">
+  Open to software engineering, support engineering, QA, tooling, and automation roles, plus freelance and contract IT support.<br />
+  Contact: <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
 <h2 align="center">What I do</h2>
@@ -29,7 +35,9 @@
 - **Consulting & teaching:** Founder of CR8Haven LLC, IT consulting since 2017 (support, Microsoft 365 and Google Workspace, security hardening); taught ethical hacking and cybersecurity at Cybrary.
 
 <p align="center">
-  <strong>Now building:</strong> <a href="https://github.com/dkupratis-debug/log-watcher">log-watcher</a>, a log-watching CLI (v1.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file.
+  <strong>Recent work:</strong> <a href="https://github.com/dkupratis-debug/ticket-triage-service">ticket-triage-service</a> is live.
+  <a href="https://github.com/dkupratis-debug/log-watcher/releases/tag/v1.0.0">log-watcher 1.0.0</a> is released.
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo">playwright-qa-demo</a> is a finished pytest + Playwright suite with GitHub Actions CI.
 </p>
 
 <h2 align="center">Featured project</h2>
@@ -59,10 +67,17 @@
 | [support-qa-toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | `sqt ticket2bug` and `sqt triage`. Stdlib only at runtime. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
-| [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (v1.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
+| [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
 | [playwright-qa-demo](https://github.com/dkupratis-debug/playwright-qa-demo) | pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI. |
 
 <p align="center">
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=dkupratis-debug&repo=ticket-triage-service&theme=tokyonight&hide_border=true" alt="ticket-triage-service" width="380" />
+  </a>
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=dkupratis-debug&repo=playwright-qa-demo&theme=tokyonight&hide_border=true" alt="playwright-qa-demo" width="380" />
+  </a>
+  <br />
   <a href="https://github.com/dkupratis-debug/support-qa-toolkit">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=dkupratis-debug&repo=support-qa-toolkit&theme=tokyonight&hide_border=true" alt="support-qa-toolkit" width="380" />
   </a>
@@ -81,36 +96,36 @@
 <h2 align="center">Skills</h2>
 
 <p align="center">
+  <strong>Languages</strong><br />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+<p align="center">
+  <strong>Frameworks &amp; data</strong><br />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/NetSuite%20%2F%20SuiteScript-1B4F72?style=for-the-badge" alt="NetSuite / SuiteScript" />
 </p>
 
 <p align="center">
-  Currently learning<br />
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo"><img src="https://img.shields.io/badge/learning-Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" /></a><br />
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo">playwright-qa-demo</a>: pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI.
+  <strong>Testing &amp; CI</strong><br />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-<details>
-<summary>GitHub stats</summary>
+<p align="center">
+  <strong>Platforms</strong><br />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+<h2 align="center">GitHub stats</h2>
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=dkupratis-debug&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&show=reviews,prs_merged,prs_merged_percentage&hide_rank=true" alt="GitHub stats for dkupratis-debug" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dkupratis-debug&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages for dkupratis-debug" height="165" />
 </p>
-
-</details>
-
-<details>
-<summary>Activity graph</summary>
-<br />
-
-<p align="center">
-  <img src="https://jeskei-readme-activity-graph.vercel.app/graph?username=dkupratis-debug&theme=tokyo-night&hide_border=true" alt="Contribution activity graph for dkupratis-debug" width="100%" />
-</p>
-
-</details>
