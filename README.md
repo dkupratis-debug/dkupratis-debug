@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:7aa2f7,100:bb9af7&section=header&text=David%20Kupratis&fontSize=48&fontColor=0d1117&fontAlignY=36&desc=Support%20engineer%20%C2%B7%20QA%20and%20automation&descSize=28&descAlignY=58" alt="David Kupratis — Support engineer · QA and automation" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:7aa2f7,100:bb9af7&section=header&text=David%20Kupratis&fontSize=48&fontColor=0d1117&fontAlignY=36&desc=Software%20engineer%20%C2%B7%20Support%2C%20QA%20and%20automation&descSize=28&descAlignY=58" alt="David Kupratis — Software engineer · Support, QA and automation" width="100%" />
 </p>
 
 <p align="center">
@@ -14,16 +14,17 @@
   Older work: <a href="https://github.com/DavidKupratis">github.com/DavidKupratis</a>
 </p>
 
+<p align="center"><a href="https://dkupratis-debug.github.io/">Website: dkupratis-debug.github.io</a> · <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a></p>
+
 <p align="center">
-  Support engineer who turns messy tickets and logs into clear bug reports, tests, and fixes.<br />
-  About 22 years in IT, with an MBA.
+  Software engineer (Python, TypeScript, APIs) with a support engineering background. I turn messy tickets and logs into clear bug reports, tests, and fixes. About 22 years in IT, with an MBA. Based in Durango, Colorado.
 </p>
 
 <h2 align="center">What I'm looking for</h2>
 
 <p align="center">
-  Open to software engineering, support engineering, QA, tooling, and automation roles, plus freelance and contract IT support.<br />
-  Contact: <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
+  Open to software engineering roles, plus support engineering, QA, tooling and automation, and IT support and security roles, and freelance and contract IT support.<br />
+  Contact: <a href="https://dkupratis-debug.github.io/">Website</a> · <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
 <h2 align="center">What I do</h2>
@@ -69,6 +70,7 @@
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
 | [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
 | [playwright-qa-demo](https://github.com/dkupratis-debug/playwright-qa-demo) | pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI. |
+| [status-monitor](https://github.com/dkupratis-debug/status-monitor) | Uptime monitor and public status page. FastAPI, PostgreSQL, React + TypeScript, [live page](https://dkupratis-debug.github.io/status-monitor/). |
 
 <p align="center">
   <a href="https://github.com/dkupratis-debug/ticket-triage-service">
