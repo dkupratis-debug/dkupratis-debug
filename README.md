@@ -21,9 +21,13 @@
     <td width="50%" valign="top">
       <h3>Ticket Triage Service</h3>
       <a href="https://dkupratis-debug.github.io/ticket-triage-service/"><img src="https://raw.githubusercontent.com/dkupratis-debug/ticket-triage-service/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/docs/screenshots/ticket-list.png" alt="Open the Ticket Triage demo, shown with status, category, and priority filters" width="400" /></a>
-      <p>Sign in as a demo agent and open a fictional ticket to see the suggested category, priority, and rule that matched.</p>
-      <p><a href="https://dkupratis-debug.github.io/ticket-triage-service/">Live demo</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service#try-it-live">Demo credentials</a> · <a href="https://dkupratis-debug.github.io/#case-ticket-triage">Case study</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service">Code</a></p>
-      <p><a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201">Regression test for preserving agent overrides</a></p>
+      <h4>From a support case to a regression test</h4>
+      <ol>
+        <li><strong>Report.</strong> A fictional missing-invoice ticket gets Billing and Urgent. <a href="https://dkupratis-debug.github.io/ticket-triage-service/">Try the demo</a>.</li>
+        <li><strong>Decision.</strong> An agent can correct both the category and the priority. <a href="https://dkupratis-debug.github.io/#case-ticket-triage">Read the case study</a>.</li>
+        <li><strong>Test.</strong> Save How-to and Low, rerun triage, and verify both corrections persist. <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201">Read the regression test</a>.</li>
+      </ol>
+      <p><a href="https://github.com/dkupratis-debug/ticket-triage-service#try-it-live">Demo credentials</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service">Code</a></p>
       <details>
         <summary>Watch the Ticket Triage replay (8 seconds)</summary>
         <p><img src="assets/ticket-override-replay.gif" alt="Fictional ticket replay. Rules suggest Billing and Urgent. The agent saves How-to and Low. Re-triage keeps both corrections." width="400" /></p>
@@ -58,6 +62,8 @@ These fictional examples show the findings each tool produces.
 
 | Project | What it does |
 | --- | --- |
+| [Invoice Reconciliation](https://github.com/dkupratis-debug/invoice-reconciliation) | Compare ledger and source invoice exports. Flags missing IDs, duplicates, and differences in currency or amount. |
+| [CI Regression Report](https://github.com/dkupratis-debug/ci-regression-report) | Compare CI snapshots by test ID. Surface regressions and missing coverage even when the totals match. |
 | [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) | Browser tests for sign-in, inventory, cart, and checkout. [All 12 passed in Chromium CI](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). |
 | [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | Turns sample support tickets into structured bug reports and explains which severity rule matched. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
