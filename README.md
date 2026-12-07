@@ -36,6 +36,14 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 </details>
 
+## Defensive security projects
+
+- **Public Release Check** reviews support samples for potential disclosures and reports the rule and location with matched text omitted.
+- **Restore Drill** compares restored files with a SHA-256 manifest and reports changes, missing files, and unexpected additions.
+- **Access Review Diff** compares approved and current grants and highlights unexpected privileged access for review.
+
+[See a sample security report](https://dkupratis-debug.github.io/#public-release-check)
+
 ## More projects
 
 | Project | What it does |
@@ -58,7 +66,9 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 **Tools:** Python, TypeScript, FastAPI, Flask, PostgreSQL, Docker, GitHub Actions, React, and Linux.
 
-[Older projects and contributions](https://github.com/DavidKupratis)
+## Earlier work
+
+[November portfolio build log](https://dave-github-portfolio.deed.page/)
 
 <details>
 <summary>GitHub activity</summary>
