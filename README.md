@@ -2,9 +2,9 @@
 
 **Software engineering · Support engineering · QA automation**
 
-I build Python and TypeScript tools for support teams. My recent projects cover ticket triage, service monitoring, and browser test automation. I bring about 22 years in IT and an MBA.
+I build Python and TypeScript tools for support teams. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
 
-Based in Durango, Colorado. I’m open to software engineering, support engineering, QA, and automation roles, as well as IT support, security, and contract work.
+Based in Durango, Colorado. I’m open to software engineering, support engineering, QA, automation, IT support, and security roles, including contract work.
 
 **[Portfolio and live demos](https://dkupratis-debug.github.io/)** · [LinkedIn](https://www.linkedin.com/in/davidkupratis)
 
@@ -12,9 +12,9 @@ Based in Durango, Colorado. I’m open to software engineering, support engineer
 
 ### Ticket Triage Service
 
-A support queue that suggests a category and priority, explains which rules matched, and keeps agent overrides when triage runs again.
+A support queue that suggests a category and priority and explains which rule matched. Sign in as the demo agent and open a fictional ticket to see the result. The case study shows how agent corrections survive another triage pass.
 
-[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
+[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo credentials](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
 
 [Regression test for preserving agent overrides](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
 
@@ -27,7 +27,7 @@ A support queue that suggests a category and priority, explains which rules matc
 
 ### Status Monitor
 
-Scheduled HTTP checks feed a public dashboard with recent results, uptime, and incidents. Each card shows when the last check ran.
+A public dashboard for scheduled HTTP checks. Compare 24-hour and 7-day uptime on a service card and see when the latest result was recorded.
 
 [View status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor)
 
@@ -47,13 +47,16 @@ These fictional examples show the findings each tool produces.
 - [Public Release Check](https://dkupratis-debug.github.io/#public-release-check) flags potential disclosures and reports the rule and location with matched text omitted.
 - [Restore Drill](https://dkupratis-debug.github.io/#restore-drill) compares restored files with a SHA-256 manifest and reports discrepancies.
 - [Access Review Diff](https://dkupratis-debug.github.io/#access-review-diff) compares approved and current grants and highlights unexpected privileges.
+- [Incident Timeline](https://dkupratis-debug.github.io/#incident-timeline) puts incident notes from different time zones in UTC order.
+- [Component Policy Review](https://dkupratis-debug.github.io/#component-policy-review) flags new components, version drift, and license mismatches in a dependency inventory.
+- [Log Share Export](https://dkupratis-debug.github.io/#log-share-export) summarizes HTTP results by hour while excluding individual request details.
 
 ## More projects
 
 | Project | What it does |
 | --- | --- |
 | [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) | Browser tests for sign-in, inventory, cart, and checkout. [All 12 passed in Chromium CI](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). |
-| [support-qa-toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | `sqt ticket2bug` and `sqt triage`. Stdlib only at runtime. |
+| [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | Turns sample support tickets into structured bug reports and explains which severity rule matched. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
 | [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
