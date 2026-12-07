@@ -1,8 +1,8 @@
 # David Kupratis
 
-**Support engineering · QA · Automation**
+**Software engineering · Support engineering · QA automation**
 
-I turn messy tickets and logs into clear bug reports, tests, and fixes. I build Python and TypeScript tools and bring about 22 years in IT and an MBA.
+I build Python and TypeScript tools for support teams. My recent projects cover ticket triage, service monitoring, and browser test automation. I bring about 22 years in IT and an MBA.
 
 Based in Durango, Colorado. I’m open to software engineering, support engineering, QA, and automation roles, as well as IT support, security, and contract work.
 
@@ -14,7 +14,9 @@ Based in Durango, Colorado. I’m open to software engineering, support engineer
 
 A support queue that suggests a category and priority, explains which rules matched, and keeps agent overrides when triage runs again.
 
-[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service) · [Override regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
+[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
+
+[Regression test for preserving agent overrides](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
 
 <details>
 <summary>Ticket Triage screenshot</summary>
@@ -27,7 +29,9 @@ A support queue that suggests a category and priority, explains which rules matc
 
 Scheduled HTTP checks feed a public dashboard with recent results, uptime, and incidents. Each card shows when the last check ran.
 
-[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
+[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor)
+
+[Frontend tests for check timestamps, empty history, and request failures](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
 
 <details>
 <summary>Status Monitor screenshot</summary>
@@ -38,11 +42,11 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 ## Defensive security projects
 
-- **Public Release Check** reviews support samples for potential disclosures and reports the rule and location with matched text omitted.
-- **Restore Drill** compares restored files with a SHA-256 manifest and reports changes, missing files, and unexpected additions.
-- **Access Review Diff** compares approved and current grants and highlights unexpected privileged access for review.
+These fictional examples show the findings each tool produces.
 
-[See a sample security report](https://dkupratis-debug.github.io/#public-release-check)
+- [Public Release Check](https://dkupratis-debug.github.io/#public-release-check) flags potential disclosures and reports the rule and location with matched text omitted.
+- [Restore Drill](https://dkupratis-debug.github.io/#restore-drill) compares restored files with a SHA-256 manifest and reports discrepancies.
+- [Access Review Diff](https://dkupratis-debug.github.io/#access-review-diff) compares approved and current grants and highlights unexpected privileges.
 
 ## More projects
 
@@ -53,8 +57,6 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
 | [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
-
-**Currently building:** [log-spike-action](https://github.com/dkupratis-debug/log-spike-action), a GitHub Action to flag error spikes in CI logs.
 
 ## Experience
 
@@ -68,17 +70,11 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 ## Earlier work
 
-[November portfolio build log](https://dave-github-portfolio.deed.page/)
+- [November portfolio build log](https://dave-github-portfolio.deed.page/)
+- [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action), a work in progress for flagging error spikes in CI logs.
 
 <details>
 <summary>GitHub activity</summary>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=dkupratis-debug&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&count_private=false" alt="GitHub stats for dkupratis-debug" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dkupratis-debug&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages for dkupratis-debug" height="165" />
-</p>
-
-### Contributions
 
 <p align="center">
   <picture>
