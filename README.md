@@ -1,44 +1,39 @@
-# David Kupratis
+<h1 align="center">
+  <img src="assets/profile-banner.webp" alt="David Kupratis — Software engineer · Support, QA and automation" width="854" />
+</h1>
 
-**Software engineering · Support engineering · QA automation**
+<p align="center">
+  I build Python and TypeScript tools for support teams. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
+</p>
 
-I build Python and TypeScript tools for support teams. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
+<p align="center">
+  Based in Durango, Colorado. Open to software engineering, support engineering, QA, automation, IT support, and security roles, including contract work.
+</p>
 
-Based in Durango, Colorado. I’m open to software engineering, support engineering, QA, automation, IT support, and security roles, including contract work.
+<p align="center">
+  <strong><a href="https://dkupratis-debug.github.io/">Portfolio and live demos</a></strong> · <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
+</p>
 
-**[Portfolio and live demos](https://dkupratis-debug.github.io/)** · [LinkedIn](https://www.linkedin.com/in/davidkupratis)
+<h2 align="center">Featured projects</h2>
 
-## Featured projects
-
-### Ticket Triage Service
-
-A support queue that suggests a category and priority and explains which rule matched. Sign in as the demo agent and open a fictional ticket to see the result. The case study shows how agent corrections survive another triage pass.
-
-[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo credentials](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
-
-[Regression test for preserving agent overrides](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
-
-<details>
-<summary>Ticket Triage screenshot</summary>
-
-<img src="https://raw.githubusercontent.com/dkupratis-debug/ticket-triage-service/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/docs/screenshots/ticket-list.png" alt="Ticket list with status, category, and priority" width="560" />
-
-</details>
-
-### Status Monitor
-
-A public dashboard for scheduled HTTP checks. Compare 24-hour and 7-day uptime on a service card and see when the latest result was recorded.
-
-[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor)
-
-[Frontend tests for check timestamps, empty history, and request failures](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
-
-<details>
-<summary>Status Monitor screenshot</summary>
-
-<img src="assets/status-monitor.png" alt="Public status page with monitor uptime" width="560" />
-
-</details>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Ticket Triage Service</h3>
+      <a href="https://dkupratis-debug.github.io/ticket-triage-service/"><img src="https://raw.githubusercontent.com/dkupratis-debug/ticket-triage-service/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/docs/screenshots/ticket-list.png" alt="Open the Ticket Triage demo, shown with status, category, and priority filters" width="400" /></a>
+      <p>Sign in as a demo agent and open a fictional ticket to see the suggested category, priority, and rule that matched.</p>
+      <p><a href="https://dkupratis-debug.github.io/ticket-triage-service/">Live demo</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service#try-it-live">Demo credentials</a> · <a href="https://dkupratis-debug.github.io/#case-ticket-triage">Case study</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service">Code</a></p>
+      <p><a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201">Regression test for preserving agent overrides</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Status Monitor</h3>
+      <a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Open the Status Monitor demo, shown with service uptime and recent checks" width="400" /></a>
+      <p>Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.</p>
+      <p><a href="https://dkupratis-debug.github.io/status-monitor/">Live status page</a> · <a href="https://dkupratis-debug.github.io/#case-status-monitor">Case study</a> · <a href="https://github.com/dkupratis-debug/status-monitor">Code</a></p>
+      <p><a href="https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197">Frontend tests for check times, empty history, and request failures</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Defensive security projects
 
