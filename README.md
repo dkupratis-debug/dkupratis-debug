@@ -14,7 +14,7 @@ Based in Durango, Colorado. I’m open to software engineering, support engineer
 
 A support queue that suggests a category and priority, explains which rules matched, and keeps agent overrides when triage runs again.
 
-[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service) · [Override regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
+[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service) · [Override regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
 
 <details>
 <summary>Ticket Triage screenshot</summary>
@@ -27,7 +27,7 @@ A support queue that suggests a category and priority, explains which rules matc
 
 Scheduled HTTP checks feed a public dashboard with recent results, uptime, and incidents. Each card shows when the last check ran.
 
-[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Code](https://github.com/dkupratis-debug/status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
+[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
 
 <details>
 <summary>Status Monitor screenshot</summary>
@@ -36,15 +36,23 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 </details>
 
+## Defensive security projects
+
+- **Public Release Check** reviews support samples for potential disclosures and reports the rule and location with matched text omitted.
+- **Restore Drill** compares restored files with a SHA-256 manifest and reports changes, missing files, and unexpected additions.
+- **Access Review Diff** compares approved and current grants and highlights unexpected privileged access for review.
+
+[See a sample security report](https://dkupratis-debug.github.io/#public-release-check)
+
 ## More projects
 
 | Project | What it does |
 | --- | --- |
+| [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) | Browser tests for sign-in, inventory, cart, and checkout. [All 12 passed in Chromium CI](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). |
 | [support-qa-toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | `sqt ticket2bug` and `sqt triage`. Stdlib only at runtime. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
 | [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
-| [playwright-qa-demo](https://github.com/dkupratis-debug/playwright-qa-demo) | pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI. |
 
 **Currently building:** [log-spike-action](https://github.com/dkupratis-debug/log-spike-action), a GitHub Action to flag error spikes in CI logs.
 
@@ -58,7 +66,9 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 **Tools:** Python, TypeScript, FastAPI, Flask, PostgreSQL, Docker, GitHub Actions, React, and Linux.
 
-[Older projects and contributions](https://github.com/DavidKupratis)
+## Earlier work
+
+[November portfolio build log](https://dave-github-portfolio.deed.page/)
 
 <details>
 <summary>GitHub activity</summary>
