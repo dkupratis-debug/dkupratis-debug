@@ -24,6 +24,10 @@
       <p>Sign in as a demo agent and open a fictional ticket to see the suggested category, priority, and rule that matched.</p>
       <p><a href="https://dkupratis-debug.github.io/ticket-triage-service/">Live demo</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service#try-it-live">Demo credentials</a> · <a href="https://dkupratis-debug.github.io/#case-ticket-triage">Case study</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service">Code</a></p>
       <p><a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201">Regression test for preserving agent overrides</a></p>
+      <details>
+        <summary>Watch the Ticket Triage replay (8 seconds)</summary>
+        <p><img src="assets/ticket-override-replay.gif" alt="Fictional ticket replay. Rules suggest Billing and Urgent. The agent saves How-to and Low. Re-triage keeps both corrections." width="400" /></p>
+      </details>
     </td>
     <td width="50%" valign="top">
       <h3>Status Monitor</h3>
@@ -31,6 +35,10 @@
       <p>Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.</p>
       <p><a href="https://dkupratis-debug.github.io/status-monitor/">Live status page</a> · <a href="https://dkupratis-debug.github.io/#case-status-monitor">Case study</a> · <a href="https://github.com/dkupratis-debug/status-monitor">Code</a></p>
       <p><a href="https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197">Frontend tests for check times, empty history, and request failures</a></p>
+      <details>
+        <summary>Watch the Status Monitor replay (8 seconds)</summary>
+        <p><img src="assets/status-monitor-replay.gif" alt="Fictional status page replay. Read the current health, compare 24-hour and 7-day uptime, and find the Last checked timestamp." width="400" /></p>
+      </details>
     </td>
   </tr>
 </table>
