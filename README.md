@@ -40,11 +40,11 @@ Scheduled HTTP checks feed a public dashboard with recent results, uptime, and i
 
 | Project | What it does |
 | --- | --- |
+| [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) | Browser tests for sign-in, inventory, cart, and checkout. [All 12 passed in Chromium CI](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). |
 | [support-qa-toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | `sqt ticket2bug` and `sqt triage`. Stdlib only at runtime. |
 | [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
 | [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
 | [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
-| [playwright-qa-demo](https://github.com/dkupratis-debug/playwright-qa-demo) | pytest + Playwright end-to-end tests for a demo storefront (login, cart, checkout) with page objects and GitHub Actions CI. |
 
 **Currently building:** [log-spike-action](https://github.com/dkupratis-debug/log-spike-action), a GitHub Action to flag error spikes in CI logs.
 
