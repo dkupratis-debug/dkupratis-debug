@@ -14,7 +14,7 @@ Based in Durango, Colorado. I’m open to software engineering, support engineer
 
 A support queue that suggests a category and priority, explains which rules matched, and keeps agent overrides when triage runs again.
 
-[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service) · [Override regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
+[Try the demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service) · [Override regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
 
 <details>
 <summary>Ticket Triage screenshot</summary>
@@ -27,7 +27,7 @@ A support queue that suggests a category and priority, explains which rules matc
 
 Scheduled HTTP checks feed a public dashboard with recent results, uptime, and incidents. Each card shows when the last check ran.
 
-[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Code](https://github.com/dkupratis-debug/status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
+[View status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
 
 <details>
 <summary>Status Monitor screenshot</summary>
