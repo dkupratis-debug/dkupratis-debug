@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="44" viewBox="0 0 520 44" role="img" aria-labelledby="title">
+  <title id="title">Python, TypeScript, APIs, and QA automation</title>
+  <style>
+    .panel { fill: #edf3fe; stroke: #c4d4ef; }
+    .label { fill: #203867; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #17243a; stroke: #344c71; }
+      .label { fill: #d8e6ff; }
+    }
+    @keyframes typing {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: typing 2.6s steps(42, end) both;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="typing-window">
+      <rect class="reveal" x="26" y="0" width="468" height="44" />
+    </clipPath>
+  </defs>
+  <rect class="panel" x="0.5" y="0.5" width="519" height="43" rx="9" />
+  <text class="label" x="26" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="600" clip-path="url(#typing-window)">Python · TypeScript · APIs · QA automation</text>
+</svg>
