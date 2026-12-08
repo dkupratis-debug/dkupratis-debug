@@ -3,6 +3,10 @@
 </h1>
 
 <p align="center">
+  <img src="assets/profile-typing.svg" alt="Python, TypeScript, APIs, and QA automation" width="520" />
+</p>
+
+<p align="center">
   I build Python and TypeScript applications for support teams, with a focus on APIs, testing, and automation. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
 </p>
 
@@ -51,7 +55,8 @@
   </tr>
 </table>
 
-## Defensive security projects
+<details>
+<summary><strong>Defensive security projects</strong></summary>
 
 These fictional examples show the findings each tool produces.
 
@@ -61,6 +66,7 @@ These fictional examples show the findings each tool produces.
 - [Incident Timeline](https://dkupratis-debug.github.io/#incident-timeline) puts incident notes from different time zones in UTC order.
 - [Component Policy Review](https://dkupratis-debug.github.io/#component-policy-review) flags new components, version drift, and license mismatches in a dependency inventory.
 - [Log Share Export](https://dkupratis-debug.github.io/#log-share-export) summarizes HTTP results by hour while excluding individual request details.
+</details>
 
 ## More projects
 
