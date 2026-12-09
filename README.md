@@ -1,9 +1,18 @@
-<h1 align="center">
+<h1 align="center"><samp>David Kupratis</samp></h1>
+
+<p align="center"><samp>Software Engineering · Support · QA Automation</samp></p>
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/"><img src="https://img.shields.io/badge/Portfolio-3E55A0?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/davidkupratis"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-header-motion.gif" />
-    <img src="assets/profile-header-still.webp" alt="David Kupratis — Software engineer · Support, QA and automation" width="854" />
+    <img src="assets/profile-header-still.webp" alt="Original pixel-art workstation with a support terminal running a fictional ticket check" width="854" />
   </picture>
-</h1>
+</p>
 
 <p align="center">
   I build Python and TypeScript applications for support teams, with a focus on APIs, testing, and automation. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
@@ -15,10 +24,6 @@
 
 <p align="center">
   <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try the Ticket Triage walkthrough</a></strong> · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong>
-</p>
-
-<p align="center">
-  <a href="https://dkupratis-debug.github.io/">Portfolio and case studies</a> · <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
 ## Featured projects
@@ -88,7 +93,27 @@ These fictional examples show the findings each tool produces.
 - **ERP & automation:** NetSuite Lead at Open Society Foundations for 200+ users; SuiteScript, integrations, workflows and approvals, and reporting.
 - **Consulting & teaching:** Founder of CR8Haven LLC, IT consulting since 2017 (support, Microsoft 365 and Google Workspace, security hardening); taught ethical hacking and cybersecurity at Cybrary.
 
-**Tools:** Python, TypeScript, FastAPI, Flask, PostgreSQL, Docker, GitHub Actions, React, and Linux.
+## Tech stack
+
+**Build**
+
+<img src="https://img.shields.io/badge/Python-28628F?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-235A97?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-1F536C?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/FastAPI-006A5E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-313857?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/PostgreSQL-2C567B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+
+**Test**
+
+<img src="https://img.shields.io/badge/pytest-3B5E79?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
+<img src="https://img.shields.io/badge/Playwright-38705B?style=for-the-badge&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
+
+**Deliver**
+
+<img src="https://img.shields.io/badge/Docker-145B96?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-43539B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Linux-6D5525?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
 
 ## Earlier work
 
