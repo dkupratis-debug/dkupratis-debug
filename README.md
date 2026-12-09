@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try the Ticket Triage walkthrough</a></strong> · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong>
+  <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try the Ticket Triage walkthrough</a></strong> · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong> · <strong><a href="./assets/david-kupratis-project-brief.pdf?raw=true">Download project brief (PDF)</a></strong>
 </p>
 
 <p align="center">
