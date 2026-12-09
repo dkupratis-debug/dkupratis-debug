@@ -1,9 +1,19 @@
-<h1 align="center">
-  <img src="assets/profile-banner.webp" alt="David Kupratis — Software engineer · Support, QA and automation" width="854" />
-</h1>
+<h1 align="center"><samp>David Kupratis</samp></h1>
+
+<p align="center"><samp>Software Engineering · Support · QA Automation</samp></p>
 
 <p align="center">
-  <img src="assets/profile-typing.svg" alt="Python, TypeScript, APIs, and QA automation" width="520" />
+  <a href="https://dkupratis-debug.github.io/"><img src="https://img.shields.io/badge/Portfolio-3E55A0?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/davidkupratis"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-header-motion.gif" />
+    <img src="assets/profile-header-still.webp" alt="Original pixel-art workstation running a fictional ticket check while a model railcar moves along the desk." width="854" />
+  </picture>
+  <br />
+  <sub><a href="./assets/profile-header-motion.gif?raw=true">Replay the workstation animation</a></sub>
 </p>
 
 <p align="center">
@@ -18,42 +28,39 @@
   <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try the Ticket Triage walkthrough</a></strong> · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong>
 </p>
 
-<p align="center">
-  <a href="https://dkupratis-debug.github.io/">Portfolio and case studies</a> · <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
-</p>
+## Featured projects
 
-<h2 align="center">Featured projects</h2>
+### Ticket Triage Service
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Ticket Triage Service</h3>
-      <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1"><img src="https://raw.githubusercontent.com/dkupratis-debug/ticket-triage-service/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/docs/screenshots/ticket-list.png" alt="Open the Ticket Triage walkthrough. The screenshot shows the ticket list with status, category, and priority filters." width="400" /></a>
-      <h4>From a support case to a regression test</h4>
-      <ol>
-        <li><strong>Report.</strong> A fictional missing-invoice ticket gets Billing and Urgent. <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Open the sample ticket</a> without signing in.</li>
-        <li><strong>Decision.</strong> An agent can correct both the category and the priority. <a href="https://dkupratis-debug.github.io/#case-ticket-triage">Read the case study</a>.</li>
-        <li><strong>Test.</strong> Save How-to and Low, rerun triage, and verify both corrections persist. <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201">Read the regression test</a>.</li>
-      </ol>
-      <p><a href="https://dkupratis-debug.github.io/ticket-triage-service/">Sign in to the live demo</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service#try-it-live">Demo credentials</a> · <a href="https://github.com/dkupratis-debug/ticket-triage-service">Code</a></p>
-      <details>
-        <summary>Watch the Ticket Triage replay (8 seconds)</summary>
-        <p><img src="assets/ticket-override-replay.gif" alt="Fictional ticket replay. Rules suggest Billing and Urgent. The agent saves How-to and Low. Re-triage keeps both corrections." width="400" /></p>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Status Monitor</h3>
-      <a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Open the Status Monitor demo, shown with service uptime and recent checks" width="400" /></a>
-      <p>Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.</p>
-      <p><a href="https://dkupratis-debug.github.io/status-monitor/">Live status page</a> · <a href="https://dkupratis-debug.github.io/#case-status-monitor">Case study</a> · <a href="https://github.com/dkupratis-debug/status-monitor">Code</a></p>
-      <p><a href="https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197">Frontend tests for check times, empty history, and request failures</a></p>
-      <details>
-        <summary>Watch the Status Monitor replay (8 seconds)</summary>
-        <p><img src="assets/status-monitor-replay.gif" alt="Fictional status page replay. Read the current health, compare 24-hour and 7-day uptime, and find the Last checked timestamp." width="400" /></p>
-      </details>
-    </td>
-  </tr>
-</table>
+<a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/ticket-triage-featured-replay.gif" />
+    <img src="assets/ticket-triage-featured-still.webp" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
+  </picture>
+</a>
+
+In the fictional missing-invoices case, the rules suggest **Billing** and **Urgent**. The agent sets **How-to** and **Low**, then reruns triage to confirm the correction holds.
+
+[Try the walkthrough without signing in](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Read the case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Read the regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
+
+[Sign in to the live demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo credentials](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
+
+### Status Monitor
+
+<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor demo showing service uptime and recent checks" width="660" /></a>
+
+Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.
+
+[Live status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor)
+
+[Frontend tests for check times, empty history, and request failures](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
+
+<details>
+<summary>Watch the Status Monitor replay (8 seconds)</summary>
+
+<img src="assets/status-monitor-replay.gif" alt="Fictional status page replay. Read the current health, compare 24-hour and 7-day uptime, and find the Last checked timestamp." width="660" />
+
+</details>
 
 <details>
 <summary><strong>Defensive security projects</strong></summary>
@@ -88,7 +95,27 @@ These fictional examples show the findings each tool produces.
 - **ERP & automation:** NetSuite Lead at Open Society Foundations for 200+ users; SuiteScript, integrations, workflows and approvals, and reporting.
 - **Consulting & teaching:** Founder of CR8Haven LLC, IT consulting since 2017 (support, Microsoft 365 and Google Workspace, security hardening); taught ethical hacking and cybersecurity at Cybrary.
 
-**Tools:** Python, TypeScript, FastAPI, Flask, PostgreSQL, Docker, GitHub Actions, React, and Linux.
+## Tech stack
+
+**Build**
+
+<img src="https://img.shields.io/badge/Python-28628F?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-235A97?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-1F536C?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/FastAPI-006A5E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-313857?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/PostgreSQL-2C567B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+
+**Test**
+
+<img src="https://img.shields.io/badge/pytest-3B5E79?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
+<img src="https://img.shields.io/badge/Playwright-38705B?style=for-the-badge&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
+
+**Deliver**
+
+<img src="https://img.shields.io/badge/Docker-145B96?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-43539B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Linux-6D5525?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
 
 ## Earlier work
 
