@@ -97,25 +97,28 @@ These fictional examples show the findings each tool produces.
 
 ## Tech stack
 
-**Build**
+<p>
+  <strong>Build</strong><br />
+  <img src="https://img.shields.io/badge/Python-28628F?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-235A97?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-1F536C?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-006A5E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-313857?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/PostgreSQL-2C567B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+</p>
 
-<img src="https://img.shields.io/badge/Python-28628F?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-235A97?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-1F536C?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/FastAPI-006A5E?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-313857?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-<img src="https://img.shields.io/badge/PostgreSQL-2C567B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+<p>
+  <strong>Test</strong><br />
+  <img src="https://img.shields.io/badge/pytest-3B5E79?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Playwright-38705B?style=for-the-badge&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
+</p>
 
-**Test**
-
-<img src="https://img.shields.io/badge/pytest-3B5E79?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
-<img src="https://img.shields.io/badge/Playwright-38705B?style=for-the-badge&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
-
-**Deliver**
-
-<img src="https://img.shields.io/badge/Docker-145B96?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-43539B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Linux-6D5525?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
+<p>
+  <strong>Deliver</strong><br />
+  <img src="https://img.shields.io/badge/Docker-145B96?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-43539B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-6D5525?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
+</p>
 
 ## Earlier work
 
