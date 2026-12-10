@@ -1,6 +1,14 @@
 <h1 align="center"><samp>David Kupratis</samp></h1>
 
-<p align="center"><samp>Software Engineering · Support · QA Automation</samp></p>
+<p align="center">
+  <strong>I build Python and TypeScript tools for support workflows, data reconciliation, and automated testing.</strong>
+</p>
+
+<p align="center">
+  <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try Ticket Triage</a></strong>
+  · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong>
+  · <strong><a href="./assets/david-kupratis-project-brief.pdf?raw=true">Download project brief (PDF)</a></strong>
+</p>
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/"><img src="https://img.shields.io/badge/Portfolio-3E55A0?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
@@ -9,28 +17,20 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-header-motion.gif" />
-    <img src="assets/profile-header-still.webp" alt="Original pixel-art workstation running a fictional ticket check while a model railcar moves along the desk." width="854" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
+    <img src="assets/durango-still.webp" alt="A golden 44-tonner model locomotive crosses a Colorado rail scene at dusk. The terminal types Load Ticket, Check Rules, and Review Saved as the track signal turns green." width="854" />
   </picture>
   <br />
-  <sub><a href="./assets/profile-header-motion.gif?raw=true">Replay the workstation animation</a></sub>
-</p>
-
-<p align="center">
-  I build Python and TypeScript applications for support teams, with a focus on APIs, testing, and automation. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
-</p>
-
-<p align="center">
-  Based in Durango, Colorado. Open to software engineering, support engineering, and QA automation roles, including contract work.
-</p>
-
-<p align="center">
-  <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try the Ticket Triage walkthrough</a></strong> · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong>
+  <sub><a href="./assets/durango-motion.webp?raw=true">Open the Durango animation</a></sub>
 </p>
 
 ## Featured projects
 
 ### Ticket Triage Service
+
+In the fictional missing-invoices case, the rules suggest **Billing** and **Urgent**. The agent sets **How-to** and **Low**, then reruns triage to confirm the correction holds.
+
+[Try the walkthrough without signing in](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Read the case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Read the regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
 
 <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
   <picture>
@@ -39,19 +39,40 @@
   </picture>
 </a>
 
-In the fictional missing-invoices case, the rules suggest **Billing** and **Urgent**. The agent sets **How-to** and **Low**, then reruns triage to confirm the correction holds.
-
-[Try the walkthrough without signing in](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Read the case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Read the regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
-
 [Sign in to the live demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo credentials](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
 
-### Status Monitor
+### Invoice Reconciliation
 
-<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor demo showing service uptime and recent checks" width="660" /></a>
+Compare source and ledger CSVs in the browser. The fictional sample shows **2 matches and 5 invoices needing review**, including amount and currency mismatches, missing records, and a duplicate. Select **Include matches** to reveal the two matching rows.
+
+[Try the sample data](https://dkupratis-debug.github.io/invoice-reconciliation/) · [Code](https://github.com/dkupratis-debug/invoice-reconciliation)
+
+<a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/invoice-reconciliation-replay.gif" />
+    <img src="assets/invoice-reconciliation-still.webp" alt="Fictional invoice comparison. Selecting Include matches displays all seven invoice IDs, with two matches and five to review." width="500" />
+  </picture>
+</a>
+
+### CI Regression Report
+
+Both recorded Playwright runs passed. Comparing test IDs revealed three checks left out of the candidate run, covering checkout completion, required first name, and required postal code.
+
+```text
+Baseline     12/12 passed
+Candidate      9/9 passed
+Review       3 checkout checks missing
+```
+
+[See the recorded runs and reproduce the comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
+
+### Status Monitor
 
 Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.
 
 [Live status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor)
+
+<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor screenshot with 24-hour and 7-day uptime and recent check history" width="500" /></a>
 
 [Frontend tests for check times, empty history, and request failures](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
 
@@ -75,19 +96,22 @@ These fictional examples show the findings each tool produces.
 - [Log Share Export](https://dkupratis-debug.github.io/#log-share-export) summarizes HTTP results by hour while excluding individual request details.
 </details>
 
-## More projects
+<details>
+<summary><strong>More work</strong></summary>
 
-| Project | What it does |
-| --- | --- |
-| [Invoice Reconciliation](https://github.com/dkupratis-debug/invoice-reconciliation) | Compare ledger and source invoice exports. Flags missing IDs, duplicates, and differences in currency or amount. [Try the sample data](https://dkupratis-debug.github.io/invoice-reconciliation/). |
-| [CI Regression Report](https://github.com/dkupratis-debug/ci-regression-report) | All tests passed in two recorded local Playwright runs (12/12 and 9/9). The report flagged three missing checkout checks. [Reproduce the result](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md). |
-| [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) | Browser tests for sign-in, inventory, cart, and checkout. [All 12 passed in Chromium CI](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). |
-| [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) | Turns sample support tickets into structured bug reports and explains which severity rule matched. |
-| [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) | JSONPlaceholder client and pytest contract tests. Mocked by default. |
-| [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app with CSRF, rate limits, and security headers. |
-| [log-watcher](https://github.com/dkupratis-debug/log-watcher) | Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file. |
+- [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) — Browser tests for sign-in, inventory, cart, and checkout. [All 12 passed in Chromium CI](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004).
+- [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) — Turns sample support tickets into structured bug reports and explains which severity rule matched.
+- [api-test-suite](https://github.com/dkupratis-debug/api-test-suite) — JSONPlaceholder client and pytest contract tests. Mocked by default.
+- [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) — Flask app with CSRF, rate limits, and security headers.
+- [log-watcher](https://github.com/dkupratis-debug/log-watcher) — Log-watching CLI (1.0.0). Parses common log formats, flags error-rate spikes and repeated error types, text or JSON output, and follow mode for a growing file.
+- [November portfolio build log](https://dave-github-portfolio.deed.page/)
+- [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action), a work in progress for flagging error spikes in CI logs.
+
+</details>
 
 ## Experience
+
+I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation. I’m based in Durango, Colorado, and open to software engineering, support engineering, and QA automation roles, including contract work.
 
 - **Customer support (current):** Customer support at SoundTraxx; handle 100+ customer emails and tickets a week (DCC decoder setup, CV programming, install troubleshooting, repairs and returns), and built reply templates, KB docs, a QA test setup, and support automation scripts.
 - **Support engineering:** Senior Support Consultant / Support Engineer at SAP (Active Global Support); resolved 50–100 cases a month across SAP ERP (ECC), BusinessObjects, and Basis, with escalations and root-cause work alongside dev teams.
@@ -119,11 +143,6 @@ These fictional examples show the findings each tool produces.
   <img src="https://img.shields.io/badge/GitHub%20Actions-43539B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Linux-6D5525?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
 </p>
-
-## Earlier work
-
-- [November portfolio build log](https://dave-github-portfolio.deed.page/)
-- [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action), a work in progress for flagging error spikes in CI logs.
 
 <details>
 <summary>GitHub activity</summary>
