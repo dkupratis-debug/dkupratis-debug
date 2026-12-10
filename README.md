@@ -1,6 +1,14 @@
 <h1 align="center"><samp>David Kupratis</samp></h1>
 
-<p align="center"><samp>Software Engineering · Support · QA Automation</samp></p>
+<p align="center">
+  <strong>I build Python and TypeScript tools for support workflows, data reconciliation, and automated testing.</strong>
+</p>
+
+<p align="center">
+  <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try Ticket Triage</a></strong>
+  · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong>
+  · <strong><a href="./assets/david-kupratis-project-brief.pdf?raw=true">Download project brief (PDF)</a></strong>
+</p>
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/"><img src="https://img.shields.io/badge/Portfolio-3E55A0?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
@@ -16,21 +24,13 @@
   <sub><a href="./assets/profile-header-motion.gif?raw=true">Replay the workstation animation</a></sub>
 </p>
 
-<p align="center">
-  I build Python and TypeScript applications for support teams, with a focus on APIs, testing, and automation. I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation.
-</p>
-
-<p align="center">
-  Based in Durango, Colorado. Open to software engineering, support engineering, and QA automation roles, including contract work.
-</p>
-
-<p align="center">
-  <strong><a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">Try the Ticket Triage walkthrough</a></strong> · <strong><a href="https://dkupratis-debug.github.io/invoice-reconciliation/">Try Invoice Reconciliation</a></strong> · <strong><a href="./assets/david-kupratis-project-brief.pdf?raw=true">Download project brief (PDF)</a></strong>
-</p>
-
 ## Featured projects
 
 ### Ticket Triage Service
+
+In the fictional missing-invoices case, the rules suggest **Billing** and **Urgent**. The agent sets **How-to** and **Low**, then reruns triage to confirm the correction holds.
+
+[Try the walkthrough without signing in](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Read the case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Read the regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
 
 <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
   <picture>
@@ -39,13 +39,13 @@
   </picture>
 </a>
 
-In the fictional missing-invoices case, the rules suggest **Billing** and **Urgent**. The agent sets **How-to** and **Low**, then reruns triage to confirm the correction holds.
-
-[Try the walkthrough without signing in](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Read the case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Read the regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201)
-
 [Sign in to the live demo](https://dkupratis-debug.github.io/ticket-triage-service/) · [Demo credentials](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live) · [Code](https://github.com/dkupratis-debug/ticket-triage-service)
 
 ### Invoice Reconciliation
+
+Compare source and ledger CSVs in the browser. The fictional sample shows **2 matches and 5 invoices needing review**, including amount and currency mismatches, missing records, and a duplicate. Select **Include matches** to reveal the two matching rows.
+
+[Try the sample data](https://dkupratis-debug.github.io/invoice-reconciliation/) · [Code](https://github.com/dkupratis-debug/invoice-reconciliation)
 
 <a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
   <picture>
@@ -54,11 +54,9 @@ In the fictional missing-invoices case, the rules suggest **Billing** and **Urge
   </picture>
 </a>
 
-Compare source and ledger CSVs in the browser. The fictional sample shows **2 matches and 5 invoices needing review**, including amount and currency mismatches, missing records, and a duplicate. Select **Include matches** to reveal the two matching rows.
-
-[Try the sample data](https://dkupratis-debug.github.io/invoice-reconciliation/) · [Code](https://github.com/dkupratis-debug/invoice-reconciliation)
-
 ### CI Regression Report
+
+Both recorded Playwright runs passed. Comparing test IDs revealed three checks left out of the candidate run, covering checkout completion, required first name, and required postal code.
 
 ```text
 Baseline     12/12 passed
@@ -66,17 +64,15 @@ Candidate      9/9 passed
 Review       3 checkout checks missing
 ```
 
-Both recorded Playwright runs passed. Comparing test IDs revealed three checks left out of the candidate run, covering checkout completion, required first name, and required postal code.
-
 [See the recorded runs and reproduce the comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
 
 ### Status Monitor
 
-<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor screenshot with 24-hour and 7-day uptime and recent check history" width="500" /></a>
-
 Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.
 
 [Live status page](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Code](https://github.com/dkupratis-debug/status-monitor)
+
+<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor screenshot with 24-hour and 7-day uptime and recent check history" width="500" /></a>
 
 [Frontend tests for check times, empty history, and request failures](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197)
 
@@ -114,6 +110,8 @@ These fictional examples show the findings each tool produces.
 </details>
 
 ## Experience
+
+I bring about 22 years in IT and an MBA, with experience in enterprise support, cloud operations, and ERP automation. I’m based in Durango, Colorado, and open to software engineering, support engineering, and QA automation roles, including contract work.
 
 - **Customer support (current):** Customer support at SoundTraxx; handle 100+ customer emails and tickets a week (DCC decoder setup, CV programming, install troubleshooting, repairs and returns), and built reply templates, KB docs, a QA test setup, and support automation scripts.
 - **Support engineering:** Senior Support Consultant / Support Engineer at SAP (Active Global Support); resolved 50–100 cases a month across SAP ERP (ECC), BusinessObjects, and Basis, with escalations and root-cause work alongside dev teams.
