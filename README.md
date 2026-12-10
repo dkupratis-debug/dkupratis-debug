@@ -47,9 +47,14 @@ In the fictional missing-invoices case, the rules suggest **Billing** and **Urge
 
 ### Invoice Reconciliation
 
-<a href="https://dkupratis-debug.github.io/invoice-reconciliation/"><img src="https://dkupratis-debug.github.io/assets/img/invoice-reconciliation.png" alt="Fictional invoice sample with seven IDs reviewed, two matches, and five needing review" width="480" /></a>
+<a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/invoice-reconciliation-replay.gif" />
+    <img src="assets/invoice-reconciliation-still.webp" alt="Fictional invoice comparison. Selecting Include matches displays all seven invoice IDs, with two matches and five to review." width="500" />
+  </picture>
+</a>
 
-Compare source and ledger CSVs in the browser. The fictional sample shows **2 matches and 5 invoices needing review**, including amount and currency mismatches, missing records, and a duplicate.
+Compare source and ledger CSVs in the browser. The fictional sample shows **2 matches and 5 invoices needing review**, including amount and currency mismatches, missing records, and a duplicate. Select **Include matches** to reveal the two matching rows.
 
 [Try the sample data](https://dkupratis-debug.github.io/invoice-reconciliation/) · [Code](https://github.com/dkupratis-debug/invoice-reconciliation)
 
@@ -67,7 +72,7 @@ Both recorded Playwright runs passed. Comparing test IDs revealed three checks l
 
 ### Status Monitor
 
-<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor screenshot with 24-hour and 7-day uptime and recent check history" width="480" /></a>
+<a href="https://dkupratis-debug.github.io/status-monitor/"><img src="assets/status-monitor.png" alt="Status Monitor screenshot with 24-hour and 7-day uptime and recent check history" width="500" /></a>
 
 Compare 24-hour and 7-day uptime on a service card and see when the latest result from a scheduled HTTP check was recorded.
 
