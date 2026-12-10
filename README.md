@@ -18,7 +18,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-header-motion.gif" />
-    <img src="assets/profile-header-still.webp" alt="Original pixel-art workstation running a fictional ticket check while a model railcar moves along the desk." width="854" />
+    <img src="assets/profile-header-still.webp" alt="Pixel-art workstation running a fictional ticket check. A model 44-tonner switcher crosses the desk as the terminal changes from Ready to Check to Saved." width="854" />
   </picture>
   <br />
   <sub><a href="./assets/profile-header-motion.gif?raw=true">Replay the workstation animation</a></sub>
