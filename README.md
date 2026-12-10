@@ -17,11 +17,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
-    <img src="assets/durango-still.webp" alt="A golden 44-tonner model locomotive crosses a Colorado rail scene at dusk. The terminal types Load Ticket, Check Rules, and Review Saved as the track signal turns green." width="854" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
+    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="854" />
   </picture>
   <br />
-  <sub><a href="./assets/durango-motion.webp?raw=true">Open the Durango animation</a></sub>
+  <sub><a href="./assets/durango-defense-motion.webp?raw=true">Open the Durango animation</a> · <a href="https://dkupratis-debug.github.io/#restore-drill">Restore Drill</a> · <a href="https://dkupratis-debug.github.io/#access-review-diff">Access Review Diff</a> · <a href="https://github.com/dkupratis-debug/log-watcher">log-watcher</a></sub>
 </p>
 
 ## Featured projects
