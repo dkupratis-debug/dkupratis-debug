@@ -17,11 +17,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/profile-header-motion.gif" />
-    <img src="assets/profile-header-still.webp" alt="Pixel-art workstation. A 44-tonner model switcher sweeps its headlight across the desk as route signals light up and the terminal types Ready, Check, and Saved." width="854" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
+    <img src="assets/durango-still.webp" alt="A golden 44-tonner model locomotive crosses a Colorado rail scene at dusk. The terminal types Load Ticket, Check Rules, and Review Saved as the track signal turns green." width="854" />
   </picture>
   <br />
-  <sub><a href="./assets/profile-header-motion.gif?raw=true">Open the workstation animation</a></sub>
+  <sub><a href="./assets/durango-motion.webp?raw=true">Open the Durango animation</a></sub>
 </p>
 
 ## Featured projects
