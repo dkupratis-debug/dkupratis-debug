@@ -1,32 +1,48 @@
 <h1 align="center">David Kupratis</h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/masthead-dark.webp" />
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/masthead-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-still-dark.webp" />
-    <img src="assets/masthead-still-light.webp" alt="Support engineering, QA automation, and defensive tooling" width="520" />
-  </picture>
+  <strong>From support tickets to verified fixes.</strong>
   <br />
-  <strong>I use Python and TypeScript to build tools that help support teams reproduce problems and verify fixes.</strong>
+  I build software for support teams to investigate incidents, test fixes, and share the evidence.
 </p>
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1"><img src="assets/action-ticket.webp" width="104" alt="Try the Ticket Triage demo" /></a>
-  <a href="https://dkupratis-debug.github.io/invoice-reconciliation/"><img src="assets/action-invoice.webp" width="104" alt="Try the Invoice Reconciliation demo" /></a>
-  <a href="./assets/david-kupratis-project-brief.pdf?raw=true"><img src="assets/action-download.webp" width="104" alt="Download the project brief (PDF)" /></a>
+  <a href="https://dkupratis-debug.github.io/">Portfolio site</a> ·
+  <a href="https://dkupratis-debug.github.io/#invoice-export-walkthrough">Incident walkthrough</a> ·
+  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a>
 </p>
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/">
     <picture>
-      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
-      <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
+      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/colorado-rail-arrival.webp" />
+      <img src="assets/colorado-rail-still.webp" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" width="720" />
     </picture>
   </a>
   <br />
-  <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a> · <a href="https://dkupratis-debug.github.io/">Portfolio site</a> · <a href="#defensive-security">Durango Defense Lab</a></sub>
+  <sub><a href="./assets/colorado-rail-arrival.webp?raw=true">Replay the railroad banner</a> · <a href="#defensive-security">Durango Defense Lab</a></sub>
 </p>
+
+## Dispatch Board
+
+Follow a fictional invoice export from a timeout to a release decision. A successful retry restores the export, and a separate staging review evaluates the proposed patch.
+
+1. **[Investigate the incident](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export).** Trace the timeout and retry in the logs, then export a Markdown handoff.
+2. **[Review the fix](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export).** Evaluate the staging evidence and see which checks still block the release.
+
+<details>
+<summary>Watch the railroad dispatch animation</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
+    <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
+  </picture>
+  <br />
+  <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a></sub>
+</p>
+
+</details>
 
 ## Featured projects
 
