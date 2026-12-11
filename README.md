@@ -1,38 +1,43 @@
 <h1 align="center">David Kupratis</h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/masthead-dark.webp" />
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/masthead-light.webp" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-still-dark.webp" />
-    <img src="assets/masthead-still-light.webp" alt="Support engineering, QA automation, and defensive tooling" width="520" />
-  </picture>
-  <br />
-  <strong>I use Python and TypeScript to build tools that help support teams reproduce problems and verify fixes.</strong>
+  <strong>From support tickets to verified fixes.</strong><br />
+  I build Python and TypeScript tools to trace outages and catch gaps in automated tests.
 </p>
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1"><img src="assets/action-ticket.webp" width="104" alt="Try the Ticket Triage demo" /></a>
-  <a href="https://dkupratis-debug.github.io/invoice-reconciliation/"><img src="assets/action-invoice.webp" width="104" alt="Try the Invoice Reconciliation demo" /></a>
-  <a href="./assets/david-kupratis-project-brief.pdf?raw=true"><img src="assets/action-download.webp" width="104" alt="Download the project brief (PDF)" /></a>
+  <a href="https://dkupratis-debug.github.io/">Portfolio</a> ·
+  <a href="https://dkupratis-debug.github.io/labs/signal-replay/">Replay an outage</a> ·
+  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
+  <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/">
-    <picture>
-      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
-      <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
-    </picture>
+  <a href="https://dkupratis-debug.github.io/#labs">
+    <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
   </a>
-  <br />
-  <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a> · <a href="https://dkupratis-debug.github.io/">Portfolio site</a> · <a href="#defensive-security">Durango Defense Lab</a></sub>
 </p>
+
+I work in model railroad support in Durango, Colorado. Whether I’m troubleshooting a sound decoder or a failed export, I want to know **what changed, how to reproduce it, and which test would catch it next time**.
+
+## Dispatch Board
+
+Try a lab in your browser. Each starts with sample data and needs no sign-in.
+
+| Open a lab | What to try |
+| --- | --- |
+| [**Signal Replay**](https://dkupratis-debug.github.io/labs/signal-replay/) | Move the fictional outage replay to 09:05 UTC. Raise the threshold from two failures to three and see how the decision changes. |
+| [**CI Coverage Diff**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both recorded Chromium runs passed. Find the **three missing checkout tests** or compare your own test lists. |
+| [**Incident Log Explorer**](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) | Trace a fictional invoice export across time zones. Find the timeout and the successful retry. |
+| [**Release Readiness**](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export) | Review the staging evidence for the proposed patch and export your release decision. |
+
+[Follow the invoice incident across both labs](https://dkupratis-debug.github.io/#invoice-export-walkthrough) · [Browse the defensive tools](#defensive-security)
 
 ## Featured projects
 
 ### Ticket Triage Service
 
-See how one fictional missing-invoices ticket moves from a rule suggestion to an agent’s correction.
+**Does a person’s correction survive a rerun?** This FastAPI regression test follows a fictional ticket about missing invoices.
 
 | Step | Category / priority |
 | --- | --- |
@@ -40,7 +45,7 @@ See how one fictional missing-invoices ticket moves from a rule suggestion to an
 | Agent correction | How-to / Low |
 | After rerunning triage | **How-to / Low** |
 
-The API regression test verifies that the correction and its recorded reason survive the rerun.
+The regression test checks both corrected fields and the agent’s recorded reason.
 
 [Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
 
@@ -71,7 +76,7 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 
 ### CI Regression Report
 
-The tool compares test IDs across CI runs. In two recorded Chromium runs on the same commit, both runs passed. The candidate deliberately omitted the checkout checks for order completion, required first name, and required postal code.
+Two Chromium runs used the same commit. The second deliberately left out checkout. My Python tool compared test IDs and flagged the missing order completion, first name, and postal code checks.
 
 ```text
 Baseline     12/12 passed
@@ -79,13 +84,13 @@ Candidate      9/9 passed
 Report       3 checkout checks missing
 ```
 
-[Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
+[Compare these runs in your browser](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
 
 ### Status Monitor
 
 The dashboard compares **24-hour and 7-day uptime**, shows the last recorded HTTP check, and marks overdue checks.
 
-[Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/76792c7d44b6caa6bab58c38ac5a668b53cf9e81/web/src/App.test.tsx#L107-L197) · [Code](https://github.com/dkupratis-debug/status-monitor)
+[Try the outage simulator](https://dkupratis-debug.github.io/labs/signal-replay/) · [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/ee6e8d168552a408bbe2edd93e6a2c7c47192f4d/web/src/App.test.tsx#L107-L233) · [Code](https://github.com/dkupratis-debug/status-monitor)
 
 <details>
 <summary>Show the Status Monitor preview</summary>
@@ -134,8 +139,6 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 - **Open Society Foundations, NetSuite lead.** Supported 200+ users and worked on SuiteScript, integrations, workflows, approvals, and reporting.
 - **CR8Haven and Cybrary.** Founded CR8Haven LLC and have consulted since 2017 on IT support, Microsoft 365, Google Workspace, and security hardening. Taught cybersecurity and ethical hacking at Cybrary.
 
-[Portfolio site](https://dkupratis-debug.github.io/) · [LinkedIn](https://www.linkedin.com/in/davidkupratis)
-
 ## Tech stack
 
 <p>
@@ -166,14 +169,50 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 <details>
 <summary>Show more repositories</summary>
 
-[Fox workbench animation](./assets/fox-workbench-motion.webp?raw=true)
-
 - [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) covers sign-in, inventory, cart, and checkout. [Recorded Chromium CI run, 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004).
 - [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) turns sample tickets into structured bug reports and explains which severity rule matched.
 - [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) runs pytest contract tests against a mocked JSONPlaceholder client by default.
 - [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) demonstrates CSRF protection, rate limits, and security headers in Flask.
 - [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) is a work in progress for flagging error spikes in CI logs.
 - [November portfolio build log](https://dave-github-portfolio.deed.page/) records the earlier portfolio work.
+
+</details>
+
+## Railroad artwork
+
+<details>
+<summary>View the Colorado locomotive scene and center-cab blueprint</summary>
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/colorado-rail-arrival.webp" />
+      <img src="assets/colorado-rail-still.webp" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" width="720" />
+    </picture>
+  </a>
+  <br />
+  <sub><a href="./assets/colorado-rail-arrival.webp?raw=true">Replay the Colorado scene</a> · <a href="https://dkupratis-debug.github.io/">Try the blueprint switch on my site</a></sub>
+</p>
+
+<p align="center">
+  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled" />
+</p>
+
+</details>
+
+<details>
+<summary>Watch the dispatch studio animation</summary>
+
+[Open the fox workbench animation](./assets/fox-workbench-motion.webp?raw=true)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
+    <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
+  </picture>
+  <br />
+  <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a></sub>
+</p>
 
 </details>
 
