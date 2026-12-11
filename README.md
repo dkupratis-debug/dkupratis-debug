@@ -8,7 +8,7 @@
     <img src="assets/masthead-still-light.webp" alt="Support engineering, QA automation, and defensive tooling" width="520" />
   </picture>
   <br />
-  <strong>I build Python and TypeScript tools for ticket triage, data reconciliation, and test automation.</strong>
+  <strong>I use Python and TypeScript to build tools that help support teams reproduce problems and verify fixes.</strong>
 </p>
 
 <p align="center">
@@ -18,21 +18,34 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/fox-workbench-motion.webp" />
-    <img src="assets/fox-workbench-still.webp" alt="Pixel-art fox at a Colorado railroad workbench. The fox types as the terminal checks a ticket, runs tests, and verifies a file hash. A model locomotive passes on the shelf." width="820" />
-  </picture>
+  <a href="https://dkupratis-debug.github.io/">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
+      <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
+    </picture>
+  </a>
   <br />
-  <sub><a href="./assets/fox-workbench-motion.webp?raw=true">Replay the workbench animation</a> · <a href="#defensive-security">Durango Defense Lab</a></sub>
+  <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a> · <a href="https://dkupratis-debug.github.io/">Portfolio site</a> · <a href="#defensive-security">Durango Defense Lab</a></sub>
 </p>
 
 ## Featured projects
 
 ### Ticket Triage Service
 
-I built a ticket queue that suggests a category and priority and lets an agent correct both. In the fictional missing-invoices walkthrough, the agent changes **Billing / Urgent** to **How-to / Low**. Rerunning triage preserves the correction.
+See how one fictional missing-invoices ticket moves from a rule suggestion to an agent’s correction.
+
+| Step | Category / priority |
+| --- | --- |
+| Rule suggestion | Billing / Urgent |
+| Agent correction | How-to / Low |
+| After rerunning triage | **How-to / Low** |
+
+The API regression test verifies that the correction and its recorded reason survive the rerun.
 
 [Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
+
+<details>
+<summary>Watch the Ticket Triage replay</summary>
 
 <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
   <picture>
@@ -40,6 +53,8 @@ I built a ticket queue that suggests a category and priority and lets an agent c
     <img src="assets/ticket-triage-featured-still.webp" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
   </picture>
 </a>
+
+</details>
 
 ### Invoice Reconciliation
 
@@ -150,6 +165,8 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 
 <details>
 <summary>Show more repositories</summary>
+
+[Fox workbench animation](./assets/fox-workbench-motion.webp?raw=true)
 
 - [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) covers sign-in, inventory, cart, and checkout. [Recorded Chromium CI run, 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004).
 - [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) turns sample tickets into structured bug reports and explains which severity rule matched.
