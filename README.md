@@ -1,13 +1,20 @@
 <h1 align="center">David Kupratis</h1>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/masthead-dark.webp" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/masthead-light.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-still-dark.webp" />
+    <img src="assets/masthead-still-light.webp" alt="Support engineering, QA automation, and defensive tooling" width="520" />
+  </picture>
+  <br />
   <strong>I build Python and TypeScript tools for ticket triage, data reconciliation, and test automation.</strong>
 </p>
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1"><strong>Ticket Triage demo</strong></a>
-  · <a href="https://dkupratis-debug.github.io/invoice-reconciliation/"><strong>Invoice demo</strong></a>
-  · <a href="./assets/david-kupratis-project-brief.pdf?raw=true"><strong>Project brief (PDF)</strong></a>
+  <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1"><img src="assets/action-ticket.webp" width="104" alt="Try the Ticket Triage demo" /></a>
+  <a href="https://dkupratis-debug.github.io/invoice-reconciliation/"><img src="assets/action-invoice.webp" width="104" alt="Try the Invoice Reconciliation demo" /></a>
+  <a href="./assets/david-kupratis-project-brief.pdf?raw=true"><img src="assets/action-download.webp" width="104" alt="Download the project brief (PDF)" /></a>
 </p>
 
 <p align="center">
