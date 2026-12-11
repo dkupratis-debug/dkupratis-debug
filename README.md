@@ -19,11 +19,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
-    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="854" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/fox-workbench-motion.webp" />
+    <img src="assets/fox-workbench-still.webp" alt="Pixel-art fox at a Colorado railroad workbench. The fox types as the terminal checks a ticket, runs tests, and verifies a file hash. A model locomotive passes on the shelf." width="820" />
   </picture>
   <br />
-  <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the animation</a> · <a href="#defensive-security">Defense Lab projects</a></sub>
+  <sub><a href="./assets/fox-workbench-motion.webp?raw=true">Replay the workbench animation</a> · <a href="#defensive-security">Durango Defense Lab</a></sub>
 </p>
 
 ## Featured projects
@@ -84,7 +84,16 @@ The dashboard compares **24-hour and 7-day uptime**, shows the last recorded HTT
 
 ## Defensive security
 
-The Defense Lab animation uses three fictional results from tools you can inspect.
+The Durango Defense Lab animation illustrates three fictional checks from my defensive tooling.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
+    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
+  </picture>
+  <br />
+  <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the Durango animation</a></sub>
+</p>
 
 - **Hash match.** [Restore Drill](https://dkupratis-debug.github.io/#restore-drill) checks restored files against a SHA-256 manifest and reports discrepancies.
 - **Grants OK.** [Access Review Diff](https://dkupratis-debug.github.io/#access-review-diff) compares approved and current grants and flags unexpected privileges.
