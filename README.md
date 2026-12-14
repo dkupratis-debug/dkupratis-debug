@@ -8,12 +8,17 @@
 </p>
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/"><strong>Interactive portfolio</strong></a> ·
+  <a href="https://dkupratis-debug.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://dkupratis-debug.github.io/#case-tests">Missing tests</a> ·
+  <a href="https://dkupratis-debug.github.io/#case-outage">Outage timing</a> ·
+  <a href="https://dkupratis-debug.github.io/#case-access">Unexpected access</a> ·
   <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
   <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
-I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA teams. Whether I’m troubleshooting a model locomotive in Durango or a checkout bug, I start with the same question.
+I’m **Dave Kupratis**. I turn support tickets into regression tests and build tools in Python and TypeScript.
+
+Select **Follow** under my photo for new demos. My [project notes](https://dkupratis-debug.github.io/dave/) explain the fixes. [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml).
 
 **Languages** · [Full developer stack ↓](#developer-stack)
 
@@ -26,6 +31,8 @@ I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA 
 
 ## What changed?
 
+When a model locomotive stops on my workbench in Durango, I start by checking what changed. I use the same approach in software. Try a case, then inspect the code behind the answer.
+
 | Try a case | What to look for | Read the code |
 | --- | --- | --- |
 | [**Tests**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both Chromium runs passed. Why did the test count drop from 12 to 9? | [CI Regression Report](https://github.com/dkupratis-debug/ci-regression-report) |
@@ -34,14 +41,12 @@ I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA 
 
 The test runs are recorded. The outage and access examples are fictional. All three open without a login.
 
-Select **Follow** under my GitHub photo for new demos and the tests behind each fix. Read [why log rotation failed on Windows](https://github.com/dkupratis-debug/log-watcher/pull/14) or subscribe to my [project notes](https://dkupratis-debug.github.io/dave/) by [RSS](https://dkupratis-debug.github.io/dave/feed.xml).
-
 <details>
 <summary>See the findings and replay the test comparison</summary>
 
-- **Tests.** I deliberately excluded checkout from the second run on the same commit. Comparing test IDs exposed the missing order completion, first name and postal code checks. [Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md).
-- **Outage.** The first failure came at 09:00 UTC. The second triggered detection five minutes later. Raise the threshold to three and the same two failures never open an incident.
-- **Access.** `builder-01` went from maintainer to owner. The old grant disappeared and a new privileged grant appeared.
+- **Tests.** I deliberately skipped checkout on the second run of the same commit. Matching the test IDs revealed three missing checks for order completion, first name and postal code. [See the gaps](https://dkupratis-debug.github.io/#case-tests/result) · [Reproduce the comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md).
+- **Outage.** The [timeline](https://dkupratis-debug.github.io/#case-outage/result) starts the incident at 09:00 UTC. The second failure confirms it at 09:05. Raise the threshold to three and those two failures never open an incident.
+- **Access.** `builder-01` went from maintainer to owner. That change accounts for [two of four grant differences](https://dkupratis-debug.github.io/#case-access/result).
 
 <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
   <img src="assets/checkout-diff.svg" width="900" alt="Both Chromium runs passed. The second ran 9 of the original 12 tests and omitted order completion, first name and postal code." />
@@ -103,9 +108,9 @@ In this [monitoring example](https://dkupratis-debug.github.io/status-monitor/#e
   <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
 </a>
 
-I used one PostgreSQL query to give the dashboard and the timeline the same counts. A shared lock prevents two overlapping scheduled runs from counting the same failure twice. The free service can sleep, so the dashboard marks stale checks and leaves missed periods empty.
+One PostgreSQL query calculates the dashboard counts. The API timer and scheduled workflow take the same [PostgreSQL advisory lock](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/src/status_monitor/checker.py#L225-L240) before checking which monitors are due. This keeps overlapping runs from counting a failure twice. When the service wakes up, it records one current check per due monitor and leaves missed periods empty.
 
-[Compare incident rules](https://dkupratis-debug.github.io/status-monitor/#simulate?scenario=outage&step=2&threshold=2) · [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [PostgreSQL tests](https://github.com/dkupratis-debug/status-monitor/blob/1ff9a52dd68534a3b2a5d7cf12dd074c69d70bba/tests/test_status.py) · [Code and setup](https://github.com/dkupratis-debug/status-monitor)
+[Compare incident rules](https://dkupratis-debug.github.io/status-monitor/#simulate?scenario=outage&step=2&threshold=2) · [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [PostgreSQL tests](https://github.com/dkupratis-debug/status-monitor/blob/1ff9a52dd68534a3b2a5d7cf12dd074c69d70bba/tests/test_status.py#L351-L388) · [Code and setup](https://github.com/dkupratis-debug/status-monitor)
 
 <details>
 <summary>Watch the dashboard replay</summary>
@@ -119,7 +124,7 @@ I used one PostgreSQL query to give the dashboard and the timeline the same coun
 
 ### Ticket Triage Service
 
-**A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. My FastAPI regression test checks that a rerun keeps both choices and the agent’s reason.
+**A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. The API generates an override message from those choices. My regression test checks that rerunning triage preserves both choices and the message.
 
 [Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
 
