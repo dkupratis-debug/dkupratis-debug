@@ -15,6 +15,15 @@
 
 I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA teams. Whether I’m troubleshooting a model locomotive in Durango or a checkout bug, I start with the same question.
 
+**Languages** · [Full developer stack ↓](#developer-stack)
+
+<p>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
+  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
+</p>
+
 ## What changed?
 
 | Try a case | What to look for | Read the code |
@@ -41,6 +50,48 @@ Select **Follow** under my GitHub photo for new demos and the tests behind each 
 </details>
 
 [Featured projects](#featured-projects) · [Defensive security](#defensive-security) · [Invoice incident](#dispatch-board) · [Experience](#experience) · [Railroad artwork](#railroad-artwork)
+
+## Developer stack
+
+Select a logo to see where I used it. The Linux example shows my tests running on Ubuntu in GitHub Actions.
+
+**Languages**
+
+<p>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
+  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
+</p>
+
+**Web UI**
+
+<p>
+  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/index.html"><img src="assets/stack/html5.svg" height="44" alt="HTML" title="HTML · Portfolio markup" /></a>
+  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/style.css"><img src="assets/stack/css3.svg" height="44" alt="CSS" title="CSS · Responsive layouts" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/App.tsx#L1-L35"><img src="assets/stack/react.svg" height="44" alt="React" title="React · Triage interface" /></a>
+</p>
+
+**APIs and data**
+
+<p>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/fastapi.svg" height="44" alt="FastAPI" title="FastAPI · Ticket routes" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/app/__init__.py#L8-L91"><img src="assets/stack/flask.svg" height="44" alt="Flask" title="Flask · Application setup" /></a>
+  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/postgresql.svg" height="44" alt="PostgreSQL" title="PostgreSQL · Test database" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/db.py#L5-L19"><img src="assets/stack/sqlalchemy.svg" height="44" alt="SQLAlchemy" title="SQLAlchemy · Database sessions" /></a>
+</p>
+
+**Testing and delivery**
+
+<p>
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/pytest.svg" height="44" alt="pytest" title="pytest · Checkout tests" /></a>
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/playwright.svg" height="44" alt="Playwright" title="Playwright · Browser automation" /></a>
+  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/githubactions.svg" height="44" alt="GitHub Actions" title="GitHub Actions · CI workflow" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/Dockerfile"><img src="assets/stack/docker.svg" height="44" alt="Docker" title="Docker · API container" /></a>
+  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/linux.svg" height="44" alt="Linux" title="Linux · Ubuntu CI runner" /></a>
+</p>
+
+[View the stack on my portfolio](https://dkupratis-debug.github.io/#skills) · [Project notes](https://dkupratis-debug.github.io/dave/) · [Icon credits](assets/stack/NOTICE.txt)
 
 ## Featured projects
 
@@ -160,14 +211,6 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 - **Medidata, cloud system engineer.** Worked with AWS, Windows Server, and VMware on monitoring, on-call incident response, migrations, and automation.
 - **Open Society Foundations, NetSuite lead.** Supported 200+ users and worked on SuiteScript, integrations, workflows, approvals, and reporting.
 - **CR8Haven and Cybrary.** Founded CR8Haven LLC and have consulted since 2017 on IT support, Microsoft 365, Google Workspace, and security hardening. Taught cybersecurity and ethical hacking at Cybrary.
-
-## Tech stack
-
-- **Backend** · Python, FastAPI, Flask and PostgreSQL
-- **Frontend** · TypeScript and React
-- **Testing and delivery** · pytest, Playwright, GitHub Actions, Docker and Linux
-
-[Read my project notes](https://dkupratis-debug.github.io/dave/) · [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml) · [Open my portfolio](https://dkupratis-debug.github.io/)
 
 ## More projects
 
