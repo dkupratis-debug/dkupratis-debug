@@ -29,7 +29,7 @@ I work in model railroad support in Durango, Colorado. A silent locomotive and a
 | A support agent corrected a ticket. Does the next run undo the fix? | [Rerun ticket triage](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) |
 | Both builds passed. Did they run the same tests? | [Compare the two test runs](https://dkupratis-debug.github.io/labs/ci-coverage/) |
 
-[Defensive security](#defensive-security) · [Interactive labs](#dispatch-board) · [Experience](#experience) · [Subscribe via RSS](https://dkupratis-debug.github.io/dave/feed.xml)
+[MFA review](https://github.com/dkupratis-debug/mfa-coverage-review) · [Certificate renewals](https://github.com/dkupratis-debug/certificate-renewal-planner) · [Interactive labs](#dispatch-board) · [Experience](#experience)
 
 ## Featured projects
 
@@ -93,7 +93,14 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 
 ## Defensive security
 
-I use fictional examples so reviewers can explore my tools without sharing credentials, customer records or internal logs.
+These two offline Python tools use fictional CSVs. Both validate the entire inventory before printing a report. Neither requests credentials. The examples deliberately return exit code 1 to flag items for review.
+
+| Project | What the sample reveals | Evidence |
+| --- | --- | --- |
+| [**MFA Coverage Review**](https://github.com/dkupratis-debug/mfa-coverage-review) | Two of six enabled accounts have confirmed enrollment and enforcement. One administrator needs verification. | [Decision tests](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/test_review.py) · [Privacy limits](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/SECURITY.md) |
+| [**Certificate Renewal Planner**](https://github.com/dkupratis-debug/certificate-renewal-planner) | One entry expired, two are due and two lack owners. The printable report uses row numbers instead of asset names. | [UTC tests](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_planner.py) · [Report protections](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_report.py) |
+
+The animation below illustrates three more tools using fictional data.
 
 <p align="center">
   <picture>
