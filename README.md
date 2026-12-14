@@ -16,11 +16,11 @@
   <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
-I’m **Dave Kupratis**. I turn support tickets into regression tests and build tools in Python and TypeScript.
+I’m **Dave Kupratis**. I draw on [20+ years in IT](#experience) to turn support tickets into regression tests with Python and TypeScript.
 
-Select **Follow** under my photo for new demos. My [project notes](https://dkupratis-debug.github.io/dave/) explain the fixes. [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml).
+Select **Follow** on my profile for new demos. [Read my project notes](https://dkupratis-debug.github.io/dave/) · [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
 
-**Languages** · [Full developer stack ↓](#developer-stack)
+**Languages** · [Full developer stack ↓](#developer-stack) · [Projects by role ↓](#what-changed)
 
 <p>
   <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
@@ -31,21 +31,22 @@ Select **Follow** under my photo for new demos. My [project notes](https://dkupr
 
 ## What changed?
 
-When a model locomotive stops on my workbench in Durango, I start by checking what changed. I use the same approach in software. Try a case, then inspect the code behind the answer.
+When a model locomotive stops on my workbench in Durango, I check what changed. I do the same with software. Pick a question to investigate, then check my work.
 
-| Try a case | What to look for | Read the code |
+| Role or focus | Try a demo | Verify the result |
 | --- | --- | --- |
-| [**Tests**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both Chromium runs passed. Why did the test count drop from 12 to 9? | [CI Regression Report](https://github.com/dkupratis-debug/ci-regression-report) |
-| [**Outage**](https://dkupratis-debug.github.io/labs/signal-replay/) | The monitor detected an outage at 09:05 UTC. When did it start? | [Signal Replay](https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/labs/signal-replay/model.mjs) |
-| [**Access**](https://dkupratis-debug.github.io/labs/recovery-review/#access) | Three grants were approved and three are active. Who gained owner access? | [Access Review Diff](https://github.com/dkupratis-debug/access-review-diff) |
+| **Software engineering** | [Does a manual correction survive another triage run?](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) | [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) |
+| **QA automation** | [Which three checkout tests disappeared?](https://dkupratis-debug.github.io/labs/ci-coverage/) | [Recorded runs](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) |
+| **Support engineering** | [Why can 100% uptime hide gaps in monitoring?](https://dkupratis-debug.github.io/status-monitor/#example) | [Coverage test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_status.py#L225-L242) |
+| **Defensive security** | [Who gained owner access without changing the total?](https://dkupratis-debug.github.io/labs/recovery-review/#access) | [Access test](https://github.com/dkupratis-debug/access-review-diff/blob/317438106688aff28ede7a1e24e5621bf261cd86/tests/test_published_example.py#L21-L28) |
 
-The test runs are recorded. The outage and access examples are fictional. All three open without a login.
+The Chromium runs are recorded. The other examples use fictional data. No login required.
 
 <details>
-<summary>See the findings and replay the test comparison</summary>
+<summary>See the three homepage findings and replay the test comparison</summary>
 
 - **Tests.** I deliberately skipped checkout on the second run of the same commit. Matching the test IDs revealed three missing checks for order completion, first name and postal code. [See the gaps](https://dkupratis-debug.github.io/#case-tests/result) · [Reproduce the comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md).
-- **Outage.** The [timeline](https://dkupratis-debug.github.io/#case-outage/result) starts the incident at 09:00 UTC. The second failure confirms it at 09:05. Raise the threshold to three and those two failures never open an incident.
+- **Outage.** The [timeline](https://dkupratis-debug.github.io/#case-outage/result) starts the incident at 09:00 UTC. The second failure confirms it at 09:05. [Raise the threshold](https://dkupratis-debug.github.io/labs/signal-replay/) to three and those two failures never open an incident. [Read the rule](https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/labs/signal-replay/model.mjs).
 - **Access.** `builder-01` went from maintainer to owner. That change accounts for [two of four grant differences](https://dkupratis-debug.github.io/#case-access/result).
 
 <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
@@ -100,6 +101,19 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 
 ## Featured projects
 
+### Ticket Triage Service
+
+**A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. The API generates an override message from those choices. My regression test checks that rerunning triage preserves both choices and the message.
+
+[Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
+
+<a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/ticket-triage-featured-replay.gif" />
+    <img src="assets/ticket-triage-featured-still.webp" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
+  </picture>
+</a>
+
 ### Status Monitor
 
 In this [monitoring example](https://dkupratis-debug.github.io/status-monitor/#example), one successful request gives **100% observed uptime** and **0.35% coverage** for the day. The other 287 five-minute periods tell us nothing.
@@ -121,19 +135,6 @@ One PostgreSQL query calculates the dashboard counts. The API timer and schedule
 </picture>
 
 </details>
-
-### Ticket Triage Service
-
-**A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. The API generates an override message from those choices. My regression test checks that rerunning triage preserves both choices and the message.
-
-[Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
-
-<a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/ticket-triage-featured-replay.gif" />
-    <img src="assets/ticket-triage-featured-still.webp" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
-  </picture>
-</a>
 
 ### Invoice Reconciliation
 
