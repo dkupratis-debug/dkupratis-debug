@@ -33,6 +33,12 @@ I ran the same commit twice in Chromium and deliberately left checkout out of th
 
 </details>
 
+## What if the totals match?
+
+Three files went into the backup. Three came back. A setting changed from `read_only=true` to `read_only=false`. An access review tells a similar story. The count stayed at three grants while one account gained owner access.
+
+[**Try Recovery Review →**](https://dkupratis-debug.github.io/labs/recovery-review/) · [Restore Drill source](https://github.com/dkupratis-debug/restore-drill) · [Access Review Diff source](https://github.com/dkupratis-debug/access-review-diff)
+
 ## Try another investigation
 
 These demos run in the browser without a login. The incidents and customer records are fictional.
@@ -47,10 +53,12 @@ These demos run in the browser without a login. The incidents and customer recor
 
 ## Defensive security
 
-These two offline Python tools use fictional CSVs. Both validate the entire inventory before printing a report. Neither requests credentials. The examples deliberately return exit code 1 to flag items for review.
+These offline Python tools use fictional data. Each example deliberately returns exit code 1 when it finds something to review.
 
 | Project | What the sample reveals | Evidence |
 | --- | --- | --- |
+| [**Restore Drill**](https://github.com/dkupratis-debug/restore-drill) | One changed file, one missing and one unexpected. The SHA-256 manifest catches all three. | [Compare files](https://dkupratis-debug.github.io/labs/recovery-review/#files) · [Reproduction test](https://github.com/dkupratis-debug/restore-drill/blob/main/tests/test_published_example.py) |
+| [**Access Review Diff**](https://github.com/dkupratis-debug/access-review-diff) | The shift from maintainer to owner appears as a missing grant and an unexpected privileged grant. | [Review access](https://dkupratis-debug.github.io/labs/recovery-review/#access) · [Reproduction test](https://github.com/dkupratis-debug/access-review-diff/blob/main/tests/test_published_example.py) |
 | [**MFA Coverage Review**](https://github.com/dkupratis-debug/mfa-coverage-review) | Two of six enabled accounts have confirmed enrollment and enforcement. One administrator needs verification. | [Decision tests](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/test_review.py) · [Privacy limits](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/SECURITY.md) |
 | [**Certificate Renewal Planner**](https://github.com/dkupratis-debug/certificate-renewal-planner) | One entry expired, two are due and two lack owners. The printable report uses row numbers instead of asset names. | [UTC tests](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_planner.py) · [Report protections](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_report.py) |
 
@@ -66,9 +74,9 @@ These two offline Python tools use fictional CSVs. Both validate the entire inve
   <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the Durango animation</a></sub>
 </p>
 
-- **Hash match.** [Restore Drill](https://dkupratis-debug.github.io/#restore-drill) checks restored files against a SHA-256 manifest and reports discrepancies.
-- **Grants OK.** [Access Review Diff](https://dkupratis-debug.github.io/#access-review-diff) compares approved and current grants and flags unexpected privileges.
-- **Spike flagged.** [log-watcher](https://github.com/dkupratis-debug/log-watcher) reads growing log files, flags error-rate spikes and repeated errors, and reports results in text or JSON.
+The animation shows a clean baseline. In the [altered restore](https://dkupratis-debug.github.io/#restore-drill) and [changed access export](https://dkupratis-debug.github.io/#access-review-diff), those checks would flag differences.
+
+[Log Watcher](https://github.com/dkupratis-debug/log-watcher) detects error spikes. Its [Windows rotation fix](https://github.com/dkupratis-debug/log-watcher/pull/14) releases the file between reads so the application can replace it.
 
 </details>
 
@@ -147,6 +155,7 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 
 | Open a lab | What to try |
 | --- | --- |
+| [**Recovery Review**](https://dkupratis-debug.github.io/labs/recovery-review/) | Check a restore and a permission change, simulate a correction, then undo it. |
 | [**Signal Replay**](https://dkupratis-debug.github.io/labs/signal-replay/) | Move the fictional outage replay to 09:05 UTC. Raise the threshold from two failures to three and see how the decision changes. |
 | [**CI Coverage Diff**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both recorded Chromium runs passed. Find the **three missing checkout tests** or compare your own test lists. |
 | [**Incident Log Explorer**](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) | Trace a fictional invoice export across time zones. Find the timeout and the successful retry. |
