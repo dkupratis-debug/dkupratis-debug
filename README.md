@@ -14,9 +14,9 @@
   <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a>
 </p>
 
-I’m **Dave Kupratis**. I troubleshoot model locomotives in Durango, Colorado, and build support tools in Python and TypeScript. At the workbench or in a bug report, I start by asking *what changed?*
+I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA teams. I also troubleshoot model locomotives in Durango, Colorado. At the workbench and in a bug report, I start by asking *what changed?*
 
-For new QA demos and defensive security tools, select **Follow** under my photo on [GitHub](https://github.com/dkupratis-debug) or [subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml).
+Select **Follow** under my GitHub photo for new demos. My [project notes](https://dkupratis-debug.github.io/dave/) walk through the tests, outages and security checks behind them. [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml).
 
 ## Both builds passed. Three tests disappeared.
 
@@ -170,7 +170,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 - **Frontend** · TypeScript and React
 - **Testing and delivery** · pytest, Playwright, GitHub Actions, Docker and Linux
 
-[Follow on GitHub](https://github.com/dkupratis-debug) · [Read my project notes](https://dkupratis-debug.github.io/dave/) · [Open my portfolio](https://dkupratis-debug.github.io/)
+[Read my project notes](https://dkupratis-debug.github.io/dave/) · [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml) · [Open my portfolio](https://dkupratis-debug.github.io/)
 
 ## More projects
 

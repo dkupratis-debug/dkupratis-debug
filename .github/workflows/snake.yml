@@ -14,9 +14,17 @@ concurrency:
 
 jobs:
   generate:
+    if: github.repository == 'dkupratis-debug/dkupratis-debug' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Check out validation code
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          path: validation
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+
       - name: Generate contribution snake SVGs
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -24,6 +32,9 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Validate generated images
+        run: python3 -I -B validation/.github/scripts/check_profile.py --grid dist
 
       - name: Save the generated SVGs
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
@@ -36,23 +47,34 @@ jobs:
           retention-days: 1
 
   publish:
+    if: github.repository == 'dkupratis-debug/dkupratis-debug' && github.ref == 'refs/heads/main'
     needs: generate
     permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Check out the output branch
+      - name: Check out validation code
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          ref: output
-          path: output
+          path: validation
+          persist-credentials: false
+          sparse-checkout: .github/scripts
 
       - name: Download the generated SVGs
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
         with:
           name: contribution-snake
           path: dist
+
+      - name: Validate the downloaded images before checking out the write target
+        run: python3 -I -B validation/.github/scripts/check_profile.py --grid dist
+
+      - name: Check out the output branch
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: output
+          path: output
 
       - name: Publish changed SVGs to the output branch
         run: |
