@@ -9,23 +9,30 @@
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/"><strong>Interactive portfolio</strong></a> ·
-  <a href="https://dkupratis-debug.github.io/dave/">Project notes &amp; RSS</a> ·
-  <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a> ·
-  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a>
+  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
+  <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
-I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA teams. I also troubleshoot model locomotives in Durango, Colorado. At the workbench and in a bug report, I start by asking *what changed?*
+I’m **Dave Kupratis**. I build Python and TypeScript tools for support and QA teams. Whether I’m troubleshooting a model locomotive in Durango or a checkout bug, I start with the same question.
 
-Select **Follow** under my GitHub photo for new demos. My [project notes](https://dkupratis-debug.github.io/dave/) walk through the tests, outages and security checks behind them. [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml).
+## What changed?
 
-## Both builds passed. Three tests disappeared.
+| Try a case | What to look for | Read the code |
+| --- | --- | --- |
+| [**Tests**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both Chromium runs passed. Why did the test count drop from 12 to 9? | [CI Regression Report](https://github.com/dkupratis-debug/ci-regression-report) |
+| [**Outage**](https://dkupratis-debug.github.io/labs/signal-replay/) | The monitor detected an outage at 09:05 UTC. When did it start? | [Signal Replay](https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/labs/signal-replay/model.mjs) |
+| [**Access**](https://dkupratis-debug.github.io/labs/recovery-review/#access) | Three grants were approved and three are active. Who gained owner access? | [Access Review Diff](https://github.com/dkupratis-debug/access-review-diff) |
 
-I ran the same commit twice in Chromium and deliberately left checkout out of the second run. The count dropped from 12 to 9. My Python tool compared test IDs and flagged **order completion, first name and postal code**.
+The test runs are recorded. The outage and access examples are fictional. All three open without a login.
 
-[**Compare the runs →**](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
+Select **Follow** under my GitHub photo for new demos and the tests behind each fix. Read [why log rotation failed on Windows](https://github.com/dkupratis-debug/log-watcher/pull/14) or subscribe to my [project notes](https://dkupratis-debug.github.io/dave/) by [RSS](https://dkupratis-debug.github.io/dave/feed.xml).
 
 <details>
-<summary>Watch the CI Regression Report line up the test IDs</summary>
+<summary>See the findings and replay the test comparison</summary>
+
+- **Tests.** I deliberately excluded checkout from the second run on the same commit. Comparing test IDs exposed the missing order completion, first name and postal code checks. [Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md).
+- **Outage.** The first failure came at 09:00 UTC. The second triggered detection five minutes later. Raise the threshold to three and the same two failures never open an incident.
+- **Access.** `builder-01` went from maintainer to owner. The old grant disappeared and a new privileged grant appeared.
 
 <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
   <img src="assets/checkout-diff.svg" width="900" alt="Both Chromium runs passed. The second ran 9 of the original 12 tests and omitted order completion, first name and postal code." />
@@ -33,68 +40,13 @@ I ran the same commit twice in Chromium and deliberately left checkout out of th
 
 </details>
 
-## What if the totals match?
-
-Three files went into the backup. Three came back. A setting changed from `read_only=true` to `read_only=false`. An access review tells a similar story. The count stayed at three grants while one account gained owner access.
-
-[**Try Recovery Review →**](https://dkupratis-debug.github.io/labs/recovery-review/) · [Restore Drill source](https://github.com/dkupratis-debug/restore-drill) · [Access Review Diff source](https://github.com/dkupratis-debug/access-review-diff)
-
-## Try another investigation
-
-These demos run in the browser without a login. The incidents and customer records are fictional.
-
-| Question | Try it |
-| --- | --- |
-| Does one successful check prove a full day of uptime? | [Spot the monitoring gap](https://dkupratis-debug.github.io/status-monitor/#example) |
-| Will a second triage run overwrite an agent’s correction? | [Rerun ticket triage](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) |
-| Which invoices need a second look? | [Reconcile seven records](https://dkupratis-debug.github.io/invoice-reconciliation/) |
-
-[Defensive security](#defensive-security) · [Interactive labs](#dispatch-board) · [Experience](#experience) · [Railroad artwork](#railroad-artwork)
-
-## Defensive security
-
-These offline Python tools use fictional data. Each example deliberately returns exit code 1 when it finds something to review.
-
-| Project | What the sample reveals | Evidence |
-| --- | --- | --- |
-| [**Restore Drill**](https://github.com/dkupratis-debug/restore-drill) | One changed file, one missing and one unexpected. The SHA-256 manifest catches all three. | [Compare files](https://dkupratis-debug.github.io/labs/recovery-review/#files) · [Reproduction test](https://github.com/dkupratis-debug/restore-drill/blob/main/tests/test_published_example.py) |
-| [**Access Review Diff**](https://github.com/dkupratis-debug/access-review-diff) | The shift from maintainer to owner appears as a missing grant and an unexpected privileged grant. | [Review access](https://dkupratis-debug.github.io/labs/recovery-review/#access) · [Reproduction test](https://github.com/dkupratis-debug/access-review-diff/blob/main/tests/test_published_example.py) |
-| [**MFA Coverage Review**](https://github.com/dkupratis-debug/mfa-coverage-review) | Two of six enabled accounts have confirmed enrollment and enforcement. One administrator needs verification. | [Decision tests](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/test_review.py) · [Privacy limits](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/SECURITY.md) |
-| [**Certificate Renewal Planner**](https://github.com/dkupratis-debug/certificate-renewal-planner) | One entry expired, two are due and two lack owners. The printable report uses row numbers instead of asset names. | [UTC tests](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_planner.py) · [Report protections](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_report.py) |
-
-<details>
-<summary>Watch a restore check, an access review and a log spike</summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
-    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
-  </picture>
-  <br />
-  <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the Durango animation</a></sub>
-</p>
-
-The animation shows a clean baseline. In the [altered restore](https://dkupratis-debug.github.io/#restore-drill) and [changed access export](https://dkupratis-debug.github.io/#access-review-diff), those checks would flag differences.
-
-[Log Watcher](https://github.com/dkupratis-debug/log-watcher) detects error spikes. Its [Windows rotation fix](https://github.com/dkupratis-debug/log-watcher/pull/14) releases the file between reads so the application can replace it.
-
-</details>
-
-<details>
-<summary>More defensive tools</summary>
-
-- [Public Release Check](https://dkupratis-debug.github.io/#public-release-check) flags potential disclosures and reports the rule and location with matched text omitted.
-- [Incident Timeline](https://dkupratis-debug.github.io/#incident-timeline) puts incident notes from different time zones in UTC order.
-- [Component Policy Review](https://dkupratis-debug.github.io/#component-policy-review) flags new components, version drift, and license mismatches in a dependency inventory.
-- [Log Share Export](https://dkupratis-debug.github.io/#log-share-export) summarizes HTTP results by hour while excluding individual request details.
-
-</details>
+[Featured projects](#featured-projects) · [Defensive security](#defensive-security) · [Invoice incident](#dispatch-board) · [Experience](#experience) · [Railroad artwork](#railroad-artwork)
 
 ## Featured projects
 
 ### Status Monitor
 
-One successful request gives **100% observed uptime** and **0.35% coverage** for the day. The other 287 five-minute periods tell us nothing.
+In this [monitoring example](https://dkupratis-debug.github.io/status-monitor/#example), one successful request gives **100% observed uptime** and **0.35% coverage** for the day. The other 287 five-minute periods tell us nothing.
 
 <a href="https://dkupratis-debug.github.io/status-monitor/#example">
   <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
@@ -145,6 +97,45 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 
 </details>
 
+## Defensive security
+
+These offline Python tools use fictional data. Each example returns exit code 1 when it finds something to review. In [Recovery Review](https://dkupratis-debug.github.io/labs/recovery-review/), you can simulate corrections without changing any files or permissions.
+
+| Project | What the sample reveals | Evidence |
+| --- | --- | --- |
+| [**Restore Drill**](https://github.com/dkupratis-debug/restore-drill) | Three files went in and three came back. The SHA-256 check flags a changed setting (`read_only=false`), a missing file and an extra one. | [Compare files](https://dkupratis-debug.github.io/labs/recovery-review/#files) · [Reproduction test](https://github.com/dkupratis-debug/restore-drill/blob/main/tests/test_published_example.py) |
+| [**Access Review Diff**](https://github.com/dkupratis-debug/access-review-diff) | Three changed rows produce four grant differences. The report lists unexpected privileged access first. | [Review access](https://dkupratis-debug.github.io/labs/recovery-review/#access) · [Reproduction test](https://github.com/dkupratis-debug/access-review-diff/blob/main/tests/test_published_example.py) |
+| [**MFA Coverage Review**](https://github.com/dkupratis-debug/mfa-coverage-review) | Two of six enabled accounts have confirmed enrollment and enforcement. One administrator needs verification. | [Decision tests](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/test_review.py) · [Privacy limits](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/SECURITY.md) |
+| [**Certificate Renewal Planner**](https://github.com/dkupratis-debug/certificate-renewal-planner) | One entry expired, two are due and two lack owners. The printable report uses row numbers instead of asset names. | [UTC tests](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_planner.py) · [Report protections](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_report.py) |
+
+<details>
+<summary>Watch a restore check, an access review and a log spike</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
+    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
+  </picture>
+  <br />
+  <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the Durango animation</a></sub>
+</p>
+
+The animation shows a clean baseline. In the [altered restore](https://dkupratis-debug.github.io/#restore-drill) and [changed access export](https://dkupratis-debug.github.io/#access-review-diff), those checks would flag differences.
+
+[Log Watcher](https://github.com/dkupratis-debug/log-watcher) detects error spikes. It releases the file between reads so Windows applications can rotate logs.
+
+</details>
+
+<details>
+<summary>More defensive tools</summary>
+
+- [Public Release Check](https://dkupratis-debug.github.io/#public-release-check) flags potential disclosures and reports the rule and location with matched text omitted.
+- [Incident Timeline](https://dkupratis-debug.github.io/#incident-timeline) puts incident notes from different time zones in UTC order.
+- [Component Policy Review](https://dkupratis-debug.github.io/#component-policy-review) flags new components, version drift, and license mismatches in a dependency inventory.
+- [Log Share Export](https://dkupratis-debug.github.io/#log-share-export) summarizes HTTP results by hour while excluding individual request details.
+
+</details>
+
 ## Dispatch Board
 
 <p align="center">
@@ -153,15 +144,12 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
   </a>
 </p>
 
-| Open a lab | What to try |
-| --- | --- |
-| [**Recovery Review**](https://dkupratis-debug.github.io/labs/recovery-review/) | Check a restore and a permission change, simulate a correction, then undo it. |
-| [**Signal Replay**](https://dkupratis-debug.github.io/labs/signal-replay/) | Move the fictional outage replay to 09:05 UTC. Raise the threshold from two failures to three and see how the decision changes. |
-| [**CI Coverage Diff**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both recorded Chromium runs passed. Find the **three missing checkout tests** or compare your own test lists. |
-| [**Incident Log Explorer**](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) | Trace a fictional invoice export across time zones. Find the timeout and the successful retry. |
-| [**Release Readiness**](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export) | Review the staging evidence for the proposed patch and export your release decision. |
+**An invoice export times out. A retry succeeds. Would you ship the patch?** Try this [fictional incident](https://dkupratis-debug.github.io/#invoice-export-walkthrough) in two steps.
 
-[Follow the invoice incident across both labs](https://dkupratis-debug.github.io/#invoice-export-walkthrough) · [Browse the defensive tools](#defensive-security)
+1. [Trace the incident](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) across time zones. Find the timeout and the first successful retry.
+2. [Review the proposed fix](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export) against the staging evidence and export your release decision.
+
+[Explore all five labs](https://dkupratis-debug.github.io/#labs)
 
 ## Experience
 
