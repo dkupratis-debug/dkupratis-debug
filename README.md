@@ -1,56 +1,65 @@
 <h1 align="center">David Kupratis</h1>
 
 <p align="center">
-  <strong>From support tickets to verified fixes.</strong><br />
-  I build Python and TypeScript tools to trace outages and catch gaps in automated tests.
+  <strong>Software engineering · Support tools · QA automation</strong><br />
+  <a href="https://dkupratis-debug.github.io/">Interactive portfolio</a> ·
+  <a href="https://dkupratis-debug.github.io/dave/"><strong>Follow my projects</strong></a> ·
+  <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a> ·
+  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a>
 </p>
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/">Portfolio</a> ·
-  <a href="https://dkupratis-debug.github.io/labs/signal-replay/">Replay an outage</a> ·
-  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
-  <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
-</p>
-
-<p align="center">
-  <a href="https://dkupratis-debug.github.io/#labs">
-    <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
+  <a href="https://dkupratis-debug.github.io/#tour-triage/1">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
+      <img src="assets/durango-still.webp" width="900" alt="An amber locomotive passes a Durango station as a fictional ticket review is saved. Open the interactive ticket triage demo." />
+    </picture>
   </a>
+  <br />
+  <img src="assets/profile-typing.svg" width="475" alt="Python, TypeScript, APIs and QA automation" />
 </p>
 
-I work in model railroad support in Durango, Colorado. Whether I’m troubleshooting a sound decoder or a failed export, I want to know **what changed, how to reproduce it, and which test would catch it next time**.
+I work in model railroad support in Durango, Colorado. A silent locomotive and a failed invoice export start with the same questions for me. What changed? Can I reproduce it? In software, I can turn that answer into a regression test.
 
-## Dispatch Board
+**Try one of my projects in a minute.** These examples run in the browser without a login.
 
-Try a lab in your browser. Each starts with sample data and needs no sign-in.
-
-| Open a lab | What to try |
+| What would you investigate? | Open the demo |
 | --- | --- |
-| [**Signal Replay**](https://dkupratis-debug.github.io/labs/signal-replay/) | Move the fictional outage replay to 09:05 UTC. Raise the threshold from two failures to three and see how the decision changes. |
-| [**CI Coverage Diff**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both recorded Chromium runs passed. Find the **three missing checkout tests** or compare your own test lists. |
-| [**Incident Log Explorer**](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) | Trace a fictional invoice export across time zones. Find the timeout and the successful retry. |
-| [**Release Readiness**](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export) | Review the staging evidence for the proposed patch and export your release decision. |
+| Every check passed. Was the service up all day? | [Spot the gap in monitoring](https://dkupratis-debug.github.io/status-monitor/#example) |
+| A support agent corrected a ticket. Does the next run undo the fix? | [Rerun ticket triage](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) |
+| Both builds passed. Did they run the same tests? | [Compare the two test runs](https://dkupratis-debug.github.io/labs/ci-coverage/) |
 
-[Follow the invoice incident across both labs](https://dkupratis-debug.github.io/#invoice-export-walkthrough) · [Browse the defensive tools](#defensive-security)
+[Defensive security](#defensive-security) · [Interactive labs](#dispatch-board) · [Experience](#experience) · [Subscribe via RSS](https://dkupratis-debug.github.io/dave/feed.xml)
 
 ## Featured projects
 
-### Ticket Triage Service
+### Status Monitor
 
-**Does a person’s correction survive a rerun?** This FastAPI regression test follows a fictional ticket about missing invoices.
+**What does 100% uptime mean if you only checked once?** In this fictional example, a single successful request covers one of 288 five-minute periods in a day.
 
-| Step | Category / priority |
-| --- | --- |
-| Rule suggestion | Billing / Urgent |
-| Agent correction | How-to / Low |
-| After rerunning triage | **How-to / Low** |
+<a href="https://dkupratis-debug.github.io/status-monitor/#example">
+  <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
+</a>
 
-The regression test checks both corrected fields and the agent’s recorded reason.
+I used one PostgreSQL query to give the dashboard and the timeline the same counts. A shared lock prevents two overlapping scheduled runs from counting the same failure twice. The free service can sleep, so the dashboard marks stale checks and leaves missed periods empty.
 
-[Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
+[Compare incident rules](https://dkupratis-debug.github.io/status-monitor/#simulate?scenario=outage&step=2&threshold=2) · [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [PostgreSQL tests](https://github.com/dkupratis-debug/status-monitor/blob/1ff9a52dd68534a3b2a5d7cf12dd074c69d70bba/tests/test_status.py) · [Code and setup](https://github.com/dkupratis-debug/status-monitor)
 
 <details>
-<summary>Watch the Ticket Triage replay</summary>
+<summary>Watch the dashboard replay</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/status-monitor-replay.gif" />
+  <img src="assets/status-monitor.png" alt="Status Monitor dashboard with 24-hour and 7-day uptime, recent check history, and the last recorded check." width="660" />
+</picture>
+
+</details>
+
+### Ticket Triage Service
+
+**A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. My FastAPI regression test checks that a rerun keeps both choices and the agent’s reason.
+
+[Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
 
 <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
   <picture>
@@ -59,7 +68,15 @@ The regression test checks both corrected fields and the agent’s recorded reas
   </picture>
 </a>
 
-</details>
+### CI Regression Report
+
+**A green build can still lose test coverage.** I deliberately left checkout out of the second Chromium run on the same commit. My Python tool compared test IDs and identified exactly which checks disappeared.
+
+<a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
+  <img src="assets/checkout-diff.svg" width="900" alt="Both Chromium runs passed. The second ran 9 of the original 12 tests and omitted order completion, first name and postal code." />
+</a>
+
+[Compare these runs in your browser](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
 
 ### Invoice Reconciliation
 
@@ -74,37 +91,9 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
   </picture>
 </a>
 
-### CI Regression Report
-
-Two Chromium runs used the same commit. The second deliberately left out checkout. My Python tool compared test IDs and flagged the missing order completion, first name, and postal code checks.
-
-```text
-Baseline     12/12 passed
-Candidate      9/9 passed
-Report       3 checkout checks missing
-```
-
-[Compare these runs in your browser](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Reproduce the recorded comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) · [Code](https://github.com/dkupratis-debug/ci-regression-report)
-
-### Status Monitor
-
-The dashboard compares **24-hour and 7-day uptime**, shows the last recorded HTTP check, and marks overdue checks.
-
-[Try the outage simulator](https://dkupratis-debug.github.io/labs/signal-replay/) · [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [Case study](https://dkupratis-debug.github.io/#case-status-monitor) · [Frontend tests](https://github.com/dkupratis-debug/status-monitor/blob/ee6e8d168552a408bbe2edd93e6a2c7c47192f4d/web/src/App.test.tsx#L107-L233) · [Code](https://github.com/dkupratis-debug/status-monitor)
-
-<details>
-<summary>Show the Status Monitor preview</summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/status-monitor-replay.gif" />
-  <img src="assets/status-monitor.png" alt="Status Monitor dashboard with 24-hour and 7-day uptime, recent check history, and the last recorded check." width="660" />
-</picture>
-
-</details>
-
 ## Defensive security
 
-The Durango Defense Lab animation illustrates three fictional checks from my defensive tooling.
+I use fictional examples so reviewers can explore my tools without sharing credentials, customer records or internal logs.
 
 <p align="center">
   <picture>
@@ -129,6 +118,23 @@ The Durango Defense Lab animation illustrates three fictional checks from my def
 
 </details>
 
+## Dispatch Board
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/#labs">
+    <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
+  </a>
+</p>
+
+| Open a lab | What to try |
+| --- | --- |
+| [**Signal Replay**](https://dkupratis-debug.github.io/labs/signal-replay/) | Move the fictional outage replay to 09:05 UTC. Raise the threshold from two failures to three and see how the decision changes. |
+| [**CI Coverage Diff**](https://dkupratis-debug.github.io/labs/ci-coverage/) | Both recorded Chromium runs passed. Find the **three missing checkout tests** or compare your own test lists. |
+| [**Incident Log Explorer**](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) | Trace a fictional invoice export across time zones. Find the timeout and the successful retry. |
+| [**Release Readiness**](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export) | Review the staging evidence for the proposed patch and export your release decision. |
+
+[Follow the invoice incident across both labs](https://dkupratis-debug.github.io/#invoice-export-walkthrough) · [Browse the defensive tools](#defensive-security)
+
 ## Experience
 
 I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and open to software engineering, support engineering, and QA automation roles, including contract work.
@@ -141,28 +147,11 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 
 ## Tech stack
 
-<p>
-  <strong>Build</strong><br />
-  <img src="https://img.shields.io/badge/Python-28628F?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-235A97?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-1F536C?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-006A5E?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-313857?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/PostgreSQL-2C567B?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-</p>
+- **Backend** · Python, FastAPI, Flask and PostgreSQL
+- **Frontend** · TypeScript and React
+- **Testing and delivery** · pytest, Playwright, GitHub Actions, Docker and Linux
 
-<p>
-  <strong>Test</strong><br />
-  <img src="https://img.shields.io/badge/pytest-3B5E79?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Playwright-38705B?style=flat-square&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
-</p>
-
-<p>
-  <strong>Deliver</strong><br />
-  <img src="https://img.shields.io/badge/Docker-145B96?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-43539B?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-6D5525?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" />
-</p>
+[Follow my projects on GitHub or in a feed reader](https://dkupratis-debug.github.io/dave/) · [Open my portfolio](https://dkupratis-debug.github.io/)
 
 ## More projects
 
@@ -216,15 +205,4 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 
 </details>
 
-<details>
-<summary>Show the GitHub contribution animation</summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-</details>
+[View the animated contribution grid](https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake.svg)

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-labelledby="title description">
+  <title id="title">Two passing runs, three missing tests</title>
+  <desc id="description">Chromium ran the same commit twice. The baseline passed all 12 tests. The candidate passed all 9 it ran, but omitted the checkout tests for order completion, first name and postal code.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#132a42"/>
+      <stop offset="1" stop-color="#091727"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", system-ui, sans-serif; font-weight: 600; fill: #f1f7fc; }
+    .heading { font-size: 26px; letter-spacing: -.6px; }
+    .context { font-size: 17px; fill: #b7cce1; }
+    .label { font-size: 20px; }
+    .count { font: bold 20px Consolas, "Liberation Mono", monospace; fill: #8bf4ce; }
+    .pass { fill: #79e3be; }
+    .missing { fill: #362c28; stroke: #ffbd73; stroke-width: 2.5; stroke-dasharray: 5 3.25; }
+    .summary { font-size: 19px; fill: #ffca89; }
+    .test { font-size: 18px; }
+    @keyframes run {
+      from { opacity: .15; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes compare {
+      from { opacity: .24; }
+      to { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .pass circle { animation: run .34s ease-out backwards; }
+      .pass circle:nth-child(2) { animation-delay: .09s; }
+      .pass circle:nth-child(3) { animation-delay: .18s; }
+      .pass circle:nth-child(4) { animation-delay: .27s; }
+      .pass circle:nth-child(5) { animation-delay: .36s; }
+      .pass circle:nth-child(6) { animation-delay: .45s; }
+      .pass circle:nth-child(7) { animation-delay: .54s; }
+      .pass circle:nth-child(8) { animation-delay: .63s; }
+      .pass circle:nth-child(9) { animation-delay: .72s; }
+      .pass circle:nth-child(10) { animation-delay: .81s; }
+      .pass circle:nth-child(11) { animation-delay: .90s; }
+      .pass circle:nth-child(12) { animation-delay: .99s; }
+      #candidate { animation: compare .65s .85s ease-out backwards; }
+      #omissions { animation: compare .55s 1.55s ease-out backwards; }
+      #findings { animation: run .52s 1.9s ease-out backwards; }
+    }
+  </style>
+  <rect width="900" height="248" rx="18" fill="url(#night)"/>
+  <path d="M32 65H868M32 186H868" stroke="#344a60"/>
+  <g fill="none" stroke="#79e3be" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <circle cx="46" cy="35" r="13"/>
+    <path d="m40 35 4 4 8-9"/>
+  </g>
+  <text class="heading" x="75" y="44">Two passing runs, three missing tests</text>
+  <text class="context" x="865" y="42" text-anchor="end">Chromium · Same commit</text>
+  <text class="label" x="33" y="107">Baseline</text>
+  <text class="count" x="258" y="107" text-anchor="end">12/12</text>
+  <text class="label" x="33" y="158">Candidate</text>
+  <text class="count" x="258" y="158" text-anchor="end">9/9</text>
+  <g id="baseline" class="pass">
+    <circle cx="304" cy="100" r="10"/>
+    <circle cx="353" cy="100" r="10"/>
+    <circle cx="402" cy="100" r="10"/>
+    <circle cx="451" cy="100" r="10"/>
+    <circle cx="500" cy="100" r="10"/>
+    <circle cx="549" cy="100" r="10"/>
+    <circle cx="598" cy="100" r="10"/>
+    <circle cx="647" cy="100" r="10"/>
+    <circle cx="696" cy="100" r="10"/>
+    <circle cx="745" cy="100" r="10"/>
+    <circle cx="794" cy="100" r="10"/>
+    <circle cx="843" cy="100" r="10"/>
+  </g>
+  <g id="candidate" class="pass">
+    <circle cx="304" cy="151" r="10"/>
+    <circle cx="353" cy="151" r="10"/>
+    <circle cx="402" cy="151" r="10"/>
+    <circle cx="451" cy="151" r="10"/>
+    <circle cx="500" cy="151" r="10"/>
+    <circle cx="549" cy="151" r="10"/>
+    <circle cx="598" cy="151" r="10"/>
+    <circle cx="647" cy="151" r="10"/>
+    <circle cx="696" cy="151" r="10"/>
+  </g>
+  <g id="omissions">
+    <rect x="721" y="129" width="146" height="44" rx="12" fill="#ffbd73" opacity=".09"/>
+    <g class="missing">
+      <circle cx="745" cy="151" r="10.5"/>
+      <circle cx="794" cy="151" r="10.5"/>
+      <circle cx="843" cy="151" r="10.5"/>
+    </g>
+    <path d="M741 151h8m41 0h8m41 0h8" stroke="#ffbd73" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g id="findings">
+    <text class="summary" x="33" y="222">Missing checkout tests</text>
+    <text class="test" x="294" y="222">Order completion</text>
+    <text class="test" x="534" y="222">First name</text>
+    <text class="test" x="732" y="222">Postal code</text>
+    <path d="M489 207v19M679 207v19" stroke="#506881" stroke-width="2"/>
+  </g>
+</svg>
