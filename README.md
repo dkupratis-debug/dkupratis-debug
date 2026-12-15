@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://dkupratis-debug.github.io/journal/"><strong>Blog</strong></a> ·
   <a href="https://dkupratis-debug.github.io/#case-tests">Missing tests</a> ·
   <a href="https://dkupratis-debug.github.io/#case-outage">Outage timing</a> ·
   <a href="https://dkupratis-debug.github.io/#case-access">Unexpected access</a> ·
@@ -18,7 +19,7 @@
 
 I’m **Dave Kupratis**. I draw on [20+ years in IT](#experience) to turn support tickets into regression tests with Python and TypeScript.
 
-Select **Follow** on my profile for new demos. [Read my project notes](https://dkupratis-debug.github.io/dave/) · [Subscribe by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
+Select **Follow** for new demos. [Project notes](https://dkupratis-debug.github.io/dave/) · [Articles and updates by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
 
 **Languages** · [Full developer stack ↓](#developer-stack) · [Projects by role ↓](#what-changed)
 
@@ -41,6 +42,8 @@ When a model locomotive stops on my workbench in Durango, I check what changed. 
 | **Defensive security** | [Who gained owner access without changing the total?](https://dkupratis-debug.github.io/labs/recovery-review/#access) | [Access test](https://github.com/dkupratis-debug/access-review-diff/blob/317438106688aff28ede7a1e24e5621bf261cd86/tests/test_published_example.py#L21-L28) |
 
 The Chromium runs are recorded. The other examples use fictional data. No login required.
+
+Browse related work in [software engineering](https://dkupratis-debug.github.io/#role-software), [QA automation](https://dkupratis-debug.github.io/#role-qa) or [support engineering](https://dkupratis-debug.github.io/#role-support).
 
 <details>
 <summary>See the three homepage findings and replay the test comparison</summary>
@@ -153,6 +156,14 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 </a>
 
 </details>
+
+## Engineering journal
+
+- [Both runs passed. Where did checkout go?](https://dkupratis-debug.github.io/journal/missing-tests/) I compared test IDs after a faster run dropped three checkout checks.
+- [One check, 100% uptime and 287 blind spots](https://dkupratis-debug.github.io/journal/uptime-gaps/) How I measure gaps in a day of monitoring.
+- [The log reader that got in the way](https://dkupratis-debug.github.io/journal/windows-log-rotation/) Why a Python reader had to release its file handle between polls on Windows.
+
+[Read the blog](https://dkupratis-debug.github.io/journal/) · [Follow in an RSS reader](https://dkupratis-debug.github.io/dave/#rss)
 
 ## Defensive security
 
