@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
 </p>
 
-I’m **Dave Kupratis**. I draw on [20+ years in IT](#experience) to turn support tickets into regression tests with Python and TypeScript.
+I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)**. I build Python APIs and TypeScript tools for QA automation. I draw on [20+ years in IT](#experience) to turn support tickets into regression tests.
 
 Select **Follow** for new demos. [Project notes](https://dkupratis-debug.github.io/dave/) · [Articles and updates by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
 
@@ -34,12 +34,12 @@ Select **Follow** for new demos. [Project notes](https://dkupratis-debug.github.
 
 When a model locomotive stops on my workbench in Durango, I check what changed. I do the same with software. Pick a question to investigate, then check my work.
 
-| Role or focus | Try a demo | Verify the result |
+| Read a walkthrough | Try a demo | Verify the result |
 | --- | --- | --- |
-| **Software engineering** | [Does a manual correction survive another triage run?](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) | [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) |
-| **QA automation** | [Which three checkout tests disappeared?](https://dkupratis-debug.github.io/labs/ci-coverage/) | [Recorded runs](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) |
-| **Support engineering** | [Why can 100% uptime hide gaps in monitoring?](https://dkupratis-debug.github.io/status-monitor/#example) | [Coverage test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_status.py#L225-L242) |
-| **Defensive security** | [Who gained owner access without changing the total?](https://dkupratis-debug.github.io/labs/recovery-review/#access) | [Access test](https://github.com/dkupratis-debug/access-review-diff/blob/317438106688aff28ede7a1e24e5621bf261cd86/tests/test_published_example.py#L21-L28) |
+| **[Software engineering](https://dkupratis-debug.github.io/software-engineer/)** | [Does a manual correction survive another triage run?](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) | [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) |
+| **[QA automation](https://dkupratis-debug.github.io/qa-automation/)** | [Which three checkout tests disappeared?](https://dkupratis-debug.github.io/labs/ci-coverage/) | [Recorded runs](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) |
+| **[Support engineering](https://dkupratis-debug.github.io/support-engineer/)** | [Why can 100% uptime hide gaps in monitoring?](https://dkupratis-debug.github.io/status-monitor/#example) | [Coverage test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_status.py#L225-L242) |
+| **[Defensive security](https://dkupratis-debug.github.io/cybersecurity/)** | [Who gained owner access without changing the total?](https://dkupratis-debug.github.io/labs/recovery-review/#access) | [Access test](https://github.com/dkupratis-debug/access-review-diff/blob/317438106688aff28ede7a1e24e5621bf261cd86/tests/test_published_example.py#L21-L28) |
 
 The Chromium runs are recorded. The other examples use fictional data. No login required.
 
