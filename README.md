@@ -19,7 +19,7 @@
 
 I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)**. I build Python APIs and TypeScript tools for QA automation. I draw on [20+ years in IT](#experience) to turn support tickets into regression tests.
 
-Select **Follow** for new demos. [Project notes](https://dkupratis-debug.github.io/dave/) · [Articles and updates by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
+Select **Follow** for debugging walkthroughs and tests you can reuse. [Project notes](https://dkupratis-debug.github.io/dave/) · [Articles and updates by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
 
 **Languages** · [Full developer stack ↓](#developer-stack) · [Projects by role ↓](#what-changed)
 
@@ -43,7 +43,7 @@ When a model locomotive stops on my workbench in Durango, I check what changed. 
 
 The Chromium runs are recorded. The other examples use fictional data. No login required.
 
-Browse related work in [software engineering](https://dkupratis-debug.github.io/#role-software), [QA automation](https://dkupratis-debug.github.io/#role-qa) or [support engineering](https://dkupratis-debug.github.io/#role-support).
+Browse related work in [software engineering](https://dkupratis-debug.github.io/#role-software), [QA automation](https://dkupratis-debug.github.io/#role-qa), [support engineering](https://dkupratis-debug.github.io/#role-support) or [cybersecurity](https://dkupratis-debug.github.io/#role-security).
 
 <details>
 <summary>See the three homepage findings and replay the test comparison</summary>
@@ -108,6 +108,8 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 
 **A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. The API generates an override message from those choices. My regression test checks that rerunning triage preserves both choices and the message.
 
+**[Permissions test](https://github.com/dkupratis-debug/ticket-triage-service/blob/56b37d4a32be4ee8fc4bab2e173f425792c71fba/tests/test_auth.py#L122-L171)** · Agents can open a ticket. Only an admin can close it.
+
 [Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
 
 <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
@@ -120,6 +122,8 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 ### Status Monitor
 
 In this [monitoring example](https://dkupratis-debug.github.io/status-monitor/#example), one successful request gives **100% observed uptime** and **0.35% coverage** for the day. The other 287 five-minute periods tell us nothing.
+
+**[Limited output test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_internal.py#L106-L131)** · The scheduled check returns three counts and leaves out the monitored URLs.
 
 <a href="https://dkupratis-debug.github.io/status-monitor/#example">
   <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
@@ -143,6 +147,8 @@ One PostgreSQL query calculates the dashboard counts. The API timer and schedule
 
 Compare a source CSV with a ledger export in the browser. The sample shows **2 matches and 5 invoices to review** across missing records, a duplicate, and amount or currency mismatches. Select **Include matches** to see all seven rows.
 
+**[CSV validation test](https://github.com/dkupratis-debug/invoice-reconciliation/blob/afbbb35e857acd5ae41daf9bfdb8cda5fd59909d/reconcile.test.mjs#L52-L65)** · An invalid row produces a line number without repeating the row in the error.
+
 [Try the sample](https://dkupratis-debug.github.io/invoice-reconciliation/) · [Code](https://github.com/dkupratis-debug/invoice-reconciliation)
 
 <details>
@@ -157,11 +163,19 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 
 </details>
 
+### CI Regression Report
+
+Both Chromium runs passed. Comparing test IDs revealed three missing checkout checks in the second run. [Compare the runs](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Run the Python example](https://dkupratis-debug.github.io/journal/missing-tests/#example)
+
+**[Invalid input test](https://github.com/dkupratis-debug/ci-regression-report/blob/0cea83679d4a8d9724ce233a7760949c4a817bd7/tests/test_ci_regression_report.py#L116-L128)** · An unknown test status stops the report. The error leaves out the test ID.
+
 ## Engineering journal
 
-- [Both runs passed. Where did checkout go?](https://dkupratis-debug.github.io/journal/missing-tests/) I compared test IDs after a faster run dropped three checkout checks.
-- [One check, 100% uptime and 287 blind spots](https://dkupratis-debug.github.io/journal/uptime-gaps/) How I measure gaps in a day of monitoring.
-- [The log reader that got in the way](https://dkupratis-debug.github.io/journal/windows-log-rotation/) Why a Python reader had to release its file handle between polls on Windows.
+Try each example with Python’s standard library.
+
+- [How to Detect Missing Playwright Tests in CI](https://dkupratis-debug.github.io/journal/missing-tests/) · [Compare test IDs](https://dkupratis-debug.github.io/journal/missing-tests/#example)
+- [How to Measure Uptime When Checks Go Missing](https://dkupratis-debug.github.io/journal/uptime-gaps/) · [Calculate coverage](https://dkupratis-debug.github.io/journal/uptime-gaps/#example)
+- [How to Read Rotating Log Files on Windows with Python](https://dkupratis-debug.github.io/journal/windows-log-rotation/) · [Try log rotation](https://dkupratis-debug.github.io/journal/windows-log-rotation/#example)
 
 [Read the blog](https://dkupratis-debug.github.io/journal/) · [Follow in an RSS reader](https://dkupratis-debug.github.io/dave/#rss)
 

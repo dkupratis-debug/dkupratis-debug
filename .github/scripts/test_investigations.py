@@ -25,7 +25,7 @@ class ProfileNavigationTests(unittest.TestCase):
         self.assertIn(f'href="{SITE}journal/"', INTRO)
         for slug in ("missing-tests", "uptime-gaps", "windows-log-rotation"):
             self.assertIn(f"({SITE}journal/{slug}/)", FINDINGS)
-        for role in ("software", "qa", "support"):
+        for role in ("software", "qa", "support", "security"):
             self.assertIn(f"({SITE}#role-{role})", FINDINGS)
 
     def test_languages_and_follow_options_stay_in_the_intro(self):
