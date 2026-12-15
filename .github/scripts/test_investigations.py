@@ -16,6 +16,11 @@ class ProfileNavigationTests(unittest.TestCase):
                 self.assertIn(f'href="{question}"', INTRO)
                 self.assertIn(f"({question}/result)", FINDINGS)
 
+    def test_public_walkthrough_links(self):
+        self.assertIn(f"({SITE}about-david-kupratis/)", INTRO)
+        for slug in ("software-engineer", "qa-automation", "support-engineer", "cybersecurity"):
+            self.assertIn(f"({SITE}{slug}/)", FINDINGS)
+
     def test_blog_and_role_links(self):
         self.assertIn(f'href="{SITE}journal/"', INTRO)
         for slug in ("missing-tests", "uptime-gaps", "windows-log-rotation"):

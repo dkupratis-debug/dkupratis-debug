@@ -19,9 +19,11 @@ class RoleLinksTests(unittest.TestCase):
             ('Defensive security', 'labs/recovery-review/#access', 'access-review-diff', 'tests/test_published_example.py'),
         ]
         self.assertEqual(len(rows), len(examples))
-        for (label, demo, proof), (role, path, repo, file) in zip(rows, examples):
+        guides = ('software-engineer', 'qa-automation', 'support-engineer', 'cybersecurity')
+        self.assertEqual(len(rows), len(guides))
+        for (label, demo, proof), (role, path, repo, file), slug in zip(rows, examples, guides):
             with self.subTest(role=role):
-                self.assertEqual(label, role)
+                self.assertEqual(label, f'[{role}](https://dkupratis-debug.github.io/{slug}/)')
                 self.assertIn(f'(https://dkupratis-debug.github.io/{path})', demo)
                 self.assertRegex(proof, rf'\(https://github\.com/dkupratis-debug/{repo}/blob/[a-f0-9]{{40}}/{re.escape(file)}(?:#L\d+-L\d+)?\)')
 
