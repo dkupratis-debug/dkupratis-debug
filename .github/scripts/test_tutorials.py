@@ -1,4 +1,4 @@
-"""Keep the journal, experience and in-progress project notes easy to check."""
+"""Keep the journal, experience and released project notes easy to check."""
 import unittest
 from pathlib import Path
 
@@ -31,7 +31,7 @@ class TutorialTests(unittest.TestCase):
         ):
             self.assertIn(role, experience)
 
-    def test_other_public_projects_and_in_progress_action(self):
+    def test_other_public_projects_and_released_action(self):
         featured = README.split("## Featured projects", 1)[1].split("\n## ", 1)[0]
         for repo in (
             "support-qa-toolkit",
@@ -45,7 +45,9 @@ class TutorialTests(unittest.TestCase):
             self.assertIn(GITHUB + repo, featured)
         line = next(item for item in README.splitlines() if "log-spike-action" in item)
         self.assertIn(GITHUB + "log-spike-action", line)
-        self.assertIn("in progress", line)
+        self.assertNotIn("in progress", line.lower())
+        self.assertIn("released GitHub Action", line)
+        self.assertIn("dkupratis-debug/log-spike-action@v1", line)
 
 
 if __name__ == "__main__":

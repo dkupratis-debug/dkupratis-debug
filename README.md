@@ -24,7 +24,7 @@ I’m **Dave Kupratis**, a software engineer in Durango, Colorado. I build Pytho
 | [**CI Regression Report**](https://github.com/dkupratis-debug/ci-regression-report) | Compares CI test reports by test ID to catch new failures, skipped checks and lost coverage. In the recorded example it found 3 missing checkout tests. | Python · JSON | [Walkthrough](https://dkupratis-debug.github.io/labs/ci-coverage/) |
 | [**FlaskAppEnhanced**](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app scaffold with CSRF protection, rate limits, security headers, tests and CI. | Flask · pytest · Ruff | [Code](https://github.com/dkupratis-debug/FlaskAppEnhanced) |
 
-**Also:** [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) (turns sample tickets into structured bug reports) · [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) (pytest API contract tests) · [Log Watcher](https://github.com/dkupratis-debug/log-watcher) (flags error spikes in growing logs) · [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) (GitHub Action for error spikes in CI logs, in progress)
+**Also:** [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) (turns sample tickets into structured bug reports) · [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) (pytest API contract tests) · [Log Watcher](https://github.com/dkupratis-debug/log-watcher) (flags error spikes in growing logs) · [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) (released GitHub Action for error spikes in CI logs, usable as dkupratis-debug/log-spike-action@v1)
 
 <details>
 <summary>Defensive security tools (offline Python, fictional data)</summary>
