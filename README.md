@@ -2,7 +2,7 @@
   <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
     <picture>
       <source media="(max-width: 620px)" srcset="assets/sunset-run-mobile.svg" />
-      <img src="assets/sunset-run.svg" width="1000" alt="David Kupratis, software engineering and QA automation in Durango. A train crosses a trestle as two passing runs reveal three missing checkout tests. Compare the runs." />
+      <img src="assets/sunset-run.svg" width="1000" alt="Animated steam train crossing a Durango trestle while a panel compares two Chromium runs, 12 tests then 9, with three checkout tests missing." />
     </picture>
   </a>
 </p>
@@ -10,7 +10,7 @@
 ### Software engineer · Python, TypeScript, APIs and QA automation
 
 <p align="center">
-  <img src="assets/profile-typing.svg" width="475" alt="Python, TypeScript, APIs and QA automation" />
+  <img src="assets/profile-typing.svg" width="475" alt="Animated text typing Python, TypeScript, APIs, and QA automation." />
 </p>
 
 <p align="center">
@@ -30,10 +30,10 @@ Select **Follow** for debugging walkthroughs and tests you can reuse. [Project n
 **Languages** · [Full developer stack ↓](#developer-stack) · [Projects by role ↓](#what-changed)
 
 <p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
-  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python logo" title="Python · Ticket Triage API" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript logo" title="TypeScript · Typed API client" /></a>
+  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript logo" title="JavaScript · Invoice matching" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL logo" title="SQL · Dashboard queries" /></a>
 </p>
 
 ## Featured projects
@@ -51,25 +51,25 @@ Select **Follow** for debugging walkthroughs and tests you can reuse. [Project n
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
-    <img src="assets/ticket-triage-featured-replay.gif" width="820" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." />
+    <img src="assets/ticket-triage-featured-replay.gif" width="820" alt="Animation of a fictional missing-invoices ticket. Rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." />
   </a>
 </p>
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
-    <img src="assets/invoice-reconciliation-replay.gif" width="500" alt="Fictional invoice comparison. Selecting Include matches displays all seven invoice IDs, with two matches and five to review." />
+    <img src="assets/invoice-reconciliation-replay.gif" width="500" alt="Animation of a fictional invoice comparison showing two matches and five invoices to review." />
   </a>
 </p>
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/status-monitor/#example">
-    <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
+    <img src="assets/status-window.svg" width="900" alt="Animated diagram: one successful check shows 100% observed uptime and 0.35% coverage, leaving 287 periods unknown." />
   </a>
 </p>
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/status-monitor/">
-    <img src="assets/status-monitor-replay.gif" width="660" alt="Status Monitor dashboard with 24-hour and 7-day uptime, recent check history, and the last recorded check." />
+    <img src="assets/status-monitor-replay.gif" width="660" alt="Animation of the Status Monitor dashboard with 24-hour and 7-day uptime, recent checks, and the last recorded check." />
   </a>
 </p>
 
@@ -79,27 +79,27 @@ Select **Follow** for debugging walkthroughs and tests you can reuse. [Project n
 **Railroad scenes**
 
 <p align="center">
-  <img src="assets/durango-motion.webp" width="900" alt="An amber locomotive passes a Durango station." />
+  <img src="assets/durango-motion.webp" width="900" alt="Animation of an amber locomotive passing a Durango station." />
 </p>
 
 <p align="center">
-  <img src="assets/colorado-rail-arrival.webp" width="720" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" />
+  <img src="assets/colorado-rail-arrival.webp" width="720" alt="Animation of a model switcher arriving on a Colorado mountain railroad at blue hour." />
 </p>
 
 <p align="center">
-  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled" />
+  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled." />
 </p>
 
 <p align="center">
-  <img src="assets/dispatch-profile-motion.webp" width="680" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." />
+  <img src="assets/dispatch-profile-motion.webp" width="680" alt="Animation of a railroad dispatch studio. Two locomotives arrive in the mountains as a terminal reads Ticket In, Tests Pass, and Route Clear." />
 </p>
 
 <p align="center">
-  <img src="assets/durango-defense-motion.webp" width="700" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." />
+  <img src="assets/durango-defense-motion.webp" width="700" alt="Animation of a fictional defensive-security scene: an amber 44-tonner and a teal switcher, with a terminal typing Hash Match, Grants OK, and Spike Flagged." />
 </p>
 
 <p align="center">
-  <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
+  <img src="assets/durango-express.svg" width="960" alt="Animated steam train crossing a Colorado trestle at twilight." />
 </p>
 
 ## What changed?
@@ -125,7 +125,7 @@ Browse related work in [software engineering](https://dkupratis-debug.github.io/
 - **Access.** `builder-01` went from maintainer to owner. That change accounts for [two of four grant differences](https://dkupratis-debug.github.io/#case-access/result).
 
 <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
-  <img src="assets/checkout-diff.svg" width="900" alt="Both Chromium runs passed. The second ran 9 of the original 12 tests and omitted order completion, first name and postal code." />
+  <img src="assets/checkout-diff.svg" width="900" alt="Diagram of two Chromium runs that both passed. The second ran 9 of 12 tests and omitted order completion, first name, and postal code." />
 </a>
 
 </details>
@@ -139,37 +139,37 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 **Languages**
 
 <p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
-  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python logo" title="Python · Ticket Triage API" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript logo" title="TypeScript · Typed API client" /></a>
+  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript logo" title="JavaScript · Invoice matching" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL logo" title="SQL · Dashboard queries" /></a>
 </p>
 
 **Web UI**
 
 <p>
-  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/index.html"><img src="assets/stack/html5.svg" height="44" alt="HTML" title="HTML · Portfolio markup" /></a>
-  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/style.css"><img src="assets/stack/css3.svg" height="44" alt="CSS" title="CSS · Responsive layouts" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/App.tsx#L1-L35"><img src="assets/stack/react.svg" height="44" alt="React" title="React · Triage interface" /></a>
+  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/index.html"><img src="assets/stack/html5.svg" height="44" alt="HTML logo" title="HTML · Portfolio markup" /></a>
+  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/style.css"><img src="assets/stack/css3.svg" height="44" alt="CSS logo" title="CSS · Responsive layouts" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/App.tsx#L1-L35"><img src="assets/stack/react.svg" height="44" alt="React logo" title="React · Triage interface" /></a>
 </p>
 
 **APIs and data**
 
 <p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/fastapi.svg" height="44" alt="FastAPI" title="FastAPI · Ticket routes" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/app/__init__.py#L8-L91"><img src="assets/stack/flask.svg" height="44" alt="Flask" title="Flask · Application setup" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/postgresql.svg" height="44" alt="PostgreSQL" title="PostgreSQL · Test database" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/db.py#L5-L19"><img src="assets/stack/sqlalchemy.svg" height="44" alt="SQLAlchemy" title="SQLAlchemy · Database sessions" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/fastapi.svg" height="44" alt="FastAPI logo" title="FastAPI · Ticket routes" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/app/__init__.py#L8-L91"><img src="assets/stack/flask.svg" height="44" alt="Flask logo" title="Flask · Application setup" /></a>
+  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/postgresql.svg" height="44" alt="PostgreSQL logo" title="PostgreSQL · Test database" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/db.py#L5-L19"><img src="assets/stack/sqlalchemy.svg" height="44" alt="SQLAlchemy logo" title="SQLAlchemy · Database sessions" /></a>
 </p>
 
 **Testing and delivery**
 
 <p>
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/pytest.svg" height="44" alt="pytest" title="pytest · Checkout tests" /></a>
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/playwright.svg" height="44" alt="Playwright" title="Playwright · Browser automation" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/githubactions.svg" height="44" alt="GitHub Actions" title="GitHub Actions · CI workflow" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/Dockerfile"><img src="assets/stack/docker.svg" height="44" alt="Docker" title="Docker · API container" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/linux.svg" height="44" alt="Linux" title="Linux · Ubuntu CI runner" /></a>
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/pytest.svg" height="44" alt="pytest logo" title="pytest · Checkout tests" /></a>
+  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/playwright.svg" height="44" alt="Playwright logo" title="Playwright · Browser automation" /></a>
+  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/githubactions.svg" height="44" alt="GitHub Actions logo" title="GitHub Actions · CI workflow" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/Dockerfile"><img src="assets/stack/docker.svg" height="44" alt="Docker logo" title="Docker · API container" /></a>
+  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/linux.svg" height="44" alt="Linux logo" title="Linux · Ubuntu CI runner" /></a>
 </p>
 
 [View the stack on my portfolio](https://dkupratis-debug.github.io/#skills) · [Project notes](https://dkupratis-debug.github.io/dave/) · [Icon credits](assets/stack/NOTICE.txt)
@@ -177,20 +177,20 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 ## Tech stack
 
 <p>
-  <img src="assets/stack/python.svg" height="40" alt="Python" title="Python" />
-  <img src="assets/stack/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />
-  <img src="assets/stack/javascript.svg" height="40" alt="JavaScript" title="JavaScript" />
-  <img src="assets/stack/sql.svg" height="40" alt="SQL" title="SQL" />
-  <img src="assets/stack/fastapi.svg" height="40" alt="FastAPI" title="FastAPI" />
-  <img src="assets/stack/flask.svg" height="40" alt="Flask" title="Flask" />
-  <img src="assets/stack/react.svg" height="40" alt="React" title="React" />
-  <img src="assets/stack/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="assets/stack/sqlalchemy.svg" height="40" alt="SQLAlchemy" title="SQLAlchemy" />
-  <img src="assets/stack/pytest.svg" height="40" alt="pytest" title="pytest" />
-  <img src="assets/stack/playwright.svg" height="40" alt="Playwright" title="Playwright" />
-  <img src="assets/stack/githubactions.svg" height="40" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="assets/stack/docker.svg" height="40" alt="Docker" title="Docker" />
-  <img src="assets/stack/linux.svg" height="40" alt="Linux" title="Linux" />
+  <img src="assets/stack/python.svg" height="40" alt="Python logo" title="Python" />
+  <img src="assets/stack/typescript.svg" height="40" alt="TypeScript logo" title="TypeScript" />
+  <img src="assets/stack/javascript.svg" height="40" alt="JavaScript logo" title="JavaScript" />
+  <img src="assets/stack/sql.svg" height="40" alt="SQL logo" title="SQL" />
+  <img src="assets/stack/fastapi.svg" height="40" alt="FastAPI logo" title="FastAPI" />
+  <img src="assets/stack/flask.svg" height="40" alt="Flask logo" title="Flask" />
+  <img src="assets/stack/react.svg" height="40" alt="React logo" title="React" />
+  <img src="assets/stack/postgresql.svg" height="40" alt="PostgreSQL logo" title="PostgreSQL" />
+  <img src="assets/stack/sqlalchemy.svg" height="40" alt="SQLAlchemy logo" title="SQLAlchemy" />
+  <img src="assets/stack/pytest.svg" height="40" alt="pytest logo" title="pytest" />
+  <img src="assets/stack/playwright.svg" height="40" alt="Playwright logo" title="Playwright" />
+  <img src="assets/stack/githubactions.svg" height="40" alt="GitHub Actions logo" title="GitHub Actions" />
+  <img src="assets/stack/docker.svg" height="40" alt="Docker logo" title="Docker" />
+  <img src="assets/stack/linux.svg" height="40" alt="Linux logo" title="Linux" />
 </p>
 
 **Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
@@ -208,7 +208,7 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/ticket-triage-featured-replay.gif" />
-    <img src="assets/ticket-triage-featured-still.webp" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
+    <img src="assets/ticket-triage-featured-still.webp" alt="Still of a fictional missing-invoices ticket. Rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
   </picture>
 </a>
 
@@ -219,7 +219,7 @@ In this [monitoring example](https://dkupratis-debug.github.io/status-monitor/#e
 **[Limited output test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_internal.py#L106-L131)** · The scheduled check returns three counts and leaves out the monitored URLs.
 
 <a href="https://dkupratis-debug.github.io/status-monitor/#example">
-  <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
+  <img src="assets/status-window.svg" width="900" alt="Animated diagram: one successful check shows 100% observed uptime and 0.35% coverage, leaving 287 periods unknown." />
 </a>
 
 One PostgreSQL query calculates the dashboard counts. The API timer and scheduled workflow take the same [PostgreSQL advisory lock](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/src/status_monitor/checker.py#L225-L240) before checking which monitors are due. This keeps overlapping runs from counting a failure twice. When the service wakes up, it records one current check per due monitor and leaves missed periods empty.
@@ -231,7 +231,7 @@ One PostgreSQL query calculates the dashboard counts. The API timer and schedule
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="assets/status-monitor-replay.gif" />
-  <img src="assets/status-monitor.png" alt="Status Monitor dashboard with 24-hour and 7-day uptime, recent check history, and the last recorded check." width="660" />
+  <img src="assets/status-monitor.png" alt="Still of the Status Monitor dashboard with 24-hour and 7-day uptime, recent checks, and the last recorded check." width="660" />
 </picture>
 
 </details>
@@ -250,7 +250,7 @@ Compare a source CSV with a ledger export in the browser. The sample shows **2 m
 <a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/invoice-reconciliation-replay.gif" />
-    <img src="assets/invoice-reconciliation-still.webp" alt="Fictional invoice comparison. Selecting Include matches displays all seven invoice IDs, with two matches and five to review." width="500" />
+    <img src="assets/invoice-reconciliation-still.webp" alt="Still of a fictional invoice comparison showing two matches and five invoices to review." width="500" />
   </picture>
 </a>
 
@@ -289,7 +289,7 @@ These offline Python tools use fictional data. Each example returns exit code 1 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
-    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
+    <img src="assets/durango-defense-still.webp" alt="Still of a fictional defensive-security scene: an amber 44-tonner and a teal switcher, with a terminal reading Hash Match, Grants OK, and Spike Flagged." width="700" />
   </picture>
   <br />
   <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the Durango animation</a></sub>
@@ -315,7 +315,7 @@ The animation shows a clean baseline. In the [altered restore](https://dkupratis
 
 <p align="center">
   <a href="https://dkupratis-debug.github.io/#labs">
-    <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
+    <img src="assets/durango-express.svg" width="960" alt="Animated steam train crossing a Colorado trestle at twilight." />
   </a>
 </p>
 
@@ -359,11 +359,11 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
   <a href="https://dkupratis-debug.github.io/#tour-triage/1">
     <picture>
       <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
-      <img src="assets/durango-still.webp" width="900" alt="An amber locomotive passes a Durango station as a fictional ticket review is saved. Open the interactive ticket triage demo." />
+      <img src="assets/durango-still.webp" width="900" alt="Still of an amber locomotive passing a Durango station as a fictional ticket review is saved." />
     </picture>
   </a>
   <br />
-  <img src="assets/profile-typing.svg" width="475" alt="Python, TypeScript, APIs and QA automation" />
+  <img src="assets/profile-typing.svg" width="475" alt="Animated text typing Python, TypeScript, APIs, and QA automation." />
 </p>
 
 </details>
@@ -375,7 +375,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
   <a href="https://dkupratis-debug.github.io/">
     <picture>
       <source media="(prefers-reduced-motion: no-preference)" srcset="assets/colorado-rail-arrival.webp" />
-      <img src="assets/colorado-rail-still.webp" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" width="720" />
+      <img src="assets/colorado-rail-still.webp" alt="Still of a model switcher locomotive on a Colorado mountain railroad at blue hour." width="720" />
     </picture>
   </a>
   <br />
@@ -383,7 +383,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 </p>
 
 <p align="center">
-  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled" />
+  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled." />
 </p>
 
 </details>
@@ -396,7 +396,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
-    <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
+    <img src="assets/dispatch-profile-still.webp" alt="Still of a railroad dispatch studio. Two locomotives arrive in the mountains as a terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
   </picture>
   <br />
   <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a></sub>
@@ -414,5 +414,5 @@ Portfolio: [dkupratis-debug.github.io](https://dkupratis-debug.github.io/) · Li
 Select **Follow** on my profile for project updates.
 
 <p align="center">
-  <img src="assets/fox-workbench-motion.webp" width="680" alt="A fox at a workbench computer. The screen reads Support Lab and Hash Match, with a model train on the shelf." />
+  <img src="assets/fox-workbench-motion.webp" width="680" alt="Animation of a fox at a workbench computer. The screen reads Support Lab and Hash Match, with a model train on the shelf." />
 </p>
