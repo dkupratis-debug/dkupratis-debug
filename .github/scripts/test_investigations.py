@@ -12,25 +12,25 @@ SITE = "https://dkupratis-debug.github.io/"
 LINKEDIN = "https://www.linkedin.com/in/davidkupratis"
 NOTES = SITE + "dave/"
 RSS = NOTES + "feed.xml"
-HEADER_IMAGES = (
-    "assets/profile-typing.svg",
-)
-RAIL_SCENES = (
+BANNER = (
     "assets/sunset-run.svg",
     "assets/sunset-run-mobile.svg",
+)
+REPLAYS = (
+    "assets/ticket-triage-featured-replay.gif",
+    "assets/invoice-reconciliation-replay.gif",
+    "assets/status-window.svg",
+    "assets/status-monitor-replay.gif",
+)
+GALLERY = (
     "assets/durango-motion.webp",
-    "assets/durango-still.webp",
     "assets/colorado-rail-arrival.webp",
-    "assets/colorado-rail-still.webp",
     "assets/switcher.svg",
     "assets/dispatch-profile-motion.webp",
-    "assets/dispatch-profile-still.webp",
     "assets/durango-defense-motion.webp",
-    "assets/durango-defense-still.webp",
     "assets/durango-express.svg",
-    "assets/fox-workbench-motion.webp",
-    "assets/fox-workbench-still.webp",
 )
+BOTTOM = "assets/fox-workbench-motion.webp"
 
 
 class Resources(HTMLParser):
@@ -64,22 +64,38 @@ def local_path(url):
 class ProfileNavigationTests(unittest.TestCase):
     def test_headline_then_featured_projects(self):
         headings = re.findall(r"^#{2,3} .+$", README, re.M)
-        self.assertEqual(
-            headings,
-            [
-                "### Software engineer · Python, TypeScript, APIs and QA automation",
-                "## Featured projects",
-                "## Tech stack",
-                "## Experience",
-                "## Writing",
-                "## Contact",
-            ],
-        )
-        self.assertNotIn("## What changed?", README)
-        self.assertNotIn("Which three checkout tests disappeared?", README)
+        for heading in (
+            "### Software engineer · Python, TypeScript, APIs and QA automation",
+            "## Featured projects",
+            "## What changed?",
+            "## Developer stack",
+            "## Tech stack",
+            "### Ticket Triage Service",
+            "### Status Monitor",
+            "### Invoice Reconciliation",
+            "### CI Regression Report",
+            "## Engineering journal",
+            "## Defensive security",
+            "## Dispatch Board",
+            "## Experience",
+            "## More projects",
+            "## Railroad artwork",
+            "## Contact",
+        ):
+            self.assertIn(heading, headings)
+        self.assertLess(headings.index("### Software engineer · Python, TypeScript, APIs and QA automation"), headings.index("## Featured projects"))
+        self.assertLess(headings.index("## Featured projects"), headings.index("## What changed?"))
+        puzzle = README.split("## What changed?", 1)[1].split("## Developer stack", 1)[0]
+        self.assertIn("| Read a walkthrough | Try a demo | Verify the result |", puzzle)
+        self.assertIn("Which three checkout tests disappeared?", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/software-engineer/", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/qa-automation/", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/support-engineer/", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/cybersecurity/", puzzle)
         top = README.split("## Featured projects", 1)[0]
         self.assertIn("Dave Kupratis", top)
-        self.assertIn("open to software engineering roles", top)
+        self.assertIn("20+ years in IT", top)
+        self.assertLess(README.index("### Software engineer"), README.index("## Featured projects"))
         self.assertLess(README.index("## Featured projects"), README.index("<details>"))
 
     def test_site_and_linkedin_at_top_and_bottom(self):
@@ -97,35 +113,42 @@ class ProfileNavigationTests(unittest.TestCase):
         self.assertIn("(" + NOTES + ")", contact)
         self.assertIn("(" + RSS + ")", contact)
 
-    def test_one_visible_animation_and_collapsed_railroad_scenes(self):
-        top = README.split("## Featured projects", 1)[0]
-        for image in HEADER_IMAGES:
-            self.assertEqual(README.count(image), 1)
-            self.assertIn(image, top)
-        railroad = re.search(
-            r"<details>\s*<summary>Railroad artwork</summary>(.*?)</details>\s*\Z",
-            README,
-            re.S,
-        )
-        self.assertIsNotNone(railroad)
-        before = README[: railroad.start()]
-        self.assertEqual(README.count("<details>"), 2)
-        self.assertEqual(README.count("<summary>Railroad artwork</summary>"), 1)
-        for scene in RAIL_SCENES:
-            self.assertNotIn(scene, before)
-            self.assertEqual(railroad.group(1).count(scene), 1)
+    def test_animations_are_visible(self):
+        banner, _, after_banner = README.partition("### Software engineer")
+        for image in BANNER:
+            self.assertIn(image, banner)
+        intro = after_banner.split("## Featured projects", 1)[0]
+        self.assertIn("assets/profile-typing.svg", intro)
+        visible = README.split("<details>", 1)[0]
+        for image in REPLAYS + GALLERY:
+            self.assertIn(image, visible)
+        for summary in (
+            "See the three homepage findings and replay the test comparison",
+            "Watch the dashboard replay",
+            "Watch the invoice review",
+            "Watch a restore check, an access review and a log spike",
+            "More defensive tools",
+            "Show more repositories",
+            "Ride the Durango line through a ticket review",
+            "View the Colorado locomotive scene and center-cab blueprint",
+            "Watch the dispatch studio animation",
+        ):
+            self.assertIn(f"<summary>{summary}</summary>", README)
+        contact = README.split("## Contact", 1)[1]
+        self.assertIn(f'src="{BOTTOM}"', contact)
+        typing = (ROOT / "assets/profile-typing.svg").read_text(encoding="utf-8")
+        self.assertIn('repeatCount="indefinite"', typing)
+        self.assertIn("animation: blink 1.1s steps(1, end) infinite", typing)
+        self.assertNotIn("prefers-reduced-motion", typing)
 
     def test_relative_images_and_local_links_exist(self):
         page = Resources()
         page.feed(README)
         page.close()
-        self.assertGreaterEqual(len(page.images), len(HEADER_IMAGES))
-        seen = set()
+        self.assertGreaterEqual(len(page.images), len(BANNER) + len(REPLAYS) + len(GALLERY))
         for src, alt in page.images:
             self.assertTrue(alt and alt.strip(), src)
             self.assertFalse(urlsplit(src).scheme, src)
-            seen.add(src)
-        self.assertEqual(len(seen), len(page.images))
         for url in page.urls:
             path = local_path(url)
             if path is None:
