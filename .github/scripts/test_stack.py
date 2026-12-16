@@ -1,4 +1,4 @@
-"""The portfolio shows one labeled row of local technology icons."""
+"""The portfolio keeps the linked language row and the tech-stack row."""
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -13,6 +13,13 @@ DISPLAYED = [
     "postgresql", "sqlalchemy", "pytest", "playwright", "githubactions",
     "docker", "linux",
 ]
+LANGUAGES = ["python", "typescript", "javascript", "sql"]
+SHORTCUT = (
+    'href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"',
+    'href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"',
+    'href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"',
+    'href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"',
+)
 
 
 class StackIcons(HTMLParser):
@@ -27,12 +34,22 @@ class StackIcons(HTMLParser):
 
 
 class StackTests(unittest.TestCase):
-    def test_language_icons_appear_once(self):
+    def test_language_shortcut_and_tech_stack_row(self):
         page = (ROOT / "README.md").read_text(encoding="utf-8")
         before, section = page.split("## Tech stack", 1)
         section, after = section.split("\n## ", 1)
-        self.assertNotIn("assets/stack/", before)
         self.assertNotIn("assets/stack/", after)
+        shortcut = StackIcons()
+        shortcut.feed(before)
+        shortcut.close()
+        shortcut_ids = [Path(src).stem for src, _, _ in shortcut.items]
+        self.assertEqual(shortcut_ids, LANGUAGES)
+        for href in SHORTCUT:
+            self.assertIn(href, before)
+        for src, alt, title in shortcut.items:
+            self.assertEqual(src, "assets/stack/" + Path(src).stem + ".svg")
+            self.assertTrue(alt and alt.strip())
+            self.assertIn("·", title)
         icons = StackIcons()
         icons.feed(section)
         icons.close()

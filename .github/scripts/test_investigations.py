@@ -1,4 +1,5 @@
 """Key profile links, follow options and local images stay valid."""
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -68,6 +69,7 @@ class ProfileNavigationTests(unittest.TestCase):
             headings,
             [
                 "### Software engineer · Python, TypeScript, APIs and QA automation",
+                "## What changed?",
                 "## Featured projects",
                 "## Tech stack",
                 "## Experience",
@@ -75,8 +77,13 @@ class ProfileNavigationTests(unittest.TestCase):
                 "## Contact",
             ],
         )
-        self.assertNotIn("## What changed?", README)
-        self.assertNotIn("Which three checkout tests disappeared?", README)
+        puzzle = README.split("## What changed?", 1)[1].split("## Featured projects", 1)[0]
+        self.assertIn("| Read a walkthrough | Try a demo | Verify the result |", puzzle)
+        self.assertIn("Which three checkout tests disappeared?", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/software-engineer/", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/qa-automation/", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/support-engineer/", puzzle)
+        self.assertIn("https://dkupratis-debug.github.io/cybersecurity/", puzzle)
         top = README.split("## Featured projects", 1)[0]
         self.assertIn("Dave Kupratis", top)
         self.assertIn("open to software engineering roles", top)
@@ -130,12 +137,19 @@ class ProfileNavigationTests(unittest.TestCase):
         page.feed(README)
         page.close()
         self.assertGreaterEqual(len(page.images), len(BANNER) + len(REPLAYS) + len(GALLERY))
-        seen = set()
         for src, alt in page.images:
             self.assertTrue(alt and alt.strip(), src)
             self.assertFalse(urlsplit(src).scheme, src)
-            seen.add(src)
-        self.assertEqual(len(seen), len(page.images))
+        counts = Counter(src for src, _ in page.images)
+        self.assertEqual(
+            {src: n for src, n in counts.items() if n != 1},
+            {
+                "assets/stack/python.svg": 2,
+                "assets/stack/typescript.svg": 2,
+                "assets/stack/javascript.svg": 2,
+                "assets/stack/sql.svg": 2,
+            },
+        )
         for url in page.urls:
             path = local_path(url)
             if path is None:

@@ -20,6 +20,30 @@ I’m **Dave Kupratis**, a software engineer in Durango, Colorado. I build Pytho
   <a href="https://dkupratis-debug.github.io/journal/">Blog</a>
 </p>
 
+## What changed?
+
+When a model locomotive stops on my workbench in Durango, I check what changed. I do the same with software. Pick a question to investigate, then check my work.
+
+| Read a walkthrough | Try a demo | Verify the result |
+| --- | --- | --- |
+| **[Software engineering](https://dkupratis-debug.github.io/software-engineer/)** | [Does a manual correction survive another triage run?](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) | [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) |
+| **[QA automation](https://dkupratis-debug.github.io/qa-automation/)** | [Which three checkout tests disappeared?](https://dkupratis-debug.github.io/labs/ci-coverage/) | [Recorded runs](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) |
+| **[Support engineering](https://dkupratis-debug.github.io/support-engineer/)** | [Why can 100% uptime hide gaps in monitoring?](https://dkupratis-debug.github.io/status-monitor/#example) | [Coverage test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_status.py#L225-L242) |
+| **[Defensive security](https://dkupratis-debug.github.io/cybersecurity/)** | [Who gained owner access without changing the total?](https://dkupratis-debug.github.io/labs/recovery-review/#access) | [Access test](https://github.com/dkupratis-debug/access-review-diff/blob/317438106688aff28ede7a1e24e5621bf261cd86/tests/test_published_example.py#L21-L28) |
+
+The Chromium runs are recorded. The other examples use fictional data. No login required.
+
+Browse related work in [software engineering](https://dkupratis-debug.github.io/#role-software), [QA automation](https://dkupratis-debug.github.io/#role-qa), [support engineering](https://dkupratis-debug.github.io/#role-support) or [cybersecurity](https://dkupratis-debug.github.io/#role-security).
+
+**Languages**
+
+<p>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
+  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
+  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
+  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
+</p>
+
 ## Featured projects
 
 | Project | What it does | Stack | Try it |
