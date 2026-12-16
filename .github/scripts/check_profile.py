@@ -18,7 +18,8 @@ GRID_ATTRIBUTES = {
     "style": set(),
 }
 ART = set("svg g style title desc rect circle path use defs linearGradient radialGradient "
-          "stop ellipse clipPath text tspan pattern".split())
+          "stop ellipse clipPath text tspan pattern animate".split())
+ANIMATED = {"width", "height", "x", "y", "opacity", "fill", "stroke", "transform", "cx", "cy", "r"}
 
 
 def check_svg(path, *, generated=False):
@@ -45,6 +46,8 @@ def check_svg(path, *, generated=False):
             if local == "href" and (not value.startswith("#") or value[1:] not in ids):
                 raise ValueError("reference must point inside this image")
             check_paint(value, ids)
+        if name == "animate" and (node.get("attributeName") or "").lower() not in ANIMATED:
+            raise ValueError("unexpected animated attribute")
         if name == "style":
             css = node.text or ""
             check_paint(re.sub(r"/\*.*?\*/", "", css, flags=re.S), ids)

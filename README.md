@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="assets/sunset-run-mobile.svg" />
+    <img src="assets/sunset-run.svg" width="1000" alt="David Kupratis, software engineering and QA automation in Durango, Colorado." />
+  </picture>
+</p>
+
 ### Software engineer · Python, TypeScript, APIs and QA automation
 
 <p align="center">
@@ -24,6 +31,32 @@ I’m **Dave Kupratis**, a software engineer in Durango, Colorado. I build Pytho
 | [**CI Regression Report**](https://github.com/dkupratis-debug/ci-regression-report) | Compares CI test reports by test ID to catch new failures, skipped checks and lost coverage. In the recorded example it found 3 missing checkout tests. | Python · JSON | [Walkthrough](https://dkupratis-debug.github.io/labs/ci-coverage/) |
 | [**FlaskAppEnhanced**](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app scaffold with CSRF protection, rate limits, security headers, tests and CI. | Flask · pytest · Ruff | [Code](https://github.com/dkupratis-debug/FlaskAppEnhanced) |
 
+**Project replays**
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
+    <img src="assets/ticket-triage-featured-replay.gif" width="820" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
+    <img src="assets/invoice-reconciliation-replay.gif" width="500" alt="Fictional invoice comparison. Selecting Include matches displays all seven invoice IDs, with two matches and five to review." />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/status-monitor/#example">
+    <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/status-monitor/">
+    <img src="assets/status-monitor-replay.gif" width="660" alt="Status Monitor dashboard with 24-hour and 7-day uptime, recent check history, and the last recorded check." />
+  </a>
+</p>
+
 **Also:** [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) (turns sample tickets into structured bug reports) · [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) (pytest API contract tests) · [Log Watcher](https://github.com/dkupratis-debug/log-watcher) (flags error spikes in growing logs) · [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) (released GitHub Action for error spikes in CI logs, usable as dkupratis-debug/log-spike-action@v1)
 
 <details>
@@ -35,6 +68,32 @@ I’m **Dave Kupratis**, a software engineer in Durango, Colorado. I build Pytho
 - [Certificate Renewal Planner](https://github.com/dkupratis-debug/certificate-renewal-planner) sorts a local inventory by expiry and flags renewals without owners.
 
 </details>
+
+**Railroad scenes**
+
+<p align="center">
+  <img src="assets/durango-motion.webp" width="900" alt="An amber locomotive passes a Durango station." />
+</p>
+
+<p align="center">
+  <img src="assets/colorado-rail-arrival.webp" width="720" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" />
+</p>
+
+<p align="center">
+  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled" />
+</p>
+
+<p align="center">
+  <img src="assets/dispatch-profile-motion.webp" width="680" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." />
+</p>
+
+<p align="center">
+  <img src="assets/durango-defense-motion.webp" width="700" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." />
+</p>
+
+<p align="center">
+  <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
+</p>
 
 ## Tech stack
 
@@ -78,57 +137,6 @@ Portfolio: [dkupratis-debug.github.io](https://dkupratis-debug.github.io/) · Li
 
 Select **Follow** on my profile for project updates.
 
-<details>
-<summary>Railroad artwork</summary>
-
 <p align="center">
-  <picture>
-    <source media="(max-width: 620px)" srcset="assets/sunset-run-mobile.svg" />
-    <img src="assets/sunset-run.svg" width="1000" alt="David Kupratis, software engineering and QA automation in Durango, Colorado." />
-  </picture>
+  <img src="assets/fox-workbench-motion.webp" width="680" alt="A fox at a workbench computer. The screen reads Support Lab and Hash Match, with a model train on the shelf." />
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
-    <img src="assets/durango-still.webp" width="900" alt="An amber locomotive passes a Durango station." />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/colorado-rail-arrival.webp" />
-    <img src="assets/colorado-rail-still.webp" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" width="720" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
-    <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
-    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/fox-workbench-motion.webp" />
-    <img src="assets/fox-workbench-still.webp" width="680" alt="A fox at a workbench computer. The screen reads Support Lab and Hash Match, with a model train on the shelf." />
-  </picture>
-</p>
-
-</details>
