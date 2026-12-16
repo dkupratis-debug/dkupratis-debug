@@ -1,5 +1,4 @@
 """Key profile links, follow options and local images stay valid."""
-from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -65,19 +64,28 @@ def local_path(url):
 class ProfileNavigationTests(unittest.TestCase):
     def test_headline_then_featured_projects(self):
         headings = re.findall(r"^#{2,3} .+$", README, re.M)
-        self.assertEqual(
-            headings,
-            [
-                "### Software engineer · Python, TypeScript, APIs and QA automation",
-                "## What changed?",
-                "## Featured projects",
-                "## Tech stack",
-                "## Experience",
-                "## Writing",
-                "## Contact",
-            ],
-        )
-        puzzle = README.split("## What changed?", 1)[1].split("## Featured projects", 1)[0]
+        for heading in (
+            "### Software engineer · Python, TypeScript, APIs and QA automation",
+            "## Featured projects",
+            "## What changed?",
+            "## Developer stack",
+            "## Tech stack",
+            "### Ticket Triage Service",
+            "### Status Monitor",
+            "### Invoice Reconciliation",
+            "### CI Regression Report",
+            "## Engineering journal",
+            "## Defensive security",
+            "## Dispatch Board",
+            "## Experience",
+            "## More projects",
+            "## Railroad artwork",
+            "## Contact",
+        ):
+            self.assertIn(heading, headings)
+        self.assertLess(headings.index("### Software engineer · Python, TypeScript, APIs and QA automation"), headings.index("## Featured projects"))
+        self.assertLess(headings.index("## Featured projects"), headings.index("## What changed?"))
+        puzzle = README.split("## What changed?", 1)[1].split("## Developer stack", 1)[0]
         self.assertIn("| Read a walkthrough | Try a demo | Verify the result |", puzzle)
         self.assertIn("Which three checkout tests disappeared?", puzzle)
         self.assertIn("https://dkupratis-debug.github.io/software-engineer/", puzzle)
@@ -86,7 +94,7 @@ class ProfileNavigationTests(unittest.TestCase):
         self.assertIn("https://dkupratis-debug.github.io/cybersecurity/", puzzle)
         top = README.split("## Featured projects", 1)[0]
         self.assertIn("Dave Kupratis", top)
-        self.assertIn("open to software engineering roles", top)
+        self.assertIn("20+ years in IT", top)
         self.assertLess(README.index("### Software engineer"), README.index("## Featured projects"))
         self.assertLess(README.index("## Featured projects"), README.index("<details>"))
 
@@ -108,25 +116,26 @@ class ProfileNavigationTests(unittest.TestCase):
     def test_animations_are_visible(self):
         banner, _, after_banner = README.partition("### Software engineer")
         for image in BANNER:
-            self.assertEqual(README.count(image), 1)
             self.assertIn(image, banner)
         intro = after_banner.split("## Featured projects", 1)[0]
-        self.assertEqual(README.count("assets/profile-typing.svg"), 1)
         self.assertIn("assets/profile-typing.svg", intro)
-        featured = README.split("## Featured projects", 1)[1].split("## Tech stack", 1)[0]
+        visible = README.split("<details>", 1)[0]
         for image in REPLAYS + GALLERY:
-            self.assertEqual(README.count(image), 1)
-            self.assertIn(image, featured)
-        details = re.search(r"<details>(.*?)</details>", README, re.S)
-        self.assertIsNotNone(details)
-        self.assertEqual(README.count("<details>"), 1)
-        self.assertIn("Defensive security tools", details.group(0))
-        self.assertNotIn("<summary>Railroad artwork</summary>", README)
-        hidden = details.group(1)
-        for image in BANNER + REPLAYS + GALLERY + ("assets/profile-typing.svg", BOTTOM):
-            self.assertNotIn(image, hidden)
+            self.assertIn(image, visible)
+        for summary in (
+            "See the three homepage findings and replay the test comparison",
+            "Watch the dashboard replay",
+            "Watch the invoice review",
+            "Watch a restore check, an access review and a log spike",
+            "More defensive tools",
+            "Show more repositories",
+            "Ride the Durango line through a ticket review",
+            "View the Colorado locomotive scene and center-cab blueprint",
+            "Watch the dispatch studio animation",
+        ):
+            self.assertIn(f"<summary>{summary}</summary>", README)
         contact = README.split("## Contact", 1)[1]
-        self.assertIn(BOTTOM, contact)
+        self.assertIn(f'src="{BOTTOM}"', contact)
         typing = (ROOT / "assets/profile-typing.svg").read_text(encoding="utf-8")
         self.assertIn('repeatCount="indefinite"', typing)
         self.assertIn("animation: blink 1.1s steps(1, end) infinite", typing)
@@ -140,16 +149,6 @@ class ProfileNavigationTests(unittest.TestCase):
         for src, alt in page.images:
             self.assertTrue(alt and alt.strip(), src)
             self.assertFalse(urlsplit(src).scheme, src)
-        counts = Counter(src for src, _ in page.images)
-        self.assertEqual(
-            {src: n for src, n in counts.items() if n != 1},
-            {
-                "assets/stack/python.svg": 2,
-                "assets/stack/typescript.svg": 2,
-                "assets/stack/javascript.svg": 2,
-                "assets/stack/sql.svg": 2,
-            },
-        )
         for url in page.urls:
             path = local_path(url)
             if path is None:

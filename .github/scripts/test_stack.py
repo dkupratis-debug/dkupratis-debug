@@ -43,7 +43,9 @@ class StackTests(unittest.TestCase):
         shortcut.feed(before)
         shortcut.close()
         shortcut_ids = [Path(src).stem for src, _, _ in shortcut.items]
-        self.assertEqual(shortcut_ids, LANGUAGES)
+        self.assertEqual(shortcut_ids[:4], LANGUAGES)
+        self.assertIn("html5", shortcut_ids)
+        self.assertIn("css3", shortcut_ids)
         for href in SHORTCUT:
             self.assertIn(href, before)
         for src, alt, title in shortcut.items:
