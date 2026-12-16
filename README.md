@@ -1,314 +1,134 @@
-<p align="center">
-  <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
-    <picture>
-      <source media="(max-width: 620px)" srcset="assets/sunset-run-mobile.svg" />
-      <img src="assets/sunset-run.svg" width="1000" alt="David Kupratis, software engineering and QA automation in Durango. A train crosses a trestle as two passing runs reveal three missing checkout tests. Compare the runs." />
-    </picture>
-  </a>
-</p>
+### Software engineer · Python, TypeScript, APIs and QA automation
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/"><strong>Portfolio</strong></a> ·
-  <a href="https://dkupratis-debug.github.io/journal/"><strong>Blog</strong></a> ·
-  <a href="https://dkupratis-debug.github.io/#case-tests">Missing tests</a> ·
-  <a href="https://dkupratis-debug.github.io/#case-outage">Outage timing</a> ·
-  <a href="https://dkupratis-debug.github.io/#case-access">Unexpected access</a> ·
-  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
-  <a href="https://www.linkedin.com/in/davidkupratis">LinkedIn</a>
-</p>
-
-I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)**. I build Python APIs and TypeScript tools for QA automation. I draw on [20+ years in IT](#experience) to turn support tickets into regression tests.
-
-Select **Follow** for debugging walkthroughs and tests you can reuse. [Project notes](https://dkupratis-debug.github.io/dave/) · [Articles and updates by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
-
-**Languages** · [Full developer stack ↓](#developer-stack) · [Projects by role ↓](#what-changed)
-
-<p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
-  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
-</p>
-
-## What changed?
-
-When a model locomotive stops on my workbench in Durango, I check what changed. I do the same with software. Pick a question to investigate, then check my work.
-
-| Read a walkthrough | Try a demo | Verify the result |
-| --- | --- | --- |
-| **[Software engineering](https://dkupratis-debug.github.io/software-engineer/)** | [Does a manual correction survive another triage run?](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) | [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) |
-| **[QA automation](https://dkupratis-debug.github.io/qa-automation/)** | [Which three checkout tests disappeared?](https://dkupratis-debug.github.io/labs/ci-coverage/) | [Recorded runs](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md) |
-| **[Support engineering](https://dkupratis-debug.github.io/support-engineer/)** | [Why can 100% uptime hide gaps in monitoring?](https://dkupratis-debug.github.io/status-monitor/#example) | [Coverage test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_status.py#L225-L242) |
-| **[Defensive security](https://dkupratis-debug.github.io/cybersecurity/)** | [Who gained owner access without changing the total?](https://dkupratis-debug.github.io/labs/recovery-review/#access) | [Access test](https://github.com/dkupratis-debug/access-review-diff/blob/317438106688aff28ede7a1e24e5621bf261cd86/tests/test_published_example.py#L21-L28) |
-
-The Chromium runs are recorded. The other examples use fictional data. No login required.
-
-Browse related work in [software engineering](https://dkupratis-debug.github.io/#role-software), [QA automation](https://dkupratis-debug.github.io/#role-qa), [support engineering](https://dkupratis-debug.github.io/#role-support) or [cybersecurity](https://dkupratis-debug.github.io/#role-security).
-
-<details>
-<summary>See the three homepage findings and replay the test comparison</summary>
-
-- **Tests.** I deliberately skipped checkout on the second run of the same commit. Matching the test IDs revealed three missing checks for order completion, first name and postal code. [See the gaps](https://dkupratis-debug.github.io/#case-tests/result) · [Reproduce the comparison](https://github.com/dkupratis-debug/ci-regression-report/blob/bef981d3384a412dc64123065d3b153e62292c5d/examples/playwright/README.md).
-- **Outage.** The [timeline](https://dkupratis-debug.github.io/#case-outage/result) starts the incident at 09:00 UTC. The second failure confirms it at 09:05. [Raise the threshold](https://dkupratis-debug.github.io/labs/signal-replay/) to three and those two failures never open an incident. [Read the rule](https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/labs/signal-replay/model.mjs).
-- **Access.** `builder-01` went from maintainer to owner. That change accounts for [two of four grant differences](https://dkupratis-debug.github.io/#case-access/result).
-
-<a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
-  <img src="assets/checkout-diff.svg" width="900" alt="Both Chromium runs passed. The second ran 9 of the original 12 tests and omitted order completion, first name and postal code." />
-</a>
-
-</details>
-
-[Featured projects](#featured-projects) · [Defensive security](#defensive-security) · [Invoice incident](#dispatch-board) · [Experience](#experience) · [Railroad artwork](#railroad-artwork)
-
-## Developer stack
-
-Select a logo to see where I used it. The Linux example shows my tests running on Ubuntu in GitHub Actions.
-
-**Languages**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python" title="Python · Ticket Triage API" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript" title="TypeScript · Typed API client" /></a>
-  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript" title="JavaScript · Invoice matching" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"><img src="assets/stack/sql.svg" height="44" alt="SQL" title="SQL · Dashboard queries" /></a>
-</p>
-
-**Web UI**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/index.html"><img src="assets/stack/html5.svg" height="44" alt="HTML" title="HTML · Portfolio markup" /></a>
-  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/style.css"><img src="assets/stack/css3.svg" height="44" alt="CSS" title="CSS · Responsive layouts" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/App.tsx#L1-L35"><img src="assets/stack/react.svg" height="44" alt="React" title="React · Triage interface" /></a>
-</p>
-
-**APIs and data**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/fastapi.svg" height="44" alt="FastAPI" title="FastAPI · Ticket routes" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/app/__init__.py#L8-L91"><img src="assets/stack/flask.svg" height="44" alt="Flask" title="Flask · Application setup" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/postgresql.svg" height="44" alt="PostgreSQL" title="PostgreSQL · Test database" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/db.py#L5-L19"><img src="assets/stack/sqlalchemy.svg" height="44" alt="SQLAlchemy" title="SQLAlchemy · Database sessions" /></a>
-</p>
-
-**Testing and delivery**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/pytest.svg" height="44" alt="pytest" title="pytest · Checkout tests" /></a>
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/main/tests/test_checkout.py#L5-L40"><img src="assets/stack/playwright.svg" height="44" alt="Playwright" title="Playwright · Browser automation" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/githubactions.svg" height="44" alt="GitHub Actions" title="GitHub Actions · CI workflow" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/Dockerfile"><img src="assets/stack/docker.svg" height="44" alt="Docker" title="Docker · API container" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/main/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/linux.svg" height="44" alt="Linux" title="Linux · Ubuntu CI runner" /></a>
-</p>
-
-[View the stack on my portfolio](https://dkupratis-debug.github.io/#skills) · [Project notes](https://dkupratis-debug.github.io/dave/) · [Icon credits](assets/stack/NOTICE.txt)
-
-## Featured projects
-
-### Ticket Triage Service
-
-**A human correction should survive automation.** In this fictional example, a rule suggests Billing and Urgent. An agent changes the ticket to How-to and Low. The API generates an override message from those choices. My regression test checks that rerunning triage preserves both choices and the message.
-
-**[Permissions test](https://github.com/dkupratis-debug/ticket-triage-service/blob/56b37d4a32be4ee8fc4bab2e173f425792c71fba/tests/test_auth.py#L122-L171)** · Agents can open a ticket. Only an admin can close it.
-
-[Walkthrough (no login)](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) · [Case study](https://dkupratis-debug.github.io/#case-ticket-triage) · [Regression test](https://github.com/dkupratis-debug/ticket-triage-service/blob/119c6abe7bf84782a9184d9ecb0d6a8a436bd52c/tests/test_tickets.py#L177-L201) · [Code and demo sign-in](https://github.com/dkupratis-debug/ticket-triage-service#try-it-live)
-
-<a href="https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/ticket-triage-featured-replay.gif" />
-    <img src="assets/ticket-triage-featured-still.webp" alt="Fictional missing-invoices ticket. The rules suggest Billing and Urgent. The agent sets How-to and Low, and both corrections survive the rerun." width="820" />
-  </picture>
-</a>
-
-### Status Monitor
-
-In this [monitoring example](https://dkupratis-debug.github.io/status-monitor/#example), one successful request gives **100% observed uptime** and **0.35% coverage** for the day. The other 287 five-minute periods tell us nothing.
-
-**[Limited output test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_internal.py#L106-L131)** · The scheduled check returns three counts and leaves out the monitored URLs.
-
-<a href="https://dkupratis-debug.github.io/status-monitor/#example">
-  <img src="assets/status-window.svg" width="900" alt="One successful check gives 100% observed uptime, with only 0.35% coverage. The other 287 periods are unknown." />
-</a>
-
-One PostgreSQL query calculates the dashboard counts. The API timer and scheduled workflow take the same [PostgreSQL advisory lock](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/src/status_monitor/checker.py#L225-L240) before checking which monitors are due. This keeps overlapping runs from counting a failure twice. When the service wakes up, it records one current check per due monitor and leaves missed periods empty.
-
-[Compare incident rules](https://dkupratis-debug.github.io/status-monitor/#simulate?scenario=outage&step=2&threshold=2) · [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) · [PostgreSQL tests](https://github.com/dkupratis-debug/status-monitor/blob/1ff9a52dd68534a3b2a5d7cf12dd074c69d70bba/tests/test_status.py#L351-L388) · [Code and setup](https://github.com/dkupratis-debug/status-monitor)
-
-<details>
-<summary>Watch the dashboard replay</summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/status-monitor-replay.gif" />
-  <img src="assets/status-monitor.png" alt="Status Monitor dashboard with 24-hour and 7-day uptime, recent check history, and the last recorded check." width="660" />
-</picture>
-
-</details>
-
-### Invoice Reconciliation
-
-Compare a source CSV with a ledger export in the browser. The sample shows **2 matches and 5 invoices to review** across missing records, a duplicate, and amount or currency mismatches. Select **Include matches** to see all seven rows.
-
-**[CSV validation test](https://github.com/dkupratis-debug/invoice-reconciliation/blob/afbbb35e857acd5ae41daf9bfdb8cda5fd59909d/reconcile.test.mjs#L52-L65)** · An invalid row produces a line number without repeating the row in the error.
-
-[Try the sample](https://dkupratis-debug.github.io/invoice-reconciliation/) · [Code](https://github.com/dkupratis-debug/invoice-reconciliation)
-
-<details>
-<summary>Watch the invoice review</summary>
-
-<a href="https://dkupratis-debug.github.io/invoice-reconciliation/">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/invoice-reconciliation-replay.gif" />
-    <img src="assets/invoice-reconciliation-still.webp" alt="Fictional invoice comparison. Selecting Include matches displays all seven invoice IDs, with two matches and five to review." width="500" />
-  </picture>
-</a>
-
-</details>
-
-### CI Regression Report
-
-Both Chromium runs passed. Comparing test IDs revealed three missing checkout checks in the second run. [Compare the runs](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Run the Python example](https://dkupratis-debug.github.io/journal/missing-tests/#example)
-
-**[Invalid input test](https://github.com/dkupratis-debug/ci-regression-report/blob/0cea83679d4a8d9724ce233a7760949c4a817bd7/tests/test_ci_regression_report.py#L116-L128)** · An unknown test status stops the report. The error leaves out the test ID.
-
-## Engineering journal
-
-Try each example with Python’s standard library.
-
-- [How to Detect Missing Playwright Tests in CI](https://dkupratis-debug.github.io/journal/missing-tests/) · [Compare test IDs](https://dkupratis-debug.github.io/journal/missing-tests/#example)
-- [How to Measure Uptime When Checks Go Missing](https://dkupratis-debug.github.io/journal/uptime-gaps/) · [Calculate coverage](https://dkupratis-debug.github.io/journal/uptime-gaps/#example)
-- [How to Read Rotating Log Files on Windows with Python](https://dkupratis-debug.github.io/journal/windows-log-rotation/) · [Try log rotation](https://dkupratis-debug.github.io/journal/windows-log-rotation/#example)
-
-[Read the blog](https://dkupratis-debug.github.io/journal/) · [Follow in an RSS reader](https://dkupratis-debug.github.io/dave/#rss)
-
-## Defensive security
-
-These offline Python tools use fictional data. Each example returns exit code 1 when it finds something to review. In [Recovery Review](https://dkupratis-debug.github.io/labs/recovery-review/), you can simulate corrections without changing any files or permissions.
-
-| Project | What the sample reveals | Evidence |
-| --- | --- | --- |
-| [**Restore Drill**](https://github.com/dkupratis-debug/restore-drill) | Three files went in and three came back. The SHA-256 check flags a changed setting (`read_only=false`), a missing file and an extra one. | [Compare files](https://dkupratis-debug.github.io/labs/recovery-review/#files) · [Reproduction test](https://github.com/dkupratis-debug/restore-drill/blob/main/tests/test_published_example.py) |
-| [**Access Review Diff**](https://github.com/dkupratis-debug/access-review-diff) | Three changed rows produce four grant differences. The report lists unexpected privileged access first. | [Review access](https://dkupratis-debug.github.io/labs/recovery-review/#access) · [Reproduction test](https://github.com/dkupratis-debug/access-review-diff/blob/main/tests/test_published_example.py) |
-| [**MFA Coverage Review**](https://github.com/dkupratis-debug/mfa-coverage-review) | Two of six enabled accounts have confirmed enrollment and enforcement. One administrator needs verification. | [Decision tests](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/test_review.py) · [Privacy limits](https://github.com/dkupratis-debug/mfa-coverage-review/blob/main/SECURITY.md) |
-| [**Certificate Renewal Planner**](https://github.com/dkupratis-debug/certificate-renewal-planner) | One entry expired, two are due and two lack owners. The printable report uses row numbers instead of asset names. | [UTC tests](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_planner.py) · [Report protections](https://github.com/dkupratis-debug/certificate-renewal-planner/blob/main/test_report.py) |
-
-<details>
-<summary>Watch a restore check, an access review and a log spike</summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
-    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
-  </picture>
-  <br />
-  <sub><a href="./assets/durango-defense-motion.webp?raw=true">Replay the Durango animation</a></sub>
-</p>
-
-The animation shows a clean baseline. In the [altered restore](https://dkupratis-debug.github.io/#restore-drill) and [changed access export](https://dkupratis-debug.github.io/#access-review-diff), those checks would flag differences.
-
-[Log Watcher](https://github.com/dkupratis-debug/log-watcher) detects error spikes. It releases the file between reads so Windows applications can rotate logs.
-
-</details>
-
-<details>
-<summary>More defensive tools</summary>
-
-- [Public Release Check](https://dkupratis-debug.github.io/#public-release-check) flags potential disclosures and reports the rule and location with matched text omitted.
-- [Incident Timeline](https://dkupratis-debug.github.io/#incident-timeline) puts incident notes from different time zones in UTC order.
-- [Component Policy Review](https://dkupratis-debug.github.io/#component-policy-review) flags new components, version drift, and license mismatches in a dependency inventory.
-- [Log Share Export](https://dkupratis-debug.github.io/#log-share-export) summarizes HTTP results by hour while excluding individual request details.
-
-</details>
-
-## Dispatch Board
-
-<p align="center">
-  <a href="https://dkupratis-debug.github.io/#labs">
-    <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
-  </a>
-</p>
-
-**An invoice export times out. A retry succeeds. Would you ship the patch?** Try this [fictional incident](https://dkupratis-debug.github.io/#invoice-export-walkthrough) in two steps.
-
-1. [Trace the incident](https://dkupratis-debug.github.io/labs/incident-timeline/?scenario=invoice-export) across time zones. Find the timeout and the first successful retry.
-2. [Review the proposed fix](https://dkupratis-debug.github.io/labs/release-readiness/?scenario=invoice-export) against the staging evidence and export your release decision.
-
-[Explore all five labs](https://dkupratis-debug.github.io/#labs)
-
-## Experience
-
-I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and open to software engineering, support engineering, and QA automation roles, including contract work.
-
-- **SoundTraxx, customer support.** I handle 100+ emails and tickets a week across DCC setup, CV programming, installs, repairs, and returns. I’ve built reply templates, knowledge base articles, a QA test setup, and automation scripts.
-- **SAP Active Global Support, senior support consultant.** Resolved 50–100 cases a month across SAP ERP (ECC), BusinessObjects, and Basis. Worked with development teams on escalations and root-cause analysis.
-- **Medidata, cloud system engineer.** Worked with AWS, Windows Server, and VMware on monitoring, on-call incident response, migrations, and automation.
-- **Open Society Foundations, NetSuite lead.** Supported 200+ users and worked on SuiteScript, integrations, workflows, approvals, and reporting.
-- **CR8Haven and Cybrary.** Founded CR8Haven LLC and have consulted since 2017 on IT support, Microsoft 365, Google Workspace, and security hardening. Taught cybersecurity and ethical hacking at Cybrary.
-
-## More projects
-
-<details>
-<summary>Show more repositories</summary>
-
-- [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) covers sign-in, inventory, cart, and checkout. [Recorded Chromium CI run, 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004).
-- [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) turns sample tickets into structured bug reports and explains which severity rule matched.
-- [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) runs pytest contract tests against a mocked JSONPlaceholder client by default.
-- [FlaskAppEnhanced](https://github.com/dkupratis-debug/FlaskAppEnhanced) demonstrates CSRF protection, rate limits, and security headers in Flask.
-- [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) is a work in progress for flagging error spikes in CI logs.
-- [November portfolio build log](https://dave-github-portfolio.deed.page/) records the earlier portfolio work.
-
-</details>
-
-## Railroad artwork
-
-<details>
-<summary>Ride the Durango line through a ticket review</summary>
-
-<p align="center">
-  <a href="https://dkupratis-debug.github.io/#tour-triage/1">
-    <picture>
-      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
-      <img src="assets/durango-still.webp" width="900" alt="An amber locomotive passes a Durango station as a fictional ticket review is saved. Open the interactive ticket triage demo." />
-    </picture>
-  </a>
-  <br />
   <img src="assets/profile-typing.svg" width="475" alt="Python, TypeScript, APIs and QA automation" />
 </p>
 
-</details>
-
-<details>
-<summary>View the Colorado locomotive scene and center-cab blueprint</summary>
+I’m **Dave Kupratis**, a software engineer in Durango, Colorado. I build Python APIs and TypeScript tools for support and QA automation, and I bring about 22 years in IT across enterprise support, cloud operations and ERP systems. I’m **open to software engineering roles**, plus support engineering, QA automation and contract work.
 
 <p align="center">
-  <a href="https://dkupratis-debug.github.io/">
-    <picture>
-      <source media="(prefers-reduced-motion: no-preference)" srcset="assets/colorado-rail-arrival.webp" />
-      <img src="assets/colorado-rail-still.webp" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" width="720" />
-    </picture>
-  </a>
-  <br />
-  <sub><a href="./assets/colorado-rail-arrival.webp?raw=true">Replay the Colorado scene</a> · <a href="https://dkupratis-debug.github.io/#rail-yard">Try the blueprint switch on my site</a></sub>
+  <a href="https://dkupratis-debug.github.io/"><strong>Portfolio: dkupratis-debug.github.io</strong></a> ·
+  <a href="https://www.linkedin.com/in/davidkupratis"><strong>LinkedIn</strong></a> ·
+  <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
+  <a href="https://dkupratis-debug.github.io/journal/">Blog</a>
+</p>
+
+## Featured projects
+
+| Project | What it does | Stack | Try it |
+| --- | --- | --- | --- |
+| [**Ticket Triage Service**](https://github.com/dkupratis-debug/ticket-triage-service) | Support ticket API and web app. Rules suggest a category and priority, agents can correct them, and a regression test checks that corrections survive a rerun. | FastAPI · PostgreSQL · React · TypeScript · Docker | [Walkthrough](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) |
+| [**Invoice Reconciliation**](https://github.com/dkupratis-debug/invoice-reconciliation) | Compares two invoice CSV exports in the browser and flags missing invoices, duplicates, and amount or currency mismatches. Runs fully client-side. | JavaScript · CSV | [Live demo](https://dkupratis-debug.github.io/invoice-reconciliation/) |
+| [**Status Monitor**](https://github.com/dkupratis-debug/status-monitor) | Uptime monitor and public status page. Shows 24-hour and 7-day uptime, last check time and overdue checks, and separates missing checks from failures. | FastAPI · PostgreSQL · React · TypeScript | [Live dashboard](https://dkupratis-debug.github.io/status-monitor/) |
+| [**Playwright QA Demo**](https://github.com/dkupratis-debug/playwright-qa-demo) | End-to-end browser tests for sign-in, inventory, cart and checkout on a practice store. [Recorded Chromium CI run: 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). | Playwright · pytest · GitHub Actions | [Code](https://github.com/dkupratis-debug/playwright-qa-demo) |
+| [**CI Regression Report**](https://github.com/dkupratis-debug/ci-regression-report) | Compares CI test reports by test ID to catch new failures, skipped checks and lost coverage. In the recorded example it found 3 missing checkout tests. | Python · JSON | [Walkthrough](https://dkupratis-debug.github.io/labs/ci-coverage/) |
+| [**FlaskAppEnhanced**](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app scaffold with CSRF protection, rate limits, security headers, tests and CI. | Flask · pytest · Ruff | [Code](https://github.com/dkupratis-debug/FlaskAppEnhanced) |
+
+**Also:** [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) (turns sample tickets into structured bug reports) · [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) (pytest API contract tests) · [Log Watcher](https://github.com/dkupratis-debug/log-watcher) (flags error spikes in growing logs) · [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) (released GitHub Action for error spikes in CI logs, usable as dkupratis-debug/log-spike-action@v1)
+
+<details>
+<summary>Defensive security tools (offline Python, fictional data)</summary>
+
+- [Restore Drill](https://github.com/dkupratis-debug/restore-drill) checks a restored folder against a SHA-256 manifest.
+- [Access Review Diff](https://github.com/dkupratis-debug/access-review-diff) compares approved and current grants and lists unexpected privileged access first.
+- [MFA Coverage Review](https://github.com/dkupratis-debug/mfa-coverage-review) compares MFA enrollment with enforcement.
+- [Certificate Renewal Planner](https://github.com/dkupratis-debug/certificate-renewal-planner) sorts a local inventory by expiry and flags renewals without owners.
+
+</details>
+
+## Tech stack
+
+<p>
+  <img src="assets/stack/python.svg" height="40" alt="Python" title="Python" />
+  <img src="assets/stack/typescript.svg" height="40" alt="TypeScript" title="TypeScript" />
+  <img src="assets/stack/javascript.svg" height="40" alt="JavaScript" title="JavaScript" />
+  <img src="assets/stack/sql.svg" height="40" alt="SQL" title="SQL" />
+  <img src="assets/stack/fastapi.svg" height="40" alt="FastAPI" title="FastAPI" />
+  <img src="assets/stack/flask.svg" height="40" alt="Flask" title="Flask" />
+  <img src="assets/stack/react.svg" height="40" alt="React" title="React" />
+  <img src="assets/stack/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="assets/stack/sqlalchemy.svg" height="40" alt="SQLAlchemy" title="SQLAlchemy" />
+  <img src="assets/stack/pytest.svg" height="40" alt="pytest" title="pytest" />
+  <img src="assets/stack/playwright.svg" height="40" alt="Playwright" title="Playwright" />
+  <img src="assets/stack/githubactions.svg" height="40" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="assets/stack/docker.svg" height="40" alt="Docker" title="Docker" />
+  <img src="assets/stack/linux.svg" height="40" alt="Linux" title="Linux" />
+</p>
+
+**Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
+
+## Experience
+
+- **Customer Support, SoundTraxx** (current). Troubleshoot DCC decoder installs and CV programming, and build reply templates, knowledge base guides, a QA test setup and automation scripts.
+- **Founder & Senior IT Consultant, CR8Haven LLC** (2017 to present). IT support, Microsoft 365 and Google Workspace consulting, and security hardening.
+- **NetSuite Lead, Open Society Foundations.** Administered NetSuite and built SuiteScript customizations, integrations, workflows and reporting.
+- **Cloud System Engineer, Medidata.** Monitoring, on-call incident response and migrations across AWS, Windows Server and VMware.
+- **Senior Support Consultant, SAP Active Global Support.** Handled escalations and root-cause analysis across SAP ERP (ECC), BusinessObjects and Basis.
+- **Instructor, Cybrary.** Taught ethical hacking and cybersecurity.
+
+## Writing
+
+- [How to Detect Missing Playwright Tests in CI](https://dkupratis-debug.github.io/journal/missing-tests/)
+- [How to Measure Uptime When Checks Go Missing](https://dkupratis-debug.github.io/journal/uptime-gaps/)
+- [How to Read Rotating Log Files on Windows with Python](https://dkupratis-debug.github.io/journal/windows-log-rotation/)
+
+## Contact
+
+Portfolio: [dkupratis-debug.github.io](https://dkupratis-debug.github.io/) · LinkedIn: [davidkupratis](https://www.linkedin.com/in/davidkupratis) · [Project notes](https://dkupratis-debug.github.io/dave/) · [RSS feed](https://dkupratis-debug.github.io/dave/feed.xml)
+
+Select **Follow** on my profile for project updates.
+
+<details>
+<summary>Railroad artwork</summary>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="assets/sunset-run-mobile.svg" />
+    <img src="assets/sunset-run.svg" width="1000" alt="David Kupratis, software engineering and QA automation in Durango, Colorado." />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-motion.webp" />
+    <img src="assets/durango-still.webp" width="900" alt="An amber locomotive passes a Durango station." />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/colorado-rail-arrival.webp" />
+    <img src="assets/colorado-rail-still.webp" alt="Illustration of a model switcher locomotive on a Colorado mountain railroad at blue hour" width="720" />
+  </picture>
 </p>
 
 <p align="center">
   <img src="assets/switcher.svg" width="680" alt="Animated side view of a center-cab model locomotive, with its trucks and headlight labeled" />
 </p>
 
-</details>
-
-<details>
-<summary>Watch the dispatch studio animation</summary>
-
-[Open the fox workbench animation](./assets/fox-workbench-motion.webp?raw=true)
-
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/dispatch-profile-motion.webp" />
     <img src="assets/dispatch-profile-still.webp" alt="Illustrated railroad dispatch studio. Two locomotives arrive in the mountains as a simulated terminal reads Ticket In, Tests Pass, and Route Clear." width="680" />
   </picture>
-  <br />
-  <sub><a href="./assets/dispatch-profile-motion.webp?raw=true">Replay the dispatch animation</a></sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/durango-defense-motion.webp" />
+    <img src="assets/durango-defense-still.webp" alt="In a fictional defensive-security demo, an amber 44-tonner and a teal switcher cross a Colorado rail scene. The terminal types Hash Match, Grants OK, and Spike Flagged." width="700" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="assets/durango-express.svg" width="960" alt="Explore the Dispatch Board labs. An illustrated steam train crosses a Colorado trestle at twilight." />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/fox-workbench-motion.webp" />
+    <img src="assets/fox-workbench-still.webp" width="680" alt="A fox at a workbench computer. The screen reads Support Lab and Hash Match, with a model train on the shelf." />
+  </picture>
 </p>
 
 </details>
-
-[View the animated contribution grid](https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake.svg)
