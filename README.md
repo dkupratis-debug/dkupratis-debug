@@ -27,6 +27,8 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 
 Select **Follow** for debugging walkthroughs and tests you can reuse. [Project notes](https://dkupratis-debug.github.io/dave/) · [Articles and updates by RSS](https://dkupratis-debug.github.io/dave/feed.xml)
 
+**On this page:** [Featured projects](#featured-projects) · [Recorded demos](#recorded-demos) · [What changed](#what-changed) · [Developer stack](#developer-stack) · [Tech stack](#tech-stack) · [Project walkthroughs](#project-walkthroughs) · [Engineering journal](#engineering-journal) · [Defensive security](#defensive-security) · [Dispatch board](#dispatch-board) · [Experience](#experience) · [More projects](#more-projects) · [Railroad scenes](#railroad-scenes) · [Railroad artwork](#railroad-artwork) · [Contact](#contact)
+
 **Languages** · [Full developer stack ↓](#developer-stack) · [Projects by role ↓](#what-changed)
 
 <p>
@@ -38,6 +40,8 @@ Select **Follow** for debugging walkthroughs and tests you can reuse. [Project n
 
 ## Featured projects
 
+Six repositories are listed in the table. Recorded demos from five of them are in the next section. FlaskAppEnhanced has no demo clip.
+
 | Project | What it does | Stack | Try it |
 | --- | --- | --- | --- |
 | [**Ticket Triage Service**](https://github.com/dkupratis-debug/ticket-triage-service) | Support ticket API and web app. Rules suggest a category and priority, agents can correct them, and a regression test checks that corrections survive a rerun. | FastAPI · PostgreSQL · React · TypeScript · Docker | [Walkthrough](https://dkupratis-debug.github.io/ticket-triage-service/?walkthrough=1) |
@@ -46,6 +50,54 @@ Select **Follow** for debugging walkthroughs and tests you can reuse. [Project n
 | [**Playwright QA Demo**](https://github.com/dkupratis-debug/playwright-qa-demo) | End-to-end browser tests for sign-in, inventory, cart and checkout on a practice store. [Recorded Chromium CI run: 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004). | Playwright · pytest · GitHub Actions | [Code](https://github.com/dkupratis-debug/playwright-qa-demo) |
 | [**CI Regression Report**](https://github.com/dkupratis-debug/ci-regression-report) | Compares CI test reports by test ID to catch new failures, skipped checks and lost coverage. In the recorded example it found 3 missing checkout tests. | Python · JSON | [Walkthrough](https://dkupratis-debug.github.io/labs/ci-coverage/) |
 | [**FlaskAppEnhanced**](https://github.com/dkupratis-debug/FlaskAppEnhanced) | Flask app scaffold with CSRF protection, rate limits, security headers, tests and CI. | Flask · pytest · Ruff | [Code](https://github.com/dkupratis-debug/FlaskAppEnhanced) |
+
+### Recorded demos
+
+Select a clip to open that repository.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/ticket-triage-service">
+        <img src="assets/demos/ticket-triage-demo.gif" width="420" alt="Demo of Ticket Triage Service. The ticket list filters by status, category, and priority. The March invoice ticket shows a suggested billing category and high priority, with Save override and Run triage again." />
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/ticket-triage-service"><strong>Ticket Triage Service</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/invoice-reconciliation">
+        <img src="assets/demos/invoice-reconciliation-demo.gif" width="420" alt="Demo of Invoice Reconciliation. A fictional CSV comparison reviews 7 invoice IDs, with 2 matches and 5 to review: an amount difference, a currency difference, a source-only invoice, a duplicate ID, and a ledger-only invoice." />
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/invoice-reconciliation"><strong>Invoice Reconciliation</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/status-monitor">
+        <img src="assets/demos/status-monitor-simulator.gif" width="420" alt="Demo of the Status Monitor incident simulator. An outage and recovery timeline opens an incident after two HTTP 503 checks and resolves it on the following successful check. Rules for one, two, and three failures are compared." />
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/status-monitor"><strong>Status Monitor</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/playwright-qa-demo">
+        <img src="assets/demos/playwright-checkout-smoke.gif" width="420" alt="Demo of the Playwright checkout smoke test on the Swag Labs practice store. The run shows the inventory, an item added to the cart, checkout information for Jordan Lee, and an order confirmation." />
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/playwright-qa-demo"><strong>Playwright QA Demo</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/ci-regression-report">
+        <img src="assets/demos/ci-regression-report-demo.gif" width="420" alt="Demo of CI Regression Report in a terminal. The sample comparison prints review required, a new failure, a new skip, tests now passing, one added test, and one removed test, then exits with status 1." />
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/ci-regression-report"><strong>CI Regression Report</strong></a>
+    </td>
+  </tr>
+</table>
 
 **Project replays**
 
@@ -76,7 +128,7 @@ Select **Follow** for debugging walkthroughs and tests you can reuse. [Project n
 **Also:** [Support QA Toolkit](https://github.com/dkupratis-debug/support-qa-toolkit) (turns sample tickets into structured bug reports) · [API Test Suite](https://github.com/dkupratis-debug/api-test-suite) (pytest API contract tests) · [Log Watcher](https://github.com/dkupratis-debug/log-watcher) (flags error spikes in growing logs) · [Log Spike Action](https://github.com/dkupratis-debug/log-spike-action) (released GitHub Action for error spikes in CI logs, usable as dkupratis-debug/log-spike-action@v1)
 
 
-**Railroad scenes**
+### Railroad scenes
 
 <p align="center">
   <img src="assets/durango-motion.webp" width="900" alt="Animation of an amber locomotive passing a Durango station." />
@@ -117,6 +169,10 @@ The Chromium runs are recorded. The other examples use fictional data. No login 
 
 Browse related work in [software engineering](https://dkupratis-debug.github.io/#role-software), [QA automation](https://dkupratis-debug.github.io/#role-qa), [support engineering](https://dkupratis-debug.github.io/#role-support) or [cybersecurity](https://dkupratis-debug.github.io/#role-security).
 
+<a href="https://dkupratis-debug.github.io/labs/ci-coverage/">
+  <img src="assets/checkout-diff.svg" width="900" alt="Diagram of two Chromium runs that both passed. The second ran 9 of 12 tests and omitted order completion, first name, and postal code." />
+</a>
+
 <details>
 <summary>See the three homepage findings and replay the test comparison</summary>
 
@@ -130,7 +186,7 @@ Browse related work in [software engineering](https://dkupratis-debug.github.io/
 
 </details>
 
-[Featured projects](#featured-projects) · [Defensive security](#defensive-security) · [Invoice incident](#dispatch-board) · [Experience](#experience) · [Railroad artwork](#railroad-artwork)
+[Featured projects](#featured-projects) · [Recorded demos](#recorded-demos) · [Project walkthroughs](#project-walkthroughs) · [Defensive security](#defensive-security) · [Invoice incident](#dispatch-board) · [Experience](#experience) · [Railroad artwork](#railroad-artwork)
 
 ## Developer stack
 
@@ -195,7 +251,9 @@ Select a logo to see where I used it. The Linux example shows my tests running o
 
 **Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
 
-## Featured projects
+## Project walkthroughs
+
+Longer notes for four of the repositories in the featured table.
 
 ### Ticket Triage Service
 
@@ -338,7 +396,9 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 
 ## More projects
 
-<details>
+A short list of repositories that are also linked above.
+
+<details open>
 <summary>Show more repositories</summary>
 
 - [Playwright QA Demo](https://github.com/dkupratis-debug/playwright-qa-demo) covers sign-in, inventory, cart, and checkout. [Recorded Chromium CI run, 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004).
@@ -404,7 +464,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 
 </details>
 
-[View the animated contribution grid](https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake.svg)
+[View the animated contribution grid](https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake.svg) · [Dark theme](https://raw.githubusercontent.com/dkupratis-debug/dkupratis-debug/output/github-contribution-grid-snake-dark.svg)
 
 
 ## Contact
