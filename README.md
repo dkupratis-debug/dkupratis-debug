@@ -324,6 +324,7 @@ Both Chromium runs passed. Comparing test IDs revealed three missing checkout ch
 
 Try each example with Python’s standard library.
 
+- **One Bug, One Test · 01** — [What should survive a triage rerun?](https://dkupratis-debug.github.io/journal/triage-rerun/) · [Try the Python test](https://dkupratis-debug.github.io/journal/triage-rerun/#example)
 - [How to Detect Missing Playwright Tests in CI](https://dkupratis-debug.github.io/journal/missing-tests/) · [Compare test IDs](https://dkupratis-debug.github.io/journal/missing-tests/#example)
 - [How to Measure Uptime When Checks Go Missing](https://dkupratis-debug.github.io/journal/uptime-gaps/) · [Calculate coverage](https://dkupratis-debug.github.io/journal/uptime-gaps/#example)
 - [How to Read Rotating Log Files on Windows with Python](https://dkupratis-debug.github.io/journal/windows-log-rotation/) · [Try log rotation](https://dkupratis-debug.github.io/journal/windows-log-rotation/#example)
