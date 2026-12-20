@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" role="img" aria-labelledby="route-title route-desc">
+ <title id="route-title">From a bug report to a verified fix</title>
+ <desc id="route-desc">A Durango-inspired railway connects three steps: reproduce a JSON value bug, protect value and type with a regression test, and inspect the merged fix and CI. Labels remain visible. The decorative route draws once, then stops.</desc>
+ <style>
+  .panel {fill:#f4f5f0;stroke:#b7c8c4} .ridge {stroke:#8ca6a0;opacity:.42}
+  text {font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+  .title {fill:#172e3a;font-size:30px;font-weight:700;letter-spacing:-.6px}
+  .eyebrow {fill:#41635d;font-size:14px;font-weight:650;letter-spacing:2px}
+  .step {fill:#3c685f;font-size:15px;font-weight:700;letter-spacing:1px}
+  .heading {fill:#172e3a;font-size:23px;font-weight:650;letter-spacing:-.3px}
+  .detail {fill:#475f67;font-size:18px}
+  .track {stroke:#afc0bd;stroke-width:3;stroke-dasharray:3 7}
+  .route {stroke:#167660;stroke-width:3;stroke-dasharray:1}
+  .station {fill:#f4f5f0;stroke:#167660;stroke-width:3}
+  .arrival {fill:none;stroke:#167660;stroke-width:2;opacity:0}
+  .signal {fill:#f3c582;stroke:#775120;stroke-width:2;transform:translateX(760px)}
+  @media (prefers-color-scheme: dark) {
+    .panel {fill:#102530;stroke:#35545e} .ridge {stroke:#8db5ac;opacity:.34}
+    .title,.heading {fill:#eaf2ef} .eyebrow,.step {fill:#93c7b5} .detail {fill:#b4c7cc}
+    .track {stroke:#43646a} .route,.arrival {stroke:#91d2b8} .station {fill:#102530;stroke:#91d2b8}
+    .signal {fill:#f3c582;stroke:#ffe2b8}
+  }
+  @keyframes route-draw {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}
+  @keyframes route-travel {0%,8% {transform:translate(0,0)} 88%,100% {transform:translateX(760px)}}
+  @keyframes station-arrival {0%,100% {opacity:0} 40%,65% {opacity:.8}}
+  @media (prefers-reduced-motion: no-preference) {
+    .route {animation:route-draw 3.6s ease-in-out .2s both}
+    .signal {animation:route-travel 4s ease-in-out both}
+    .arrival {animation:station-arrival 1s ease-out both}
+    .arrival-1 {animation-delay:1.7s} .arrival-2 {animation-delay:3.1s}
+  }
+ </style>
+ <rect class="panel" x="1" y="1" width="1198" height="288" rx="18"/>
+ <path class="ridge" d="M570 109l73-45 42 24 57-60 44 35 34-15 72 61 64-33 61 30 55-36 57 35" fill="none" stroke-width="2"/>
+ <text class="eyebrow" x="38" y="39">DURANGO, COLORADO / A DEBUGGING ROUTE</text>
+ <text class="title" x="38" y="84">From a report to a verified fix.</text>
+ <path class="track" d="M80 156H840" fill="none"/>
+ <path class="route" d="M80 156H840" pathLength="1" fill="none"/>
+ <circle class="station" cx="80" cy="156" r="13"/>
+  <circle class="arrival arrival-0" cx="80" cy="156" r="21"/>
+  <text class="step" x="60" y="195">01 / REPRODUCE</text>
+  <text class="heading" x="60" y="224">A 200 can hide a bug</text>
+  <text class="detail" x="60" y="250">Try false, zero and []</text><circle class="station" cx="460" cy="156" r="13"/>
+  <circle class="arrival arrival-1" cx="460" cy="156" r="21"/>
+  <text class="step" x="440" y="195">02 / PROTECT</text>
+  <text class="heading" x="440" y="224">Check value and type</text>
+  <text class="detail" x="440" y="250">Keep a regression test</text><circle class="station" cx="840" cy="156" r="13"/>
+  <circle class="arrival arrival-2" cx="840" cy="156" r="21"/>
+  <text class="step" x="820" y="195">03 / VERIFY</text>
+  <text class="heading" x="820" y="224">Review the merged fix</text>
+  <text class="detail" x="820" y="250">Source, tests and CI</text>
+ <g transform="translate(80 156)"><path class="signal" d="M-6-6H6V6H-6Z"/></g>
+</svg>

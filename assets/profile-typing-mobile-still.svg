@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="365" height="84" viewBox="0 0 365 84" role="img" aria-labelledby="typing-m-title">
+  <title id="typing-m-title">Python, TypeScript, APIs, and QA automation</title>
+  <style>
+    .plate{fill:#f2f6f9;stroke:#c5d6df}
+    text{fill:#183550;font-family:Consolas,monospace;font-size:21px;font-weight:600}
+    .point{fill:#116954}
+    .route{stroke:#65958f}
+    @media(prefers-color-scheme:dark){
+      .plate{fill:#101e31;stroke:#354a60}
+      text{fill:#e5edf9}
+      .point{fill:#90efd0}
+      .route{stroke:#83bfae}
+    }
+  </style>
+  <defs>
+    <clipPath id="typing-first"><rect class="first" width="247" height="34"/></clipPath>
+    <clipPath id="typing-second"><rect class="second" width="260" height="34"/></clipPath>
+  </defs>
+  <rect x=".7" y=".7" width="363.6" height="82.6" rx="11" class="plate"/>
+  <path d="M32 30V54" class="route" pathLength="1" stroke-width="2"/>
+  <circle cx="32" cy="27" r="5" class="point"/>
+  <circle cx="32" cy="57" r="5" class="point last"/>
+  <g transform="translate(54 10)"><text y="24" textLength="247" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing-first)">Python · TypeScript</text></g>
+  <g transform="translate(54 40)"><text y="24" textLength="260" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing-second)">APIs · QA automation</text></g>
+</svg>

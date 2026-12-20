@@ -20,6 +20,7 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 
 <p align="center">
   <picture>
+    <source media="(max-width: 620px) and (prefers-reduced-motion: reduce)" srcset="assets/profile-typing-mobile-still.svg" />
     <source media="(max-width: 620px)" srcset="assets/profile-typing-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-typing-still.svg" />
     <img src="assets/profile-typing.svg" width="475" alt="Animated text typing Python, TypeScript, APIs, and QA automation." />
@@ -61,12 +62,21 @@ Six repositories are listed in the table. Recorded demos from five of them are i
 
 Pick a failure you can reproduce, then inspect the evidence.
 
+<p align="center">
+  <a href="https://dkupratis-debug.github.io/labs/json-echo/" title="Reproduce the JSON value bug in the Flask lab">
+    <picture>
+      <source media="(max-width: 620px)" srcset="assets/debug-route-mobile.svg" />
+      <img src="assets/debug-route.svg" width="1000" alt="A debugging route: reproduce a JSON value bug, protect value and type with a regression test, and verify the merged fix and CI. Durango-inspired railway with three stops." />
+    </picture>
+  </a>
+</p>
+
 - **Preserve the input.** [Try the Flask JSON lab](https://dkupratis-debug.github.io/labs/json-echo/) with `false`, `0` and `[]`. Check the returned value **and its type**; HTTP 200 alone cannot tell you whether the data survived. [Inspect the original handler](https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/d340e7720edb21d273e60724b501c476736c379b/app/__init__.py#L197-L202).
 - **Account for every test.** [Compare the recorded CI reports](https://dkupratis-debug.github.io/labs/ci-coverage/). Both runs passed, but matching test IDs reveals three missing checkout checks.
 - **Triage one run.** [JUnit Triage](https://github.com/dkupratis-debug/junit-triage) turns JUnit XML into Markdown or JSON, grouping failures and errors by their reported exception types without copying raw diagnostic logs. This Python CLI summarizes one run; CI Regression Report compares runs.
 - **Limit what leaves the service.** [Read the Status Monitor response test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_internal.py#L106-L131). It checks the returned counts and keeps monitored URLs out of the response.
 
-**In review:** [JSON echo fix and regression tests](https://github.com/dkupratis-debug/FlaskAppEnhanced/pull/118) (draft pull request).
+**Merged:** [JSON echo fix and regression tests](https://github.com/dkupratis-debug/FlaskAppEnhanced/pull/118) (pull request #118).
 
 The labs use fictional inputs or recorded runs. Follow the linked source and tests to verify each example.
 
@@ -541,6 +551,7 @@ A short list of repositories that are also linked above.
   </a>
   <br />
   <picture>
+    <source media="(max-width: 620px) and (prefers-reduced-motion: reduce)" srcset="assets/profile-typing-mobile-still.svg" />
     <source media="(max-width: 620px)" srcset="assets/profile-typing-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-typing-still.svg" />
     <img src="assets/profile-typing.svg" width="475" alt="Animated text typing Python, TypeScript, APIs, and QA automation." />
