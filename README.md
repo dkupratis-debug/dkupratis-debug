@@ -65,8 +65,8 @@ Pick a failure you can reproduce, then inspect the evidence.
 <p align="center">
   <a href="https://dkupratis-debug.github.io/labs/json-echo/" title="Reproduce the JSON value bug in the Flask lab">
     <picture>
-      <source media="(max-width: 620px)" srcset="assets/debug-route-mobile.svg" />
-      <img src="assets/debug-route.svg" width="1000" alt="A debugging route: reproduce a JSON value bug, protect value and type with a regression test, and verify the merged fix and CI. Durango-inspired railway with three stops." />
+      <source media="(max-width: 1200px)" srcset="assets/debug-route-mobile.svg" />
+      <img src="assets/debug-route.svg" alt="A debugging route: reproduce a JSON value bug, protect value and type with a regression test, and verify the merged fix and CI. Durango-inspired railway with three stops." />
     </picture>
   </a>
 </p>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" role="img" aria-labelledby="route-title route-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="route-title route-desc">
  <title id="route-title">From a bug report to a verified fix</title>
  <desc id="route-desc">A Durango-inspired railway connects three steps: reproduce a JSON value bug, protect value and type with a regression test, and inspect the merged fix and CI. Labels remain visible. The decorative route draws once, then stops.</desc>
  <style>
