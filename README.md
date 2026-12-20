@@ -65,6 +65,8 @@ Pick a failure you can reproduce, then inspect the evidence.
 - **Account for every test.** [Compare the recorded CI reports](https://dkupratis-debug.github.io/labs/ci-coverage/). Both runs passed, but matching test IDs reveals three missing checkout checks.
 - **Limit what leaves the service.** [Read the Status Monitor response test](https://github.com/dkupratis-debug/status-monitor/blob/678222a97a6af6a8c7250375b86f21d720609a23/tests/test_internal.py#L106-L131). It checks the returned counts and keeps monitored URLs out of the response.
 
+**In review:** [JSON echo fix and regression tests](https://github.com/dkupratis-debug/FlaskAppEnhanced/pull/118) (draft pull request).
+
 The labs use fictional inputs or recorded runs. Follow the linked source and tests to verify each example.
 
 ### Recorded demos
