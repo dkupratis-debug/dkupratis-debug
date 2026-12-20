@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="472" viewBox="0 0 360 472" role="img" aria-labelledby="swm-title swm-desc" lang="en">
+  <title id="swm-title">One successful check in 24 hours</title>
+  <desc id="swm-desc">In this fictional example one check passed. The other 287 five-minute periods have no observation. Observed uptime is 100%. Monitoring coverage is 1 of 288 periods, or 0.35%.</desc>
+  <defs>
+    <linearGradient id="swm-night" x2="1" y2="1">
+      <stop stop-color="#132a42"/>
+      <stop offset="1" stop-color="#091727"/>
+    </linearGradient>
+    <g id="swm-first-eleven" fill="#587898">
+      <rect x="1" y="1" width="10" height="8" rx="2"/>
+      <rect x="1" y="12" width="10" height="8" rx="2"/>
+      <rect x="1" y="23" width="10" height="8" rx="2"/>
+      <rect x="1" y="34" width="10" height="8" rx="2"/>
+      <rect x="1" y="45" width="10" height="8" rx="2"/>
+      <rect x="1" y="56" width="10" height="8" rx="2"/>
+      <rect x="1" y="67" width="10" height="8" rx="2"/>
+      <rect x="1" y="78" width="10" height="8" rx="2"/>
+      <rect x="1" y="89" width="10" height="8" rx="2"/>
+      <rect x="1" y="100" width="10" height="8" rx="2"/>
+      <rect x="1" y="111" width="10" height="8" rx="2"/>
+    </g>
+    <g id="swm-hour">
+      <use xlink:href="#swm-first-eleven"/>
+      <rect x="1" y="122" width="10" height="8" rx="2" fill="#587898"/>
+    </g>
+  </defs>
+  <style>
+    .swm-text { font-family: "Segoe UI", Arial, "Liberation Sans", sans-serif; font-size: 18px; font-weight: 600; fill: #f1f7fc; }
+    .swm-caption { fill: #c1d4e8; }
+    .swm-heading { font-size: 27px; font-weight: 700; letter-spacing: -.55px; }
+    .swm-number { font-family: Consolas, "Liberation Mono", monospace; font-size: 44px; font-weight: 700; }
+    .swm-green { fill: #8bf4ce; }
+    .swm-amber { fill: #ffca89; }
+    .swm-summary { font-size: 19px; }
+    @keyframes swm-sweep {
+      0% { opacity: 0; transform: translateX(-308px); }
+      9%, 89% { opacity: .88; }
+      100% { opacity: 0; transform: translateX(0); }
+    }
+    @keyframes swm-ring {
+      0%, 100% { stroke-opacity: 0; stroke-width: 0; }
+      28% { stroke-opacity: .97; stroke-width: 2.5; }
+    }
+    @keyframes swm-arrive {
+      from { opacity: .68; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #swm-scan { animation: swm-sweep 1.72s .14s cubic-bezier(.4,0,.3,1) both; }
+      #swm-check { animation: swm-ring .75s 1.64s ease-out both; }
+      #swm-coverage { animation: swm-arrive .45s 1.28s ease-out backwards; }
+      #swm-finding { animation: swm-arrive .45s 1.78s ease-out backwards; }
+    }
+  </style>
+  <rect width="360" height="472" rx="18" fill="url(#swm-night)"/>
+  <g class="swm-text">
+    <text class="swm-caption" x="22" y="36">Fictional example</text>
+    <path d="M290 37 307 17l13 12 6-6 12 14ZM301 24l6 3 5-5" fill="none" stroke="#ffca89" stroke-width="2" stroke-linejoin="round" aria-hidden="true"/>
+    <text class="swm-heading" x="22" y="76">One successful check</text>
+    <text class="swm-heading swm-green" x="22" y="107">in 24 hours</text>
+    <path d="M22 128H338M185 176V214" stroke="#48627b"/>
+    <g text-anchor="middle">
+      <text x="100" y="163">Observed uptime</text>
+      <text class="swm-number swm-green" x="100" y="209">100%</text>
+      <text class="swm-caption" x="100" y="239">1 of 1 passed</text>
+      <g id="swm-coverage">
+        <text x="266" y="163">Coverage</text>
+        <text class="swm-number swm-amber" x="266" y="209">0.35%</text>
+        <text class="swm-caption" x="266" y="239">1 of 288 periods</text>
+      </g>
+    </g>
+    <g id="swm-day" transform="translate(24 264)">
+      <use xlink:href="#swm-hour" x="0"/>
+      <use xlink:href="#swm-hour" x="13"/>
+      <use xlink:href="#swm-hour" x="26"/>
+      <use xlink:href="#swm-hour" x="39"/>
+      <use xlink:href="#swm-hour" x="52"/>
+      <use xlink:href="#swm-hour" x="65"/>
+      <use xlink:href="#swm-hour" x="78"/>
+      <use xlink:href="#swm-hour" x="91"/>
+      <use xlink:href="#swm-hour" x="104"/>
+      <use xlink:href="#swm-hour" x="117"/>
+      <use xlink:href="#swm-hour" x="130"/>
+      <use xlink:href="#swm-hour" x="143"/>
+      <use xlink:href="#swm-hour" x="156"/>
+      <use xlink:href="#swm-hour" x="169"/>
+      <use xlink:href="#swm-hour" x="182"/>
+      <use xlink:href="#swm-hour" x="195"/>
+      <use xlink:href="#swm-hour" x="208"/>
+      <use xlink:href="#swm-hour" x="221"/>
+      <use xlink:href="#swm-hour" x="234"/>
+      <use xlink:href="#swm-hour" x="247"/>
+      <use xlink:href="#swm-hour" x="260"/>
+      <use xlink:href="#swm-hour" x="273"/>
+      <use xlink:href="#swm-hour" x="286"/>
+      <use xlink:href="#swm-first-eleven" x="299"/>
+      <path id="swm-scan" d="M310 0V132" stroke="#ffca89" stroke-width="2" opacity="0"/>
+      <rect id="swm-check" x="300" y="122" width="10" height="8" rx="2" fill="#8bf4ce" stroke="#c5ffed" stroke-opacity="0" stroke-width="0"/>
+    </g>
+    <g text-anchor="middle">
+      <text class="swm-caption" x="180" y="422">24 hours · 5 minutes per block</text>
+      <text class="swm-summary swm-amber" x="180" y="453" id="swm-finding">287 periods without a check</text>
+    </g>
+  </g>
+</svg>

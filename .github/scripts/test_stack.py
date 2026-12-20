@@ -18,7 +18,7 @@ SHORTCUT = (
     'href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"',
     'href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"',
     'href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"',
-    'href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L222-L284"',
+    'href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L270-L323"',
 )
 
 
@@ -34,6 +34,15 @@ class StackIcons(HTMLParser):
 
 
 class StackTests(unittest.TestCase):
+    def test_implementation_and_validation_links(self):
+        page = (ROOT / "README.md").read_text(encoding="utf-8")
+        account = "https://github.com/dkupratis-debug/"
+        source = account + "ticket-triage-service/blob/5a61969cb1eb6ef631dccbd27f8a20853c79fbdf/src/ticket_triage/"
+        for logo, path in (("fastapi", "routes.py#L72-L109"), ("sqlalchemy", "db.py#L27-L44")):
+            self.assertIn(f'<a href="{source}{path}"><img src="assets/stack/{logo}.svg"', page)
+        self.assertIn(f"[CSV validation test]({account}invoice-reconciliation/blob/"
+                      "afbbb35e857acd5ae41daf9bfdb8cda5fd59909d/reconcile.test.mjs#L52-L64)", page)
+
     def test_language_shortcut_and_tech_stack_row(self):
         page = (ROOT / "README.md").read_text(encoding="utf-8")
         before, section = page.split("## Tech stack", 1)

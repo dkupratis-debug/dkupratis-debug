@@ -45,7 +45,9 @@ class TutorialTests(unittest.TestCase):
         released = next(item for item in README.splitlines() if "log-spike-action@v1" in item)
         self.assertIn("released GitHub Action", released)
         more = README.split("## More projects", 1)[1].split("\n## ", 1)[0]
-        self.assertIn("work in progress for flagging error spikes in CI logs", more)
+        self.assertIn(GITHUB + "log-spike-action/releases/tag/v1", more)
+        self.assertIn("flags error spikes in CI logs", more)
+        self.assertNotIn("is a work in progress for flagging error spikes", more)
 
 
 if __name__ == "__main__":
