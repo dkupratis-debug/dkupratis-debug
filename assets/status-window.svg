@@ -1,11 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="t d">
   <title id="t">One successful check in 24 hours</title>
   <desc id="d">In this fictional example one check passed. The other 287 five-minute periods are empty. The pass rate is 100%, but monitoring coverage is only 0.35%.</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#132a42"/><stop offset="1" stop-color="#091727"/></linearGradient>
-    <pattern id="periods" width="14" height="12" patternUnits="userSpaceOnUse">
-      <rect x="1" y="1" width="10" height="8" rx="2" fill="#344d64"/>
-    </pattern>
+    <g id="empty-eleven">
+      <rect x="1" y="1" width="10" height="8" rx="2"/>
+      <rect x="1" y="13" width="10" height="8" rx="2"/>
+      <rect x="1" y="25" width="10" height="8" rx="2"/>
+      <rect x="1" y="37" width="10" height="8" rx="2"/>
+      <rect x="1" y="49" width="10" height="8" rx="2"/>
+      <rect x="1" y="61" width="10" height="8" rx="2"/>
+      <rect x="1" y="73" width="10" height="8" rx="2"/>
+      <rect x="1" y="85" width="10" height="8" rx="2"/>
+      <rect x="1" y="97" width="10" height="8" rx="2"/>
+      <rect x="1" y="109" width="10" height="8" rx="2"/>
+      <rect x="1" y="121" width="10" height="8" rx="2"/>
+    </g>
+    <g id="empty-hour">
+      <use xlink:href="#empty-eleven"/>
+      <rect x="1" y="133" width="10" height="8" rx="2"/>
+    </g>
   </defs>
   <style>
     text {font:600 18px "Segoe UI",system-ui,sans-serif;fill:#c5d4e4}
@@ -32,7 +46,32 @@
   </g>
   <text x="32" y="202" class="alert">287 periods without a check</text>
   <g transform="translate(500,22)">
-    <rect width="336" height="144" fill="url(#periods)"/>
+    <g fill="#587898" class="empty">
+      <use xlink:href="#empty-hour" x="0"/>
+      <use xlink:href="#empty-hour" x="14"/>
+      <use xlink:href="#empty-hour" x="28"/>
+      <use xlink:href="#empty-hour" x="42"/>
+      <use xlink:href="#empty-hour" x="56"/>
+      <use xlink:href="#empty-hour" x="70"/>
+      <use xlink:href="#empty-hour" x="84"/>
+      <use xlink:href="#empty-hour" x="98"/>
+      <use xlink:href="#empty-hour" x="112"/>
+      <use xlink:href="#empty-hour" x="126"/>
+      <use xlink:href="#empty-hour" x="140"/>
+      <use xlink:href="#empty-hour" x="154"/>
+      <use xlink:href="#empty-hour" x="168"/>
+      <use xlink:href="#empty-hour" x="182"/>
+      <use xlink:href="#empty-hour" x="196"/>
+      <use xlink:href="#empty-hour" x="210"/>
+      <use xlink:href="#empty-hour" x="224"/>
+      <use xlink:href="#empty-hour" x="238"/>
+      <use xlink:href="#empty-hour" x="252"/>
+      <use xlink:href="#empty-hour" x="266"/>
+      <use xlink:href="#empty-hour" x="280"/>
+      <use xlink:href="#empty-hour" x="294"/>
+      <use xlink:href="#empty-hour" x="308"/>
+      <use xlink:href="#empty-eleven" x="322"/>
+    </g>
     <path class="scan" d="M333 0v141" stroke="#ffca89" stroke-width="2" opacity="0"/>
     <rect class="signal last" x="323" y="133" width="10" height="8" rx="2"/>
     <text x="0" y="180">24 hours · 5 minutes per block</text>

@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="44" viewBox="0 0 520 44" role="img" aria-labelledby="title">
   <title id="title">Python, TypeScript, APIs, and QA automation</title>
   <style>
-    .panel { fill: #edf3fe; stroke: #c4d4ef; }
-    .label { fill: #203867; }
-    .caret { fill: #203867; }
+    .panel { fill: #f2f6f9; stroke: #d0dbe4; }
+    .label { fill: #19314c; }
+    .caret { fill: #a05223; }
+    .light { fill: #0c755f; }
     @media (prefers-color-scheme: dark) {
-      .panel { fill: #17243a; stroke: #344c71; }
-      .label { fill: #d8e6ff; }
-      .caret { fill: #d8e6ff; }
+      .panel { fill: #101e31; stroke: #354a60; }
+      .label { fill: #e3eefa; }
+      .caret { fill: #ffcb8c; }
+      .light { fill: #7ee8ce; }
     }
     @keyframes blink {
       0%, 45% { opacity: 1; }
@@ -18,12 +20,13 @@
   </style>
   <defs>
     <clipPath id="typing-window">
-      <rect x="26" y="0" width="468" height="44">
-        <animate attributeName="width" values="0;468;468;0" keyTimes="0;0.42;0.72;1" dur="4.8s" repeatCount="indefinite"/>
-      </rect>
+      <rect x="33" y="0" width="464" height="44"><animate attributeName="width" calcMode="discrete" values="68;79;90;101;112;123;134;145;156;167;178;189;200;211;222;233;244;255;266;277;288;299;310;321;332;343;354;365;376;387;398;409;420;431;442;453;464;464;68;68" keyTimes="0;0.075;0.084;0.11275;0.12175;0.13075;0.13975;0.14875;0.15775;0.16675;0.17575;0.18475;0.19375;0.20275;0.21175;0.22075;0.2495;0.2585;0.2675;0.2765;0.2855;0.2945;0.3035;0.33225;0.34125;0.35025;0.35925;0.36825;0.37725;0.38625;0.39525;0.40425;0.41325;0.42225;0.43125;0.44025;0.44925;0.95;0.985;1" dur="8s" repeatCount="indefinite"/></rect>
     </clipPath>
   </defs>
-  <rect class="panel" x="0.5" y="0.5" width="519" height="43" rx="9"/>
-  <text class="label" x="26" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="600" clip-path="url(#typing-window)">Python · TypeScript · APIs · QA automation</text>
-  <rect class="caret" x="498" y="10" width="3" height="24" rx="1"/>
+  <rect class="panel" x=".5" y=".5" width="519" height="43" rx="9"/>
+  <circle class="light" cx="17" cy="22" r="4"/>
+  <text class="label" x="34" y="28" textLength="462" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="600" clip-path="url(#typing-window)">Python · TypeScript · APIs · QA automation</text>
+  <rect class="caret" x="499" y="11" width="2.4" height="22" rx="1">
+    <animate attributeName="x" calcMode="discrete" values="103;114;125;136;147;158;169;180;191;202;213;224;235;246;257;268;279;290;301;312;323;334;345;356;367;378;389;400;411;422;433;444;455;466;477;488;499;499;103;103" keyTimes="0;0.075;0.084;0.11275;0.12175;0.13075;0.13975;0.14875;0.15775;0.16675;0.17575;0.18475;0.19375;0.20275;0.21175;0.22075;0.2495;0.2585;0.2675;0.2765;0.2855;0.2945;0.3035;0.33225;0.34125;0.35025;0.35925;0.36825;0.37725;0.38625;0.39525;0.40425;0.41325;0.42225;0.43125;0.44025;0.44925;0.95;0.985;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
 </svg>

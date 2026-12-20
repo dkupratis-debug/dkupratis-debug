@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="472" viewBox="0 0 360 472" role="img" aria-labelledby="cdm-title cdm-desc" lang="en">
+  <title id="cdm-title">Two passing runs, three missing tests</title>
+  <desc id="cdm-desc">Chromium ran the same commit twice. The baseline passed all 12 tests. The candidate passed all 9 it ran, but omitted the checkout tests for order completion, first name and postal code.</desc>
+  <defs>
+    <linearGradient id="cdm-night" x2="1" y2="1">
+      <stop stop-color="#132a42"/>
+      <stop offset="1" stop-color="#091727"/>
+    </linearGradient>
+    <g id="cdm-pass">
+      <circle r="10.5" fill="#79e3be"/>
+      <path d="m-5 0 3.5 3.5 6.5-7" fill="none" stroke="#0a3034" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="cdm-gap">
+      <circle r="10" fill="#362c28" stroke="#ffbd73" stroke-width="2.2" stroke-dasharray="5.6 3.37"/>
+      <path d="M-4 0H4" stroke="#ffca89" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <style>
+    .cdm-text { font-family: "Segoe UI", Arial, "Liberation Sans", sans-serif; font-size: 19px; font-weight: 600; fill: #f1f7fc; }
+    .cdm-caption { font-size: 18px; fill: #c1d4e8; }
+    .cdm-heading { font-size: 28px; font-weight: 700; letter-spacing: -.55px; }
+    .cdm-label { font-size: 20px; }
+    .cdm-count { font-family: Consolas, "Liberation Mono", monospace; font-weight: 700; font-size: 22px; fill: #8bf4ce; }
+    .cdm-amber { fill: #ffca89; }
+    @keyframes cdm-pair {
+      from { opacity: .18; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cdm-trace {
+      from { stroke-dashoffset: 80; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes cdm-names {
+      from { opacity: .68; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .cdm-row > use { animation: cdm-pair .32s ease-out backwards; }
+      .cdm-row > use:nth-child(2) { animation-delay: .065s; }
+      .cdm-row > use:nth-child(3) { animation-delay: .13s; }
+      .cdm-row > use:nth-child(4) { animation-delay: .195s; }
+      .cdm-row > use:nth-child(5) { animation-delay: .26s; }
+      .cdm-row > use:nth-child(6) { animation-delay: .325s; }
+      .cdm-row > use:nth-child(7) { animation-delay: .39s; }
+      .cdm-row > use:nth-child(8) { animation-delay: .455s; }
+      .cdm-row > use:nth-child(9) { animation-delay: .52s; }
+      .cdm-row > use:nth-child(10) { animation-delay: .585s; }
+      .cdm-row > use:nth-child(11) { animation-delay: .65s; }
+      .cdm-row > use:nth-child(12) { animation-delay: .715s; }
+      #cdm-omissions { animation: cdm-pair .38s .98s ease-out backwards; }
+      #cdm-trace { stroke-dasharray: 80; animation: cdm-trace .32s 1.23s ease-in-out backwards; }
+      #cdm-findings { animation: cdm-names .44s 1.43s ease-out backwards; }
+    }
+  </style>
+  <rect width="360" height="472" rx="18" fill="url(#cdm-night)"/>
+  <g class="cdm-text">
+    <text class="cdm-caption" x="22" y="36">Chromium · Same commit</text>
+    <path d="M290 37 307 17l13 12 6-6 12 14ZM301 24l6 3 5-5" fill="none" stroke="#ffca89" stroke-width="2" stroke-linejoin="round" aria-hidden="true"/>
+    <text class="cdm-heading" x="22" y="76">Two passing runs,</text>
+    <text class="cdm-heading cdm-amber" x="22" y="107">three missing tests</text>
+    <path d="M22 128H338" stroke="#48627b"/>
+    <text class="cdm-label" x="22" y="163">Baseline</text>
+    <text class="cdm-count" x="338" y="163" text-anchor="end">12/12</text>
+    <g class="cdm-row" id="cdm-baseline">
+      <use xlink:href="#cdm-pass" x="32" y="192"/>
+      <use xlink:href="#cdm-pass" x="59" y="192"/>
+      <use xlink:href="#cdm-pass" x="86" y="192"/>
+      <use xlink:href="#cdm-pass" x="113" y="192"/>
+      <use xlink:href="#cdm-pass" x="140" y="192"/>
+      <use xlink:href="#cdm-pass" x="167" y="192"/>
+      <use xlink:href="#cdm-pass" x="194" y="192"/>
+      <use xlink:href="#cdm-pass" x="221" y="192"/>
+      <use xlink:href="#cdm-pass" x="248" y="192"/>
+      <use xlink:href="#cdm-pass" x="275" y="192"/>
+      <use xlink:href="#cdm-pass" x="302" y="192"/>
+      <use xlink:href="#cdm-pass" x="329" y="192"/>
+    </g>
+    <text class="cdm-label" x="22" y="242">Candidate</text>
+    <text class="cdm-count" x="338" y="242" text-anchor="end">9/9</text>
+    <g class="cdm-row" id="cdm-candidate">
+      <use xlink:href="#cdm-pass" x="32" y="271"/>
+      <use xlink:href="#cdm-pass" x="59" y="271"/>
+      <use xlink:href="#cdm-pass" x="86" y="271"/>
+      <use xlink:href="#cdm-pass" x="113" y="271"/>
+      <use xlink:href="#cdm-pass" x="140" y="271"/>
+      <use xlink:href="#cdm-pass" x="167" y="271"/>
+      <use xlink:href="#cdm-pass" x="194" y="271"/>
+      <use xlink:href="#cdm-pass" x="221" y="271"/>
+      <use xlink:href="#cdm-pass" x="248" y="271"/>
+    </g>
+    <g id="cdm-omissions">
+      <use xlink:href="#cdm-gap" x="275" y="271"/>
+      <use xlink:href="#cdm-gap" x="302" y="271"/>
+      <use xlink:href="#cdm-gap" x="329" y="271"/>
+    </g>
+    <path id="cdm-trace" d="M302 291v21q0 10-10 10h-18" stroke="#ffbd73" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <g id="cdm-findings">
+      <text class="cdm-amber" x="22" y="329">Missing checkout tests</text>
+      <path d="M23 360H33M23 396H33M23 432H33" stroke="#ffbd73" stroke-width="2.8" stroke-linecap="round"/>
+      <text x="47" y="367">Order completion</text>
+      <text x="47" y="403">First name</text>
+      <text x="47" y="439">Postal code</text>
+    </g>
+  </g>
+</svg>

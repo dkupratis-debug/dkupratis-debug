@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="invTitle invDesc">
+  <title id="invTitle">Sample invoice INV-101 · 27 cents higher in the ledger</title>
+  <desc id="invDesc">The source shows USD 89.03. The ledger shows USD 89.30. The app compares 8,903 with 8,930 cents and flags a difference.</desc>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#f9f8f0}
+    .line{font-size:21px;font-weight:600;fill:#cee0e9}
+    .detail{font-size:20px;fill:#c2d6e3}
+    .money{font:700 48px Consolas,monospace;letter-spacing:-.3px}
+    @keyframes invTrace{0%,8%{stroke-dashoffset:1;opacity:.5}42%,100%{stroke-dashoffset:0;opacity:1}}
+    @keyframes invResult{0%,35%,100%{transform:translateX(0)}42%{transform:translateX(5px)}}
+    @media (prefers-reduced-motion:no-preference) {
+      .underscore{stroke-dasharray:1;animation:invTrace 2.1s ease-out both}
+      .mark1{animation-delay:.44s}
+      .invArrow{animation:invResult 3.5s ease-in-out 1}
+    }
+  </style>
+  <rect width="960" height="252" fill="#091c30" rx="15"/>
+  <g transform="translate(30 28)" fill="none" stroke="#8ee6cf" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M2-2h16v19l-4-3-4 3-4-3-4 3zM6 3h8M6 8h5"/>
+  </g>
+  <text x="61" y="44" font-size="21" font-weight="bold">INV-101</text>
+  <text x="930" y="44" class="detail" text-anchor="end">Sample invoice · USD</text>
+  <g transform="translate(30 74)">
+    <rect width="286" height="148" rx="10" fill="#162f44" stroke="#425e71"/>
+    <text class="line" x="18" y="33">Source</text>
+    <text class="money" x="19" y="83"><tspan textLength="80" lengthAdjust="spacingAndGlyphs">89.</tspan><tspan x="99" textLength="53" lengthAdjust="spacingAndGlyphs" fill="#ffd18b">03</tspan></text>
+    <path d="M100 92h51" pathLength="1" class="underscore mark0" stroke="#f1ac61" stroke-width="2.5" stroke-linecap="round"/>
+    <text class="detail" x="20" y="126">8,903 cents</text>
+  </g>
+  <g transform="translate(336 74)">
+    <rect width="286" height="148" rx="10" fill="#162f44" stroke="#425e71"/>
+    <text class="line" x="18" y="33">Ledger</text>
+    <text class="money" x="19" y="83"><tspan textLength="80" lengthAdjust="spacingAndGlyphs">89.</tspan><tspan x="99" textLength="53" lengthAdjust="spacingAndGlyphs" fill="#ffd18b">30</tspan></text>
+    <path d="M100 92h51" pathLength="1" class="underscore mark1" stroke="#f1ac61" stroke-width="2.5" stroke-linecap="round"/>
+    <text class="detail" x="20" y="126">8,930 cents</text>
+  </g>
+  <g transform="translate(644 74)">
+    <rect width="286" height="148" fill="#123a3e" stroke="#508982" rx="10"/>
+    <text class="line" x="19" y="33">Ledger − source</text>
+    <text x="19" y="87" font-size="40" font-weight="bold" style="fill:#92efd2">+27 cents</text>
+    <text x="19" y="126" font-size="20">Open the demo</text>
+    <g transform="translate(191 119)">
+      <path class="invArrow" fill="none" stroke="#81dac8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M0 0h19m-7-7 7 7-7 7"/>
+    </g>
+  </g>
+</svg>
