@@ -44,7 +44,7 @@ class ProfileMotion(unittest.TestCase):
 
     def test_priority_story_links_to_its_own_example(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
-        section = text.split("### Ticket Triage Service", 1)[1].split("### Status Monitor", 1)[0]
+        section = text.split("<summary>View the ticket replay and original-priority diagram</summary>", 1)[1].split("</details>", 1)[0]
         for item in ("ticket-triage-featured-replay.gif", "priority-run.svg",
                      "test_tickets.py#L135-L173", "test_tickets.py#L177-L201"):
             self.assertIn(item, section)
