@@ -15,11 +15,14 @@ def svg(name):
 
 class ResponsiveArtwork(unittest.TestCase):
     def test_every_phone_image_keeps_a_full_size_alternative(self):
-        for name, count in {"status-window": 2, "checkout-diff": 2, "invoice-check": 1,
-                            "animas-link": 1, "profile-typing": 2, "sunset-run": 1, "priority-run": 1}.items():
+        for name, count in {"status-window": 1, "checkout-diff": 0, "invoice-check": 1,
+                            "animas-link": 1, "profile-typing": 1, "sunset-run": 1, "priority-run": 1}.items():
             with self.subTest(name=name):
                 phone = 'media="(max-width: 620px)" srcset="assets/' + name + '-mobile.svg"'
                 self.assertEqual(README.count(phone), count)
+                if count == 0:
+                    for suffix in ("", "-mobile"):
+                        self.assertIn(f"](./assets/{name}{suffix}.svg?raw=true)", README)
                 for tail in README.split(phone)[1:]:
                     self.assertIn('src="assets/' + name + '.svg"', tail.split("</picture>")[0])
                 root = svg(name + "-mobile")
@@ -68,7 +71,7 @@ class ResponsiveArtwork(unittest.TestCase):
                       README.split('src="assets/sunset-run.svg"')[0])
         self.assertIn("https://dkupratis-debug.github.io/about-david-kupratis/",
                       README.split('src="assets/animas-link.svg"')[0].rsplit('<a href=', 1)[1])
-        self.assertGreaterEqual(README.count("**Follow** on [my profile](https://github.com/dkupratis-debug)"), 2)
+        self.assertEqual(README.count("**Follow** on [my profile](https://github.com/dkupratis-debug)"), 1)
 
     def test_each_recorded_demo_has_a_still_of_the_same_dimensions(self):
         samples = re.findall(r'<img src="(assets/demos/[^"]+)\.gif"', README)
@@ -86,9 +89,26 @@ class ResponsiveArtwork(unittest.TestCase):
                 self.assertEqual(size, int.from_bytes(png[16 + axis * 4:20 + axis * 4], "big"))
 
     def test_animated_raster_images_have_static_alternatives(self):
-        animated = re.findall(r'<img src="(assets/[^"]+(?:\.gif|motion\.webp|arrival\.webp))"', README)
-        self.assertEqual(len(animated), 13)
-        for path in animated:
-            block = README.split('<img src="' + path + '"')[0].rsplit("<picture>", 1)[1]
-            self.assertNotIn("</picture>", block)
-            self.assertIn('media="(prefers-reduced-motion: reduce)"', block)
+        paths = set()
+        for block in re.findall(r"<picture>[\s\S]*?</picture>", README):
+            animated = re.findall(r'(?:src|srcset)="(assets/[^"?]+(?:\.gif|motion\.webp|arrival\.webp))"', block)
+            for path in animated:
+                self.assertNotIn(path, paths, "an animation belongs in one picture")
+                paths.add(path)
+                if f'<img src="{path}"' in block:
+                    self.assertIn('media="(prefers-reduced-motion: reduce)"', block)
+                else:
+                    self.assertIn(f'media="(prefers-reduced-motion: no-preference)" srcset="{path}"', block)
+                    self.assertNotRegex(block, r'<img src="[^" ]+(?:\.gif|motion\.webp|arrival\.webp)"')
+        alternates = {
+            "assets/ticket-triage-featured-replay.gif": "assets/ticket-triage-featured-still.webp",
+            "assets/invoice-reconciliation-replay.gif": "assets/invoice-reconciliation-still.webp",
+            "assets/status-monitor-replay.gif": "assets/status-monitor.png",
+        }
+        self.assertFalse(paths.intersection(alternates), "alternate captures should not repeat an embedded demo")
+        for animation, still in alternates.items():
+            self.assertIn(f"](./{animation}?raw=true)", README)
+            self.assertIn(f"](./{still}?raw=true)", README)
+            self.assertTrue((ROOT / animation).is_file())
+            self.assertTrue((ROOT / still).is_file())
+        self.assertEqual(len(paths) + len(alternates), 13)

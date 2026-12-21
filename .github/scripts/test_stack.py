@@ -1,4 +1,4 @@
-"""The portfolio keeps the linked language row and the tech-stack row."""
+"""One developer stack keeps all sixteen linked, local technology icons."""
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -8,29 +8,33 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[2]
 ON_DISK = set("python typescript javascript sql html5 css3 react fastapi flask "
               "postgresql sqlalchemy pytest playwright githubactions docker linux".split())
-DISPLAYED = [
-    "python", "typescript", "javascript", "sql", "fastapi", "flask", "react",
-    "postgresql", "sqlalchemy", "pytest", "playwright", "githubactions",
-    "docker", "linux",
-]
-LANGUAGES = ["python", "typescript", "javascript", "sql"]
-SHORTCUT = (
-    'href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/src/ticket_triage/main.py#L12-L36"',
-    'href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/web/src/api.ts#L1-L20"',
-    'href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/main/reconcile.mjs#L66"',
-    'href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/main/tools/dashboard/collector.py#L270-L323"',
-)
+DISPLAYED = "python typescript javascript sql html5 css3 react fastapi flask postgresql sqlalchemy pytest playwright githubactions docker linux".split()
+LANGUAGE_SOURCES = {
+    "python": ("ticket-triage-service", "src/ticket_triage/main.py"),
+    "typescript": ("ticket-triage-service", "web/src/api.ts"),
+    "javascript": ("invoice-reconciliation", "reconcile.mjs"),
+    "sql": ("FlaskAppEnhanced", "tools/dashboard/collector.py"),
+}
 
 
 class StackIcons(HTMLParser):
     def __init__(self):
         super().__init__()
         self.items = []
+        self.links = {}
+        self.anchor = None
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
+        if tag == "a":
+            self.anchor = fields.get("href")
         if tag == "img" and "assets/stack/" in fields.get("src", ""):
             self.items.append((fields["src"], fields.get("alt"), fields.get("title")))
+            self.links[Path(fields["src"]).stem] = self.anchor
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.anchor = None
 
 
 class StackTests(unittest.TestCase):
@@ -43,24 +47,12 @@ class StackTests(unittest.TestCase):
         self.assertIn(f"[CSV validation test]({account}invoice-reconciliation/blob/"
                       "afbbb35e857acd5ae41daf9bfdb8cda5fd59909d/reconcile.test.mjs#L52-L64)", page)
 
-    def test_language_shortcut_and_tech_stack_row(self):
+    def test_one_linked_developer_stack_without_hero_badges(self):
         page = (ROOT / "README.md").read_text(encoding="utf-8")
-        before, section = page.split("## Tech stack", 1)
+        before, section = page.split("## Developer stack", 1)
         section, after = section.split("\n## ", 1)
-        self.assertNotIn("assets/stack/", after)
-        shortcut = StackIcons()
-        shortcut.feed(before)
-        shortcut.close()
-        shortcut_ids = [Path(src).stem for src, _, _ in shortcut.items]
-        self.assertEqual(shortcut_ids[:4], LANGUAGES)
-        self.assertIn("html5", shortcut_ids)
-        self.assertIn("css3", shortcut_ids)
-        for href in SHORTCUT:
-            self.assertIn(href, before)
-        for src, alt, title in shortcut.items:
-            self.assertEqual(src, "assets/stack/" + Path(src).stem + ".svg")
-            self.assertTrue(alt and alt.strip())
-            self.assertIn("·", title)
+        self.assertNotIn("## Tech stack", page)
+        self.assertNotIn("assets/stack/", before + after)
         icons = StackIcons()
         icons.feed(section)
         icons.close()
@@ -70,7 +62,10 @@ class StackTests(unittest.TestCase):
         for src, alt, title in icons.items:
             self.assertEqual(src, "assets/stack/" + Path(src).stem + ".svg")
             self.assertTrue(alt and alt.strip())
-            self.assertTrue(title and title.strip())
+            self.assertIn("·", title)
+            self.assertTrue(icons.links[Path(src).stem])
+        for icon, (repo, path) in LANGUAGE_SOURCES.items():
+            self.assertRegex(icons.links[icon], rf"^https://github\.com/dkupratis-debug/{re.escape(repo)}/blob/[a-f0-9]{{40}}/{re.escape(path)}#L\d+(?:-L\d+)?$")
 
     def test_icons_are_static_and_self_contained(self):
         root = ROOT / "assets/stack"

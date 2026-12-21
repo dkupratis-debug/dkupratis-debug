@@ -38,10 +38,18 @@ class Resources(HTMLParser):
         super().__init__()
         self.urls = []
         self.images = []
+        self.details_depth = 0
+        self.visible_images = []
+        self.open_disclosures = 0
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
+        if tag == "details":
+            self.details_depth += 1
+            self.open_disclosures += "open" in fields
         if tag == "img":
+            if not self.details_depth:
+                self.visible_images.append(fields.get("src", ""))
             self.images.append((fields.get("src", ""), fields.get("alt")))
             self.urls.append(fields.get("src", ""))
         for name in ("href", "src"):
@@ -52,6 +60,10 @@ class Resources(HTMLParser):
                 url = item.strip().split(" ")[0]
                 if url:
                     self.urls.append(url)
+
+    def handle_endtag(self, tag):
+        if tag == "details":
+            self.details_depth -= 1
 
 
 def local_path(url):
@@ -69,11 +81,6 @@ class ProfileNavigationTests(unittest.TestCase):
             "## Featured projects",
             "## What changed?",
             "## Developer stack",
-            "## Tech stack",
-            "### Ticket Triage Service",
-            "### Status Monitor",
-            "### Invoice Reconciliation",
-            "### CI Regression Report",
             "## Engineering journal",
             "## Defensive security",
             "## Dispatch Board",
@@ -86,8 +93,8 @@ class ProfileNavigationTests(unittest.TestCase):
         self.assertLess(headings.index("### Software engineer · Python, TypeScript, APIs and QA automation"), headings.index("## Featured projects"))
         self.assertLess(headings.index("## Featured projects"), headings.index("## What changed?"))
         puzzle = README.split("## What changed?", 1)[1].split("## Developer stack", 1)[0]
-        self.assertIn("| Read a walkthrough | Try a demo | Verify the result |", puzzle)
-        self.assertIn("Which three checkout tests disappeared?", puzzle)
+        self.assertIn("Recorded Chromium runs and fictional cases", puzzle)
+        self.assertIn("Missing checkout tests", puzzle)
         self.assertIn("https://dkupratis-debug.github.io/software-engineer/", puzzle)
         self.assertIn("https://dkupratis-debug.github.io/qa-automation/", puzzle)
         self.assertIn("https://dkupratis-debug.github.io/support-engineer/", puzzle)
@@ -109,19 +116,23 @@ class ProfileNavigationTests(unittest.TestCase):
 
     def test_follow_notes_and_rss(self):
         contact = README.split("## Contact", 1)[1].split("<details>", 1)[0]
-        self.assertIn("**Follow**", contact)
+        self.assertEqual(README.count("**Follow**"), 1)
         self.assertIn("(" + NOTES + ")", contact)
         self.assertIn("(" + RSS + ")", contact)
 
-    def test_animations_are_visible(self):
+    def test_unique_animations_are_optional_and_keep_their_disclosures(self):
         banner, _, after_banner = README.partition("### Software engineer")
         for image in BANNER:
             self.assertIn(image, banner)
-        intro = after_banner.split("## Featured projects", 1)[0]
-        self.assertIn("assets/profile-typing.svg", intro)
-        visible = README.split("<details>", 1)[0]
-        for image in REPLAYS + GALLERY:
-            self.assertIn(image, visible)
+        page = Resources()
+        page.feed(README)
+        page.close()
+        self.assertEqual(page.details_depth, 0)
+        self.assertEqual(page.open_disclosures, 0)
+        self.assertEqual([src for src in page.visible_images if not src.startswith("assets/stack/")], [BANNER[0]])
+        self.assertEqual(len(page.images), len({src for src, _ in page.images}))
+        for image in REPLAYS + GALLERY + (BOTTOM, "assets/profile-typing.svg"):
+            self.assertIn(image, README)
         for summary in (
             "See the three homepage findings and replay the test comparison",
             "Watch the dashboard replay",
@@ -133,9 +144,7 @@ class ProfileNavigationTests(unittest.TestCase):
             "View the Colorado locomotive scene and center-cab blueprint",
             "Watch the dispatch studio animation",
         ):
-            self.assertIn(f"<summary>{summary}</summary>", README)
-        contact = README.split("## Contact", 1)[1]
-        self.assertIn(f'src="{BOTTOM}"', contact)
+            self.assertEqual(README.count(f"<summary>{summary}</summary>"), 1)
         typing = (ROOT / "assets/profile-typing.svg").read_text(encoding="utf-8")
         self.assertIn('repeatCount="indefinite"', typing)
         self.assertIn("animation: blink 1.1s steps(1, end) infinite", typing)

@@ -25,13 +25,25 @@ class ProfileOpening(unittest.TestCase):
         self.assertLess(caption.index(label), caption.index(f"**Follow** on [my profile]({PROFILE})"))
 
     def test_walkthrough_distinguishes_test_ids_from_test_execution(self):
-        case = TEXT.split("\n### CI Regression Report\n", 1)[1].split("\n## ", 1)[0]
+        case = TEXT.split("\n## Project walkthroughs\n", 1)[1].split("\n## ", 1)[0]
         self.assertIn(f"]({LAB})", case)
-        self.assertIn("What if checkout ran too?", case)
-        self.assertIn("Try 3 new cart tests", case)
-        self.assertIn("fictional cart IDs", case)
-        self.assertIn("simulation", case)
-        self.assertIn("does not rerun", case)
+        self.assertIn("test-ID membership", case)
+        self.assertIn("simulations do not rerun tests", case)
+        self.assertIn("Detailed cases live on the website", case)
+
+    def test_retired_section_bookmarks_keep_nonvisual_destinations(self):
+        aliases = {
+            "Featured projects": ("ticket-triage-service", "invoice-reconciliation", "status-monitor"),
+            "More projects": ("from-symptom-to-a-test", "ci-regression-report"),
+            "Developer stack": ("tech-stack",),
+            "Railroad artwork": ("railroad-scenes",),
+        }
+        for heading, names in aliases.items():
+            before = TEXT.split("## " + heading, 1)[0]
+            for name in names:
+                anchor = f'<a name="{name}"></a>'
+                self.assertEqual(TEXT.count(anchor), 1)
+                self.assertIn(anchor, before[-250:])
 
     def test_guide_keeps_the_section_shortcuts_and_case_links(self):
         self.assertIn("](#profile-guide)", OPENING)
@@ -41,7 +53,7 @@ class ProfileOpening(unittest.TestCase):
             if title != "Profile guide":
                 self.assertIn(title.lower().rstrip("?").replace(" ", "-"), sections)
         self.assertEqual(len(sections), len(set(sections)))
-        for slug in ("recorded-demos", "railroad-scenes"):
+        for slug in ("recorded-demos", "railroad-artwork"):
             self.assertIn(slug, sections)
         for case in ("tests", "outage", "access"):
             self.assertIn(f"](https://dkupratis-debug.github.io/#case-{case})", guide)
