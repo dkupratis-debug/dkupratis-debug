@@ -114,9 +114,8 @@ def check_profile():
                     for h in re.findall(r"^#+ (.+)$", text, re.M)}
         for url in links.urls:
             check_link(url, headings)
-        if page == "README.md" and (NOTES not in links.urls or NOTES + "feed.xml" not in links.urls
-                                   or "**Follow**" not in text):
-            raise ValueError("missing follow instructions, project notes or RSS")
+        if page == "README.md" and (NOTES not in links.urls or NOTES + "feed.xml" not in links.urls):
+            raise ValueError("missing project notes or RSS")
         if page == "SECURITY.md" and REPO + "/security/advisories/new" not in links.urls:
             raise ValueError("missing private reporting link")
 

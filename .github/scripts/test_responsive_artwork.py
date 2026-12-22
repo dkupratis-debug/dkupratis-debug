@@ -71,11 +71,10 @@ class ResponsiveArtwork(unittest.TestCase):
                       README.split('src="assets/sunset-run.svg"')[0])
         self.assertIn("https://dkupratis-debug.github.io/about-david-kupratis/",
                       README.split('src="assets/animas-link.svg"')[0].rsplit('<a href=', 1)[1])
-        self.assertEqual(README.count("**Follow** on [my profile](https://github.com/dkupratis-debug)"), 1)
 
     def test_each_recorded_demo_has_a_still_of_the_same_dimensions(self):
         samples = re.findall(r'<img src="(assets/demos/[^"]+)\.gif"', README)
-        self.assertEqual(len(samples), 5)
+        self.assertEqual(len(samples), 7)
         for name in samples:
             poster = name.replace("/demos/", "/demos/posters/") + ".png"
             block = README.split('src="' + name + '.gif"')[0].rsplit('<picture>', 1)[1]
@@ -111,4 +110,4 @@ class ResponsiveArtwork(unittest.TestCase):
             self.assertIn(f"](./{still}?raw=true)", README)
             self.assertTrue((ROOT / animation).is_file())
             self.assertTrue((ROOT / still).is_file())
-        self.assertEqual(len(paths) + len(alternates), 13)
+        self.assertEqual(len(paths) + len(alternates), 15)
