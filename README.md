@@ -224,7 +224,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 ## Recorded demos
 
 <details>
-<summary>Watch seven recorded repository demos</summary>
+<summary>Watch ten recorded repository demos</summary>
 
 Recorded repository demos use sample data. Select a clip to open its repository.
 
@@ -305,6 +305,40 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       </a>
       <br />
       <a href="https://github.com/dkupratis-debug/ci-regression-report"><strong>CI Regression Report</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/api-test-suite">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/api-test-suite-demo.png" />
+          <img src="assets/demos/api-test-suite-demo.gif" width="420" alt="Demo of API Test Suite in a terminal. python -m pytest collects 52 items in mocked mode. tests/test_client.py shows four passes, and tests/test_comments.py, tests/test_posts.py, and tests/test_users.py mix mocked passes with skipped live copies. The short summary lists skipped live checks, then the run finishes with 28 passed and 24 skipped in 0.13s." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/api-test-suite"><strong>API Test Suite</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/log-spike-action">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/log-spike-action-demo.png" />
+          <img src="assets/demos/log-spike-action-demo.gif" width="420" alt="Demo of Log Spike Action in a terminal. python -m log_spike --paths examples/logs/api-spike.log prints a Markdown report with 16 error lines, 2 error types, and 1 spike window from 2024-03-01T12:02:00+00:00 to 2024-03-01T12:03:00+00:00: count 12, baseline median 2, reason threshold+multiplier." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/log-spike-action"><strong>Log Spike Action</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/junit-triage">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/junit-triage-demo.png" />
+          <img src="assets/demos/junit-triage-demo.gif" width="420" alt="Demo of JUnit Triage in a terminal. junit-triage fixtures/synthetic.xml prints a Markdown summary of 1 report, 3 suites and 7 tests: 3 passed, 2 failures, 1 error, 1 skipped and 0 unknown. Failures and errors are grouped by TimeoutError and AssertionError. The same file is then summarized as JSON with those two groups, schema_version 1, and matching summary counts." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/junit-triage"><strong>JUnit Triage</strong></a>
     </td>
   </tr>
 </table>
