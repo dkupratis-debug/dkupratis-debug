@@ -63,6 +63,7 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 - [**API Test Suite**](https://github.com/dkupratis-debug/api-test-suite): pytest contract tests against a mocked JSONPlaceholder client by default.
 - [**Log Watcher**](https://github.com/dkupratis-debug/log-watcher): detects error spikes and releases the file between reads so Windows applications can rotate logs.
 - [**Log Spike Action**](https://github.com/dkupratis-debug/log-spike-action): a released GitHub Action that flags error spikes in CI logs and adds a job summary. Use `dkupratis-debug/log-spike-action@v1`. [View the v1 release](https://github.com/dkupratis-debug/log-spike-action/releases/tag/v1).
+- [**Email Header Analyzer**](https://github.com/dkupratis-debug/email-header-analyzer): stdlib-only Python CLI for SPF/DKIM/DMARC auth checks, chronological Received hop latency, and spoofing triage, with `--json` and `--strict` modes.
 
 ### Concurrency and retries
 
@@ -224,7 +225,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 ## Recorded demos
 
 <details>
-<summary>Watch ten recorded repository demos</summary>
+<summary>Watch eleven recorded repository demos</summary>
 
 Recorded repository demos use sample data. Select a clip to open its repository.
 
@@ -339,6 +340,18 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       </a>
       <br />
       <a href="https://github.com/dkupratis-debug/junit-triage"><strong>JUnit Triage</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/email-header-analyzer">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/email-header-analyzer-demo.png" />
+          <img src="assets/demos/email-header-analyzer-demo.gif" width="420" alt="Demo of Email Header Analyzer in a terminal. email-header-analyzer samples/spoofed_phish.eml reports SPF fail for example.org and DKIM and DMARC fail for example.net, one hop from unknown.example.net to mx.example.org, and findings including display_name_email_spoof, dkim_fail, dmarc_fail, from_return_path_mismatch, and spf_fail. The verdict is SUSPICIOUS with 5 high-severity findings. The same CLI then analyzes samples/delayed_relay.eml: SPF, DKIM, and DMARC pass for example.com, hop 3 from queue.example.com to relay.example.org is flagged slow at 843s, hop 4 shows 15s clock skew, total transit is 14m 8s, and the verdict is ATTENTION with 2 warnings." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/email-header-analyzer"><strong>Email Header Analyzer</strong></a>
     </td>
   </tr>
 </table>
