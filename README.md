@@ -12,8 +12,6 @@
   <a href="https://dkupratis-debug.github.io/labs/ci-coverage/">Find the three missing checkout tests</a>
 </p>
 
-Select **Follow** on [my profile](https://github.com/dkupratis-debug) for debugging guides and reusable tests.
-
 ### Software engineer · Python, TypeScript, APIs and QA automation
 
 I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)**. I turn support tickets into regression tests. I draw on [20+ years in IT](#experience) to build Python APIs and TypeScript tools for QA.
@@ -73,7 +71,7 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 <details>
 <summary>Show more repositories</summary>
 
-[Defensive tools](#defensive-security) cover restore checks, access, MFA, certificates, incident notes and safe log sharing. The [November portfolio build log](https://dave-github-portfolio.deed.page/) records earlier work.
+[Defensive tools](#defensive-security) cover restore checks, access, MFA, certificates, incident notes and safe log sharing.
 
 </details>
 
@@ -226,7 +224,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 ## Recorded demos
 
 <details>
-<summary>Watch five recorded repository demos</summary>
+<summary>Watch seven recorded repository demos</summary>
 
 Recorded repository demos use sample data. Select a clip to open its repository.
 
@@ -273,6 +271,28 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       </a>
       <br />
       <a href="https://github.com/dkupratis-debug/playwright-qa-demo"><strong>Playwright QA Demo</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/support-qa-toolkit">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/support-qa-toolkit-demo.png" />
+          <img src="assets/demos/support-qa-toolkit-demo.gif" width="420" alt="Demo of Support QA Toolkit in a terminal. sqt ticket2bug turns the fictional export-hang ticket into a bug report titled Invoice CSV export spins and never downloads, with High severity under core_action_blocked. sqt triage then summarizes api-morning.log: 12 lines, 8 errors, 1 warning, TimeoutError seven times, and one 5-minute spike." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/support-qa-toolkit"><strong>Support QA Toolkit</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/log-watcher">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/log-watcher-demo.png" />
+          <img src="assets/demos/log-watcher-demo.gif" width="420" alt="Demo of Log Watcher follow mode on a fictional sample.log. Connection refused errors arrive, a spike is flagged at count 3 with baseline median 1.0, then the file is replaced and follow prints worker restarted from the new file." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/log-watcher"><strong>Log Watcher</strong></a>
     </td>
   </tr>
   <tr>

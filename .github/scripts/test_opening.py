@@ -7,7 +7,6 @@ import unittest
 TEXT = (Path(__file__).resolve().parents[2] / "README.md").read_text(encoding="utf-8")
 OPENING = TEXT.split("## Featured projects", 1)[0]
 LAB = "https://dkupratis-debug.github.io/labs/ci-coverage/"
-PROFILE = "https://github.com/dkupratis-debug"
 
 
 class ProfileOpening(unittest.TestCase):
@@ -22,7 +21,6 @@ class ProfileOpening(unittest.TestCase):
         destination, label = links[0]
         self.assertEqual(destination, LAB)
         self.assertIn("checkout tests", label.lower())
-        self.assertLess(caption.index(label), caption.index(f"**Follow** on [my profile]({PROFILE})"))
 
     def test_walkthrough_distinguishes_test_ids_from_test_execution(self):
         case = TEXT.split("\n## Project walkthroughs\n", 1)[1].split("\n## ", 1)[0]

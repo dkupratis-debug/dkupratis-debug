@@ -116,7 +116,6 @@ class ProfileNavigationTests(unittest.TestCase):
 
     def test_follow_notes_and_rss(self):
         contact = README.split("## Contact", 1)[1].split("<details>", 1)[0]
-        self.assertEqual(README.count("**Follow**"), 1)
         self.assertIn("(" + NOTES + ")", contact)
         self.assertIn("(" + RSS + ")", contact)
 
