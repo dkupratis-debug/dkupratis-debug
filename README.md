@@ -225,7 +225,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 ## Recorded demos
 
 <details>
-<summary>Watch fifteen recorded repository demos</summary>
+<summary>Watch sixteen recorded repository demos</summary>
 
 Recorded repository demos use sample data. Select a clip to open its repository.
 
@@ -396,6 +396,18 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       </a>
       <br />
       <a href="https://github.com/dkupratis-debug/certificate-renewal-planner"><strong>Certificate Renewal Planner</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/workshop-booking">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/workshop-booking-demo.png" />
+          <img src="assets/demos/workshop-booking-demo.gif" width="420" alt="Demo of Workshop Booking running locally. Avery reserves Wednesday, December 23, 9:00 AM – 10:00 AM and the receipt shows Reservation confirmed, HTTP 201. Retrying the same request returns Replay: same reservation, HTTP 200, with the original reservation ID. After cancellation, retrying the cancelled booking returns Replay: still cancelled, HTTP 200. Avery and Jordan then send competing requests for one slot: Avery receives HTTP 201 Reservation confirmed and Jordan receives HTTP 409 Request not accepted because the slot is already reserved." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/workshop-booking"><strong>Workshop Booking</strong></a>
     </td>
   </tr>
 </table>
