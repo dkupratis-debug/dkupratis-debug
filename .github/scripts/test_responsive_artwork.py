@@ -74,7 +74,7 @@ class ResponsiveArtwork(unittest.TestCase):
 
     def test_each_recorded_demo_has_a_still_of_the_same_dimensions(self):
         samples = re.findall(r'<img src="(assets/demos/[^"]+)\.gif"', README)
-        self.assertEqual(len(samples), 11)
+        self.assertEqual(len(samples), 15)
         for name in samples:
             poster = name.replace("/demos/", "/demos/posters/") + ".png"
             block = README.split('src="' + name + '.gif"')[0].rsplit('<picture>', 1)[1]
@@ -110,4 +110,4 @@ class ResponsiveArtwork(unittest.TestCase):
             self.assertIn(f"](./{still}?raw=true)", README)
             self.assertTrue((ROOT / animation).is_file())
             self.assertTrue((ROOT / still).is_file())
-        self.assertEqual(len(paths) + len(alternates), 19)
+        self.assertEqual(len(paths) + len(alternates), 23)

@@ -225,7 +225,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 ## Recorded demos
 
 <details>
-<summary>Watch eleven recorded repository demos</summary>
+<summary>Watch fifteen recorded repository demos</summary>
 
 Recorded repository demos use sample data. Select a clip to open its repository.
 
@@ -352,6 +352,50 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       </a>
       <br />
       <a href="https://github.com/dkupratis-debug/email-header-analyzer"><strong>Email Header Analyzer</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/restore-drill">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/restore-drill-demo.png" />
+          <img src="assets/demos/restore-drill-demo.gif" width="420" alt="Demo of Restore Drill in a terminal. python -m restore_drill snapshot examples/baseline manifest.json reports 3 files and status created. Verifying the baseline against the manifest reports status match with empty changed, missing, and unexpected lists. Verifying examples/altered reports status different: config/service.conf changed, config/retention.conf missing, and notes/extra.txt unexpected. echo $? prints 1." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/restore-drill"><strong>Restore Drill</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/access-review-diff">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/access-review-diff-demo.png" />
+          <img src="assets/demos/access-review-diff-demo.gif" width="420" alt="Demo of Access Review Diff in a terminal. python3 -m access_review_diff examples/approved.csv examples/current.csv prints a JSON report: unapproved_privileged_grants lists builder-01 as owner on staging/payments, other_unapproved_grants lists triager-01 as viewer on staging/support, and missing_approved_grants lists builder-01 as maintainer and operator-01 as reader on staging/payments. The first comparison exits 1. Comparing examples/approved.csv with itself prints empty grant lists and exits 0." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/access-review-diff"><strong>Access Review Diff</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/mfa-coverage-review">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/mfa-coverage-review-demo.png" />
+          <img src="assets/demos/mfa-coverage-review-demo.gif" width="420" alt="Demo of MFA Coverage Review in a terminal. python3 review.py examples/review.csv --as-of 2026-12-13 prints MFA review on 2026-12-13 UTC, Covered 2/6 (33.33%), Disabled and excluded 1, Admins without confirmed coverage 1, Gap at CSV records 3, Expired at CSV records 5, Exception at CSV records 6, Unknown at CSV records 4, and first actions Check enforcement, Check enrollment, Review exception, and Verify evidence. echo $? prints 1." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/mfa-coverage-review"><strong>MFA Coverage Review</strong></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/certificate-renewal-planner">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/certificate-renewal-planner-demo.png" />
+          <img src="assets/demos/certificate-renewal-planner-demo.gif" width="420" alt="Demo of Certificate Renewal Planner in a terminal. python planner.py examples/inventory.csv --as-of 2026-12-13T12:00:00Z prints Renewal plan at 2026-12-13T12:00:00Z with Expired 1, Renew now 2, Next 7 days 1, Later 1, and Missing owner 2. The worklist shows record 2 expired, records 6 and 3 due, record 4 upcoming, and record 5 later, with missing owners on records 6 and 4. echo $? prints 1." />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/dkupratis-debug/certificate-renewal-planner"><strong>Certificate Renewal Planner</strong></a>
     </td>
   </tr>
 </table>
