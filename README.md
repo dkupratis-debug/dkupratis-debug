@@ -64,6 +64,7 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 - [**Log Watcher**](https://github.com/dkupratis-debug/log-watcher): detects error spikes and releases the file between reads so Windows applications can rotate logs.
 - [**Log Spike Action**](https://github.com/dkupratis-debug/log-spike-action): a released GitHub Action that flags error spikes in CI logs and adds a job summary. Use `dkupratis-debug/log-spike-action@v1`. [View the v1 release](https://github.com/dkupratis-debug/log-spike-action/releases/tag/v1).
 - [**Email Header Analyzer**](https://github.com/dkupratis-debug/email-header-analyzer): stdlib-only Python CLI for SPF/DKIM/DMARC auth checks, chronological Received hop latency, and spoofing triage, with `--json` and `--strict` modes.
+- [**SLA Breach Radar**](https://github.com/dkupratis-debug/sla-breach-radar): FastAPI + SQLite ticket SLA tracker and escalation monitor with deterministic P1–P4 SLA rules (`24x7` and `business_hours` Mon–Fri UTC), idempotent webhook ingestion, REST API, Markdown shift-handoff export, and a self-contained HTML/CSS/JS dashboard (27 passing pytest tests, Python 3.11 & 3.12 CI, MIT License).
 
 ### Concurrency and retries
 

@@ -35,7 +35,7 @@ class FeaturedProjectTests(unittest.TestCase):
 
     def test_other_projects_appear_once_in_the_grouped_directory(self):
         more = README.split("## More projects", 1)[1].split("\n## ", 1)[0]
-        for repo in ("playwright-qa-demo", "ci-regression-report", "junit-triage", "FlaskAppEnhanced", "support-qa-toolkit", "api-test-suite", "log-watcher", "log-spike-action", "email-header-analyzer", "workshop-booking"):
+        for repo in ("playwright-qa-demo", "ci-regression-report", "junit-triage", "FlaskAppEnhanced", "support-qa-toolkit", "api-test-suite", "log-watcher", "log-spike-action", "email-header-analyzer", "sla-breach-radar", "workshop-booking"):
             with self.subTest(repo=repo):
                 self.assertEqual(more.count("](" + GITHUB + repo + ")"), 1)
         self.assertIn("actions/runs/46774249004", more)
