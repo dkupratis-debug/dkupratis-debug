@@ -16,6 +16,8 @@
 
 I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)**. I turn support tickets into regression tests. I draw on [20+ years in IT](#experience) to build Python APIs and TypeScript tools for QA.
 
+**[Follow my work](https://github.com/dkupratis-debug)** for practical Python debugging lessons for support and QA engineers, with runnable tests and clear limitations.
+
 <p align="center">
   <a href="https://dkupratis-debug.github.io/"><strong>Portfolio</strong></a> ·
   <a href="./assets/david-kupratis-project-brief.pdf?raw=true">Project brief (PDF)</a> ·
@@ -151,6 +153,7 @@ Detailed cases live on the website. The [CI comparison walkthrough](https://dkup
 
 Try each example with Python’s standard library.
 
+- **One Bug, One Test · 02** — [Can a retry reserve the same slot twice?](https://dkupratis-debug.github.io/journal/booking-retries/)
 - **One Bug, One Test · 01** — [What should survive a triage rerun?](https://dkupratis-debug.github.io/journal/triage-rerun/) · [Try the Python test](https://dkupratis-debug.github.io/journal/triage-rerun/#example)
 - [How to Detect Missing Playwright Tests in CI](https://dkupratis-debug.github.io/journal/missing-tests/) · [Compare test IDs](https://dkupratis-debug.github.io/journal/missing-tests/#example)
 - [How to Measure Uptime When Checks Go Missing](https://dkupratis-debug.github.io/journal/uptime-gaps/) · [Calculate coverage](https://dkupratis-debug.github.io/journal/uptime-gaps/#example)
