@@ -57,7 +57,7 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 
 ### Testing and automation
 
-- [**Playwright QA Demo**](https://github.com/dkupratis-debug/playwright-qa-demo): practice-store sign-in, inventory, cart and checkout tests. [Recorded Chromium run: 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004).
+- [**Playwright QA Demo**](https://github.com/dkupratis-debug/playwright-qa-demo): practice-store sign-in, inventory, cart and checkout tests. [Recorded Chromium run: 12 passed](https://github.com/dkupratis-debug/playwright-qa-demo/actions/runs/46774249004) | [Checkout test](https://github.com/dkupratis-debug/playwright-qa-demo/blob/2bc10331dbb5084d280331838ef5af502be4007a/tests/test_checkout.py#L40-L77).
 - [**CI Regression Report**](https://github.com/dkupratis-debug/ci-regression-report): compares runs by test ID. The recorded example found 3 missing checkout tests. [Compare runs](https://dkupratis-debug.github.io/labs/ci-coverage/) · [Invalid input test](https://github.com/dkupratis-debug/ci-regression-report/blob/0cea83679d4a8d9724ce233a7760949c4a817bd7/tests/test_ci_regression_report.py#L116-L128).
 - [**JUnit Triage**](https://github.com/dkupratis-debug/junit-triage): summarizes one JUnit XML run as Markdown or JSON, grouping failures and errors by exception type while omitting raw diagnostic logs.
 - [**FlaskAppEnhanced**](https://github.com/dkupratis-debug/FlaskAppEnhanced): Flask scaffold with CSRF protection, rate limits, security headers and regression tests. [JSON lab](https://dkupratis-debug.github.io/labs/json-echo/) · [Original handler](https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/d340e7720edb21d273e60724b501c476736c379b/app/__init__.py#L197-L202) · [Merged fix and tests, PR #118](https://github.com/dkupratis-debug/FlaskAppEnhanced/pull/118).
@@ -102,45 +102,7 @@ Alternate diagram of the recorded comparison: [full-size artwork](./assets/check
 
 ## Developer stack
 
-Select a logo to see where I used it. The Linux example shows my tests running on Ubuntu in GitHub Actions.
-
-**Languages**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/a5b5441d6e4551729dfb81bfcd142fd9b1379105/src/ticket_triage/main.py#L12-L36"><img src="assets/stack/python.svg" height="44" alt="Python logo" title="Python · Ticket Triage API" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/a5b5441d6e4551729dfb81bfcd142fd9b1379105/web/src/api.ts#L1-L20"><img src="assets/stack/typescript.svg" height="44" alt="TypeScript logo" title="TypeScript · Typed API client" /></a>
-  <a href="https://github.com/dkupratis-debug/invoice-reconciliation/blob/24fb6d14b839523af15625261333fbdae58037ac/reconcile.mjs#L66"><img src="assets/stack/javascript.svg" height="44" alt="JavaScript logo" title="JavaScript · Invoice matching" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/1f1e237bdb597e185c7756484251f18bd6faf59c/tools/dashboard/collector.py#L270-L323"><img src="assets/stack/sql.svg" height="44" alt="SQL logo" title="SQL · Dashboard queries" /></a>
-</p>
-
-**Web UI**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/index.html"><img src="assets/stack/html5.svg" height="44" alt="HTML logo" title="HTML · Portfolio markup" /></a>
-  <a href="https://github.com/dkupratis-debug/dkupratis-debug.github.io/blob/main/style.css"><img src="assets/stack/css3.svg" height="44" alt="CSS logo" title="CSS · Responsive layouts" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/a5b5441d6e4551729dfb81bfcd142fd9b1379105/web/src/App.tsx#L1-L35"><img src="assets/stack/react.svg" height="44" alt="React logo" title="React · Triage interface" /></a>
-</p>
-
-**APIs and data**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/5a61969cb1eb6ef631dccbd27f8a20853c79fbdf/src/ticket_triage/routes.py#L72-L109"><img src="assets/stack/fastapi.svg" height="44" alt="FastAPI logo" title="FastAPI · Ticket routes" /></a>
-  <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced/blob/1f1e237bdb597e185c7756484251f18bd6faf59c/app/__init__.py#L8-L91"><img src="assets/stack/flask.svg" height="44" alt="Flask logo" title="Flask · Application setup" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/5cba1dbce1dd2dbba1c2144dd28e9734b4fc0506/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/postgresql.svg" height="44" alt="PostgreSQL logo" title="PostgreSQL · Test database" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/5a61969cb1eb6ef631dccbd27f8a20853c79fbdf/src/ticket_triage/db.py#L27-L44"><img src="assets/stack/sqlalchemy.svg" height="44" alt="SQLAlchemy logo" title="SQLAlchemy · Database sessions" /></a>
-</p>
-
-**Testing and delivery**
-
-<p>
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/2bc10331dbb5084d280331838ef5af502be4007a/tests/test_checkout.py#L40-L77"><img src="assets/stack/pytest.svg" height="44" alt="pytest logo" title="pytest · Checkout tests" /></a>
-  <a href="https://github.com/dkupratis-debug/playwright-qa-demo/blob/2bc10331dbb5084d280331838ef5af502be4007a/tests/test_checkout.py#L40-L77"><img src="assets/stack/playwright.svg" height="44" alt="Playwright logo" title="Playwright · Browser automation" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/5cba1dbce1dd2dbba1c2144dd28e9734b4fc0506/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/githubactions.svg" height="44" alt="GitHub Actions logo" title="GitHub Actions · CI workflow" /></a>
-  <a href="https://github.com/dkupratis-debug/ticket-triage-service/blob/main/Dockerfile"><img src="assets/stack/docker.svg" height="44" alt="Docker logo" title="Docker · API container" /></a>
-  <a href="https://github.com/dkupratis-debug/status-monitor/blob/5cba1dbce1dd2dbba1c2144dd28e9734b4fc0506/.github/workflows/ci.yml#L17-L58"><img src="assets/stack/linux.svg" height="44" alt="Linux logo" title="Linux · Ubuntu CI runner" /></a>
-</p>
-
-[View the stack on my portfolio](https://dkupratis-debug.github.io/#skills) · [Project notes](https://dkupratis-debug.github.io/dave/) · [Icon credits](assets/stack/NOTICE.txt)
+[Explore the technology stack and code examples](https://dkupratis-debug.github.io/#skills) for the languages, frameworks and delivery tools behind these projects. [Icon credits](assets/stack/NOTICE.txt).
 
 **Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
 
@@ -243,9 +205,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/ticket-triage-demo.png" />
           <img src="assets/demos/ticket-triage-demo.gif" width="420" alt="Demo of Ticket Triage Service. The ticket list filters by status, category, and priority. The March invoice ticket shows a suggested billing category and high priority, with Save override and Run triage again." />
         </picture>
+        <br />
+        <strong>Ticket Triage Service</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/ticket-triage-service"><strong>Ticket Triage Service</strong></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/dkupratis-debug/invoice-reconciliation">
@@ -253,9 +215,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/invoice-reconciliation-demo.png" />
           <img src="assets/demos/invoice-reconciliation-demo.gif" width="420" alt="Demo of Invoice Reconciliation. A fictional CSV comparison reviews 7 invoice IDs, with 2 matches and 5 to review: an amount difference, a currency difference, a source-only invoice, a duplicate ID, and a ledger-only invoice." />
         </picture>
+        <br />
+        <strong>Invoice Reconciliation</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/invoice-reconciliation"><strong>Invoice Reconciliation</strong></a>
     </td>
   </tr>
   <tr>
@@ -265,9 +227,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/status-monitor-simulator.png" />
           <img src="assets/demos/status-monitor-simulator.gif" width="420" alt="Demo of the Status Monitor incident simulator. An outage and recovery timeline opens an incident after two HTTP 503 checks and resolves it on the following successful check. Rules for one, two, and three failures are compared." />
         </picture>
+        <br />
+        <strong>Status Monitor</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/status-monitor"><strong>Status Monitor</strong></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/dkupratis-debug/playwright-qa-demo">
@@ -275,9 +237,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/playwright-checkout-smoke.png" />
           <img src="assets/demos/playwright-checkout-smoke.gif" width="420" alt="Demo of the Playwright checkout smoke test on the Swag Labs practice store. The run shows the inventory, an item added to the cart, checkout information for Jordan Lee, and an order confirmation." />
         </picture>
+        <br />
+        <strong>Playwright QA Demo</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/playwright-qa-demo"><strong>Playwright QA Demo</strong></a>
     </td>
   </tr>
   <tr>
@@ -287,9 +249,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/support-qa-toolkit-demo.png" />
           <img src="assets/demos/support-qa-toolkit-demo.gif" width="420" alt="Demo of Support QA Toolkit in a terminal. sqt ticket2bug turns the fictional export-hang ticket into a bug report titled Invoice CSV export spins and never downloads, with High severity under core_action_blocked. sqt triage then summarizes api-morning.log: 12 lines, 8 errors, 1 warning, TimeoutError seven times, and one 5-minute spike." />
         </picture>
+        <br />
+        <strong>Support QA Toolkit</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/support-qa-toolkit"><strong>Support QA Toolkit</strong></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/dkupratis-debug/log-watcher">
@@ -297,9 +259,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/log-watcher-demo.png" />
           <img src="assets/demos/log-watcher-demo.gif" width="420" alt="Demo of Log Watcher follow mode on a fictional sample.log. Connection refused errors arrive, a spike is flagged at count 3 with baseline median 1.0, then the file is replaced and follow prints worker restarted from the new file." />
         </picture>
+        <br />
+        <strong>Log Watcher</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/log-watcher"><strong>Log Watcher</strong></a>
     </td>
   </tr>
   <tr>
@@ -309,9 +271,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/ci-regression-report-demo.png" />
           <img src="assets/demos/ci-regression-report-demo.gif" width="420" alt="Demo of CI Regression Report in a terminal. The sample comparison prints review required, a new failure, a new skip, tests now passing, one added test, and one removed test, then exits with status 1." />
         </picture>
+        <br />
+        <strong>CI Regression Report</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/ci-regression-report"><strong>CI Regression Report</strong></a>
     </td>
   </tr>
   <tr>
@@ -321,9 +283,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/api-test-suite-demo.png" />
           <img src="assets/demos/api-test-suite-demo.gif" width="420" alt="Demo of API Test Suite in a terminal. python -m pytest collects 52 items in mocked mode. tests/test_client.py shows four passes, and tests/test_comments.py, tests/test_posts.py, and tests/test_users.py mix mocked passes with skipped live copies. The short summary lists skipped live checks, then the run finishes with 28 passed and 24 skipped in 0.13s." />
         </picture>
+        <br />
+        <strong>API Test Suite</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/api-test-suite"><strong>API Test Suite</strong></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/dkupratis-debug/log-spike-action">
@@ -331,9 +293,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/log-spike-action-demo.png" />
           <img src="assets/demos/log-spike-action-demo.gif" width="420" alt="Demo of Log Spike Action in a terminal. python -m log_spike --paths examples/logs/api-spike.log prints a Markdown report with 16 error lines, 2 error types, and 1 spike window from 2024-03-01T12:02:00+00:00 to 2024-03-01T12:03:00+00:00: count 12, baseline median 2, reason threshold+multiplier." />
         </picture>
+        <br />
+        <strong>Log Spike Action</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/log-spike-action"><strong>Log Spike Action</strong></a>
     </td>
   </tr>
   <tr>
@@ -343,9 +305,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/junit-triage-demo.png" />
           <img src="assets/demos/junit-triage-demo.gif" width="420" alt="Demo of JUnit Triage in a terminal. junit-triage fixtures/synthetic.xml prints a Markdown summary of 1 report, 3 suites and 7 tests: 3 passed, 2 failures, 1 error, 1 skipped and 0 unknown. Failures and errors are grouped by TimeoutError and AssertionError. The same file is then summarized as JSON with those two groups, schema_version 1, and matching summary counts." />
         </picture>
+        <br />
+        <strong>JUnit Triage</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/junit-triage"><strong>JUnit Triage</strong></a>
     </td>
   </tr>
   <tr>
@@ -355,9 +317,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/email-header-analyzer-demo.png" />
           <img src="assets/demos/email-header-analyzer-demo.gif" width="420" alt="Demo of Email Header Analyzer in a terminal. email-header-analyzer samples/spoofed_phish.eml reports SPF fail for example.org and DKIM and DMARC fail for example.net, one hop from unknown.example.net to mx.example.org, and findings including display_name_email_spoof, dkim_fail, dmarc_fail, from_return_path_mismatch, and spf_fail. The verdict is SUSPICIOUS with 5 high-severity findings. The same CLI then analyzes samples/delayed_relay.eml: SPF, DKIM, and DMARC pass for example.com, hop 3 from queue.example.com to relay.example.org is flagged slow at 843s, hop 4 shows 15s clock skew, total transit is 14m 8s, and the verdict is ATTENTION with 2 warnings." />
         </picture>
+        <br />
+        <strong>Email Header Analyzer</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/email-header-analyzer"><strong>Email Header Analyzer</strong></a>
     </td>
   </tr>
   <tr>
@@ -367,9 +329,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/restore-drill-demo.png" />
           <img src="assets/demos/restore-drill-demo.gif" width="420" alt="Demo of Restore Drill in a terminal. python -m restore_drill snapshot examples/baseline manifest.json reports 3 files and status created. Verifying the baseline against the manifest reports status match with empty changed, missing, and unexpected lists. Verifying examples/altered reports status different: config/service.conf changed, config/retention.conf missing, and notes/extra.txt unexpected. echo $? prints 1." />
         </picture>
+        <br />
+        <strong>Restore Drill</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/restore-drill"><strong>Restore Drill</strong></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/dkupratis-debug/access-review-diff">
@@ -377,9 +339,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/access-review-diff-demo.png" />
           <img src="assets/demos/access-review-diff-demo.gif" width="420" alt="Demo of Access Review Diff in a terminal. python3 -m access_review_diff examples/approved.csv examples/current.csv prints a JSON report: unapproved_privileged_grants lists builder-01 as owner on staging/payments, other_unapproved_grants lists triager-01 as viewer on staging/support, and missing_approved_grants lists builder-01 as maintainer and operator-01 as reader on staging/payments. The first comparison exits 1. Comparing examples/approved.csv with itself prints empty grant lists and exits 0." />
         </picture>
+        <br />
+        <strong>Access Review Diff</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/access-review-diff"><strong>Access Review Diff</strong></a>
     </td>
   </tr>
   <tr>
@@ -389,9 +351,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/mfa-coverage-review-demo.png" />
           <img src="assets/demos/mfa-coverage-review-demo.gif" width="420" alt="Demo of MFA Coverage Review in a terminal. python3 review.py examples/review.csv --as-of 2026-12-13 prints MFA review on 2026-12-13 UTC, Covered 2/6 (33.33%), Disabled and excluded 1, Admins without confirmed coverage 1, Gap at CSV records 3, Expired at CSV records 5, Exception at CSV records 6, Unknown at CSV records 4, and first actions Check enforcement, Check enrollment, Review exception, and Verify evidence. echo $? prints 1." />
         </picture>
+        <br />
+        <strong>MFA Coverage Review</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/mfa-coverage-review"><strong>MFA Coverage Review</strong></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/dkupratis-debug/certificate-renewal-planner">
@@ -399,9 +361,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/certificate-renewal-planner-demo.png" />
           <img src="assets/demos/certificate-renewal-planner-demo.gif" width="420" alt="Demo of Certificate Renewal Planner in a terminal. python planner.py examples/inventory.csv --as-of 2026-12-13T12:00:00Z prints Renewal plan at 2026-12-13T12:00:00Z with Expired 1, Renew now 2, Next 7 days 1, Later 1, and Missing owner 2. The worklist shows record 2 expired, records 6 and 3 due, record 4 upcoming, and record 5 later, with missing owners on records 6 and 4. echo $? prints 1." />
         </picture>
+        <br />
+        <strong>Certificate Renewal Planner</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/certificate-renewal-planner"><strong>Certificate Renewal Planner</strong></a>
     </td>
   </tr>
   <tr>
@@ -411,9 +373,9 @@ Recorded repository demos use sample data. Select a clip to open its repository.
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/workshop-booking-demo.png" />
           <img src="assets/demos/workshop-booking-demo.gif" width="420" alt="Demo of Workshop Booking running locally. Avery reserves Wednesday, December 23, 9:00 AM – 10:00 AM and the receipt shows Reservation confirmed, HTTP 201. Retrying the same request returns Replay: same reservation, HTTP 200, with the original reservation ID. After cancellation, retrying the cancelled booking returns Replay: still cancelled, HTTP 200. Avery and Jordan then send competing requests for one slot: Avery receives HTTP 201 Reservation confirmed and Jordan receives HTTP 409 Request not accepted because the slot is already reserved." />
         </picture>
+        <br />
+        <strong>Workshop Booking</strong>
       </a>
-      <br />
-      <a href="https://github.com/dkupratis-debug/workshop-booking"><strong>Workshop Booking</strong></a>
     </td>
   </tr>
 </table>
