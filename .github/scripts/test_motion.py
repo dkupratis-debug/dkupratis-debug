@@ -24,7 +24,7 @@ class ProfileMotion(unittest.TestCase):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         url = ("https://github.com/dkupratis-debug/playwright-qa-demo/blob/"
                "2bc10331dbb5084d280331838ef5af502be4007a/tests/test_checkout.py#L40-L77")
-        self.assertEqual(text.count(url), 2)
+        self.assertEqual(text.count(url), 1)
         self.assertNotIn("test_checkout.py#L5-L40", text)
 
     def test_small_and_wide_scenes_are_complete_without_motion(self):
