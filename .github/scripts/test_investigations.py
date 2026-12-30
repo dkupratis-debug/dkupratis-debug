@@ -82,6 +82,7 @@ class ProfileNavigationTests(unittest.TestCase):
             "## What changed?",
             "## Developer stack",
             "## Engineering journal",
+            "## Header and HTTP review",
             "## Defensive security",
             "## Dispatch Board",
             "## Experience",
