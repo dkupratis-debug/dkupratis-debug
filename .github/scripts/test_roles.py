@@ -45,6 +45,7 @@ class FeaturedProjectTests(unittest.TestCase):
         self.assertIn("not public booking or authentication", more)
         self.assertNotIn("email-header-analyzer", more)
         self.assertNotIn("http-security-auditor", more)
+        self.assertNotIn("domain-exposure-review", more)
         sla = next(item for item in more.split("- [**") if item.startswith("SLA Breach Radar**]"))
         self.assertIn("Tracks fictional P1–P4 ticket SLAs", sla.splitlines()[0])
         self.assertIn("idempotent webhook ingestion", sla)
@@ -69,6 +70,7 @@ class FeaturedProjectTests(unittest.TestCase):
         for repo, detail in (
             ("email-header-analyzer", "SPF/DKIM/DMARC"),
             ("http-security-auditor", "HTTPS redirect chains"),
+            ("domain-exposure-review", "lookalike domains"),
         ):
             with self.subTest(repo=repo):
                 self.assertEqual(review.count("](" + GITHUB + repo + ")"), 1)
@@ -79,6 +81,18 @@ class FeaturedProjectTests(unittest.TestCase):
         self.assertTrue(http.splitlines()[1].lstrip().startswith("- "))
         self.assertIn("SARIF 2.1.0", http)
         self.assertIn("live `audit` command can make network requests", http)
+        exposure = next(item for item in review.split("- [**") if item.startswith("Domain Exposure Review**]"))
+        summary = exposure.splitlines()[0]
+        self.assertIn("Offline, standard-library Go CLI", summary)
+        self.assertIn("fictional domain snapshots", summary)
+        self.assertIn("forgotten or unexpected subdomains", summary)
+        self.assertIn("dangling CNAME candidates", summary)
+        self.assertIn("weak email or certificate settings", summary)
+        self.assertIn("evidence and confidence", summary)
+        self.assertNotIn("domain-exposure-review", defense)
+        gallery = README.split("## Recorded demos", 1)[1].split("\n## ", 1)[0]
+        self.assertNotIn("domain-exposure-review", gallery)
+        self.assertIn("Watch twenty recorded repository demos", gallery)
 
 
 if __name__ == "__main__":

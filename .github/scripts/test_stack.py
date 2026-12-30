@@ -22,7 +22,7 @@ class StackTests(unittest.TestCase):
         section = page.split("## Developer stack", 1)[1].split("\n## ", 1)[0]
         self.assertEqual(section.count("https://dkupratis-debug.github.io/#skills"), 1)
         self.assertIn("assets/stack/NOTICE.txt", section)
-        self.assertIn("**Project stack:** Python · TypeScript · FastAPI · PostgreSQL · React", section)
+        self.assertIn("**Project stack:** Python · TypeScript · Go · FastAPI · PostgreSQL · React", section)
         self.assertIn("**Support and IT background:**", section)
         self.assertNotIn('<img src="assets/stack/', page)
         self.assertNotIn("## Tech stack", page)
