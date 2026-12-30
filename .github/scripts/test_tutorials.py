@@ -40,6 +40,7 @@ class TutorialTests(unittest.TestCase):
             "access-review-diff",
             "mfa-coverage-review",
             "certificate-renewal-planner",
+            "domain-exposure-review",
         ):
             self.assertIn(GITHUB + repo, README)
         released = next(item for item in README.splitlines() if "log-spike-action@v1" in item)

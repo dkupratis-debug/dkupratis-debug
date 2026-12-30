@@ -104,7 +104,7 @@ Alternate diagram of the recorded comparison: [full-size artwork](./assets/check
 
 [Explore the technology stack and code examples](https://dkupratis-debug.github.io/#skills) for the languages, frameworks and delivery tools behind these projects. [Icon credits](assets/stack/NOTICE.txt).
 
-**Project stack:** Python · TypeScript · FastAPI · PostgreSQL · React
+**Project stack:** Python · TypeScript · Go · FastAPI · PostgreSQL · React
 
 **Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
 
@@ -131,6 +131,7 @@ Try each example with Python’s standard library.
 - [**Email Header Analyzer**](https://github.com/dkupratis-debug/email-header-analyzer): stdlib-only Python CLI for SPF/DKIM/DMARC auth checks, chronological Received hop latency, and spoofing triage, with `--json` and `--strict` modes.
 - [**HTTP Security Auditor**](https://github.com/dkupratis-debug/http-security-auditor): Audits HTTP security headers, cookies, HTTPS redirects, and TLS certificate posture.
   - Defensive, stdlib-only Python 3.11+ CLI and report generator for auditing HTTP security headers, cookie flags, HTTPS redirect chains, and TLS certificate posture, with deterministic A–F grading, SSRF protection, offline demo profiles, text/JSON/Markdown/HTML/SARIF 2.1.0 output, and `--fail-under` CI gating (`ruff` and `pytest` checks in GitHub Actions CI; MIT License). The live `audit` command can make network requests.
+- [**Domain Exposure Review**](https://github.com/dkupratis-debug/domain-exposure-review): Offline, standard-library Go CLI that reviews fictional domain snapshots for lookalike domains, forgotten or unexpected subdomains, dangling CNAME candidates, and weak email or certificate settings, giving evidence and confidence for each finding.
 
 ## Defensive security
 
