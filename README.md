@@ -65,14 +65,14 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 - [**API Test Suite**](https://github.com/dkupratis-debug/api-test-suite): pytest contract tests against a mocked JSONPlaceholder client by default.
 - [**Log Watcher**](https://github.com/dkupratis-debug/log-watcher): detects error spikes and releases the file between reads so Windows applications can rotate logs.
 - [**Log Spike Action**](https://github.com/dkupratis-debug/log-spike-action): a released GitHub Action that flags error spikes in CI logs and adds a job summary. Use `dkupratis-debug/log-spike-action@v1`. [View the v1 release](https://github.com/dkupratis-debug/log-spike-action/releases/tag/v1).
-- [**Email Header Analyzer**](https://github.com/dkupratis-debug/email-header-analyzer): stdlib-only Python CLI for SPF/DKIM/DMARC auth checks, chronological Received hop latency, and spoofing triage, with `--json` and `--strict` modes.
-- [**SLA Breach Radar**](https://github.com/dkupratis-debug/sla-breach-radar): FastAPI + SQLite ticket SLA tracker and escalation monitor with deterministic P1–P4 SLA rules (`24x7` and `business_hours` Mon–Fri UTC), idempotent webhook ingestion, REST API, Markdown shift-handoff export, and a self-contained HTML/CSS/JS dashboard (pytest regression checks and GitHub Actions CI; MIT License).
-- [**HTTP Security Auditor**](https://github.com/dkupratis-debug/http-security-auditor): Defensive, stdlib-only Python 3.11+ CLI and report generator for auditing HTTP security headers, cookie flags, HTTPS redirect chains, and TLS certificate posture, with deterministic A–F grading, SSRF protection, offline demo profiles, text/JSON/Markdown/HTML/SARIF 2.1.0 output, and `--fail-under` CI gating (`ruff` and `pytest` checks in GitHub Actions CI; MIT License).
-- [**Webhook Replay Debugger**](https://github.com/dkupratis-debug/webhook-replay-debugger): Strict TypeScript / Node.js 20+ webhook debugger with zero third-party runtime dependencies. Stripe-style timestamped HMAC-SHA256 signing and constant-time verification (`crypto.timingSafeEqual`), configurable replay-window protection, key rotation, idempotency store (`accepted` / `duplicate` / `conflict`), deterministic exponential backoff + jitter retry simulator, dead-letter queue inspect/replay, CLI (`sign`, `verify`, `simulate`, `serve`), and local `127.0.0.1` workbench UI (type checking, build and tests in GitHub Actions CI; MIT License). Fictional demo payloads; no hosted demo.
+- [**SLA Breach Radar**](https://github.com/dkupratis-debug/sla-breach-radar): Tracks fictional P1–P4 ticket SLAs and flags breaches on a local dashboard.
+  - FastAPI + SQLite ticket SLA tracker and escalation monitor with deterministic P1–P4 SLA rules (`24x7` and `business_hours` Mon–Fri UTC), idempotent webhook ingestion, REST API, Markdown shift-handoff export, and a self-contained HTML/CSS/JS dashboard (pytest regression checks and GitHub Actions CI; MIT License).
 
 ### Concurrency and retries
 
 - **Protect one workshop slot.** [Workshop Booking](https://github.com/dkupratis-debug/workshop-booking) uses SQLite transactions and a partial unique index to keep at most one active reservation per predefined slot. [Inspect the concurrent HTTP test](https://github.com/dkupratis-debug/workshop-booking/blob/7feddd2d61aefbbc1b4cf546b2bb45a9741f04d5/tests/test_concurrency.py#L93-L139), then [run the local fictional Durango demo](https://github.com/dkupratis-debug/workshop-booking#run-locally). Successful retries keep their reservation ID; cancellation keeps the original record. It demonstrates concurrency and retries, not public booking or authentication.
+- [**Webhook Replay Debugger**](https://github.com/dkupratis-debug/webhook-replay-debugger): Signs and verifies fictional webhook deliveries, then inspects idempotency, retries, and the dead-letter queue. [Browser playground](https://dkupratis-debug.github.io/playground/) (runs in the browser; not a hosted receiver).
+  - Strict TypeScript / Node.js 20+ webhook debugger with zero third-party runtime dependencies. Stripe-style timestamped HMAC-SHA256 signing and constant-time verification (`crypto.timingSafeEqual`), configurable replay-window protection, key rotation, idempotency store (`accepted` / `duplicate` / `conflict`), deterministic exponential backoff + jitter retry simulator, dead-letter queue inspect/replay, CLI (`sign`, `verify`, `simulate`, `serve`), and local `127.0.0.1` workbench UI (type checking, build and tests in GitHub Actions CI; MIT License). Fictional demo payloads.
 
 <details>
 <summary>Show more repositories</summary>
@@ -104,6 +104,8 @@ Alternate diagram of the recorded comparison: [full-size artwork](./assets/check
 
 [Explore the technology stack and code examples](https://dkupratis-debug.github.io/#skills) for the languages, frameworks and delivery tools behind these projects. [Icon credits](assets/stack/NOTICE.txt).
 
+**Project stack:** Python · TypeScript · FastAPI · PostgreSQL · React
+
 **Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
 
 ## Project walkthroughs
@@ -123,6 +125,12 @@ Try each example with Python’s standard library.
 - [How to Read Rotating Log Files on Windows with Python](https://dkupratis-debug.github.io/journal/windows-log-rotation/) · [Try log rotation](https://dkupratis-debug.github.io/journal/windows-log-rotation/#example)
 
 [Read the blog](https://dkupratis-debug.github.io/journal/) · [Follow in an RSS reader](https://dkupratis-debug.github.io/dave/#rss)
+
+## Header and HTTP review
+
+- [**Email Header Analyzer**](https://github.com/dkupratis-debug/email-header-analyzer): stdlib-only Python CLI for SPF/DKIM/DMARC auth checks, chronological Received hop latency, and spoofing triage, with `--json` and `--strict` modes.
+- [**HTTP Security Auditor**](https://github.com/dkupratis-debug/http-security-auditor): Audits HTTP security headers, cookies, HTTPS redirects, and TLS certificate posture.
+  - Defensive, stdlib-only Python 3.11+ CLI and report generator for auditing HTTP security headers, cookie flags, HTTPS redirect chains, and TLS certificate posture, with deterministic A–F grading, SSRF protection, offline demo profiles, text/JSON/Markdown/HTML/SARIF 2.1.0 output, and `--fail-under` CI gating (`ruff` and `pytest` checks in GitHub Actions CI; MIT License). The live `audit` command can make network requests.
 
 ## Defensive security
 
@@ -193,7 +201,7 @@ I bring about 22 years in IT and an MBA. I’m based in Durango, Colorado and op
 ## Recorded demos
 
 <details>
-<summary>Watch sixteen recorded repository demos</summary>
+<summary>Watch twenty recorded repository demos</summary>
 
 Recorded repository demos use sample data. Select a clip to open its repository.
 
@@ -378,6 +386,50 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/flaskappenhanced-demo.png" />
+          <img src="assets/demos/flaskappenhanced-demo.gif" width="420" alt="Demo of FlaskAppEnhanced on the local development server. The home page links to health, launch, learn, and learn-lab. The clip then shows health JSON, the learning dashboard, the interactive lab, a sample form that thanks Ada, and the launchpad." />
+        </picture>
+        <br />
+        <strong>FlaskAppEnhanced</strong>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/sla-breach-radar">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/sla-breach-radar-demo.png" />
+          <img src="assets/demos/sla-breach-radar-demo.gif" width="420" alt="Demo of SLA Breach Radar on the local FastAPI dashboard with fictional tickets. Sample tickets load with breached, at-risk, on-track, and met counts. Filters and search narrow the queue, a new ticket appears, and Export Markdown opens the shift-handoff report." />
+        </picture>
+        <br />
+        <strong>SLA Breach Radar</strong>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/http-security-auditor">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/http-security-auditor-demo.png" />
+          <img src="assets/demos/http-security-auditor-demo.gif" width="420" alt="Demo of HTTP Security Auditor using the offline hardened, legacy, and misconfigured profiles. The CLI prints A–F grades and findings, writes HTML, Markdown, and SARIF reports, and shows --fail-under gating with exit 0 for the hardened profile and exit 1 for the misconfigured profile." />
+        </picture>
+        <br />
+        <strong>HTTP Security Auditor</strong>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/dkupratis-debug/webhook-replay-debugger">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/webhook-replay-debugger-demo.png" />
+          <img src="assets/demos/webhook-replay-debugger-demo.gif" width="420" alt="Demo of Webhook Replay Debugger. The CLI signs and verifies a fictional payload. The local workbench accepts a first delivery, treats a replay as a duplicate, rejects a conflicting payload, and moves exhausted 503 retries into the dead-letter queue. Replaying that entry succeeds, and the flaky-503-recovery scenario later delivers." />
+        </picture>
+        <br />
+        <strong>Webhook Replay Debugger</strong>
+      </a>
+    </td>
+  </tr>
 </table>
 
 </details>
@@ -554,7 +606,7 @@ Illustrative Durango scenes. [Open the fox workbench animation](./assets/fox-wor
 ## Profile guide
 
 - **Work** · [Featured projects](#featured-projects) · [More projects](#more-projects) · [What changed](#what-changed) · [Project walkthroughs](#project-walkthroughs)
-- **Evidence** · [Developer stack](#developer-stack) · [Engineering journal](#engineering-journal) · [Defensive security](#defensive-security) · [Dispatch Board](#dispatch-board)
+- **Evidence** · [Developer stack](#developer-stack) · [Engineering journal](#engineering-journal) · [Header and HTTP review](#header-and-http-review) · [Defensive security](#defensive-security) · [Dispatch Board](#dispatch-board)
 - **Cases** · [Missing tests](https://dkupratis-debug.github.io/#case-tests) · [Outage timing](https://dkupratis-debug.github.io/#case-outage) · [Unexpected access](https://dkupratis-debug.github.io/#case-access)
 - **Optional galleries** · [Recorded demos](#recorded-demos) · [Railroad artwork](#railroad-artwork)
 - **About me** · [Experience](#experience) · [Contact](#contact)
