@@ -53,9 +53,11 @@ class FeaturedProjectTests(unittest.TestCase):
         self.assertIn("Signs and verifies fictional webhook deliveries", webhook.splitlines()[0])
         self.assertIn("crypto.timingSafeEqual", webhook)
         self.assertIn("Fictional demo payloads", webhook)
-        self.assertIn("https://dkupratis-debug.github.io/playground/", webhook)
-        self.assertIn("static client-side playground, not a hosted receiver", webhook)
+        self.assertIn("https://dkupratis-debug.github.io/playground/", webhook.splitlines()[0])
+        self.assertIn("runs in the browser; not a hosted receiver", webhook.splitlines()[0])
         self.assertNotIn("no hosted demo", README)
+        self.assertTrue(sla.splitlines()[1].lstrip().startswith("- "))
+        self.assertTrue(webhook.splitlines()[1].lstrip().startswith("- "))
 
     def test_header_and_http_review_stays_visible_beside_defensive_security(self):
         review = README.split("## Header and HTTP review", 1)[1].split("\n## ", 1)[0]
@@ -74,6 +76,7 @@ class FeaturedProjectTests(unittest.TestCase):
                 self.assertIn(detail, review)
         http = next(item for item in review.split("- [**") if item.startswith("HTTP Security Auditor**]"))
         self.assertIn("Audits HTTP security headers, cookies, HTTPS redirects, and TLS certificate posture.", http.splitlines()[0])
+        self.assertTrue(http.splitlines()[1].lstrip().startswith("- "))
         self.assertIn("SARIF 2.1.0", http)
         self.assertIn("live `audit` command can make network requests", http)
 

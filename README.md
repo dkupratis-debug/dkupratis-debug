@@ -66,13 +66,13 @@ I’m **[Dave Kupratis](https://dkupratis-debug.github.io/about-david-kupratis/)
 - [**Log Watcher**](https://github.com/dkupratis-debug/log-watcher): detects error spikes and releases the file between reads so Windows applications can rotate logs.
 - [**Log Spike Action**](https://github.com/dkupratis-debug/log-spike-action): a released GitHub Action that flags error spikes in CI logs and adds a job summary. Use `dkupratis-debug/log-spike-action@v1`. [View the v1 release](https://github.com/dkupratis-debug/log-spike-action/releases/tag/v1).
 - [**SLA Breach Radar**](https://github.com/dkupratis-debug/sla-breach-radar): Tracks fictional P1–P4 ticket SLAs and flags breaches on a local dashboard.
-  FastAPI + SQLite ticket SLA tracker and escalation monitor with deterministic P1–P4 SLA rules (`24x7` and `business_hours` Mon–Fri UTC), idempotent webhook ingestion, REST API, Markdown shift-handoff export, and a self-contained HTML/CSS/JS dashboard (pytest regression checks and GitHub Actions CI; MIT License).
+  - FastAPI + SQLite ticket SLA tracker and escalation monitor with deterministic P1–P4 SLA rules (`24x7` and `business_hours` Mon–Fri UTC), idempotent webhook ingestion, REST API, Markdown shift-handoff export, and a self-contained HTML/CSS/JS dashboard (pytest regression checks and GitHub Actions CI; MIT License).
 
 ### Concurrency and retries
 
 - **Protect one workshop slot.** [Workshop Booking](https://github.com/dkupratis-debug/workshop-booking) uses SQLite transactions and a partial unique index to keep at most one active reservation per predefined slot. [Inspect the concurrent HTTP test](https://github.com/dkupratis-debug/workshop-booking/blob/7feddd2d61aefbbc1b4cf546b2bb45a9741f04d5/tests/test_concurrency.py#L93-L139), then [run the local fictional Durango demo](https://github.com/dkupratis-debug/workshop-booking#run-locally). Successful retries keep their reservation ID; cancellation keeps the original record. It demonstrates concurrency and retries, not public booking or authentication.
-- [**Webhook Replay Debugger**](https://github.com/dkupratis-debug/webhook-replay-debugger): Signs and verifies fictional webhook deliveries, then inspects idempotency, retries, and the dead-letter queue.
-  Strict TypeScript / Node.js 20+ webhook debugger with zero third-party runtime dependencies. Stripe-style timestamped HMAC-SHA256 signing and constant-time verification (`crypto.timingSafeEqual`), configurable replay-window protection, key rotation, idempotency store (`accepted` / `duplicate` / `conflict`), deterministic exponential backoff + jitter retry simulator, dead-letter queue inspect/replay, CLI (`sign`, `verify`, `simulate`, `serve`), and local `127.0.0.1` workbench UI (type checking, build and tests in GitHub Actions CI; MIT License). Fictional demo payloads. [Browser playground](https://dkupratis-debug.github.io/playground/) is a static client-side playground, not a hosted receiver.
+- [**Webhook Replay Debugger**](https://github.com/dkupratis-debug/webhook-replay-debugger): Signs and verifies fictional webhook deliveries, then inspects idempotency, retries, and the dead-letter queue. [Browser playground](https://dkupratis-debug.github.io/playground/) (runs in the browser; not a hosted receiver).
+  - Strict TypeScript / Node.js 20+ webhook debugger with zero third-party runtime dependencies. Stripe-style timestamped HMAC-SHA256 signing and constant-time verification (`crypto.timingSafeEqual`), configurable replay-window protection, key rotation, idempotency store (`accepted` / `duplicate` / `conflict`), deterministic exponential backoff + jitter retry simulator, dead-letter queue inspect/replay, CLI (`sign`, `verify`, `simulate`, `serve`), and local `127.0.0.1` workbench UI (type checking, build and tests in GitHub Actions CI; MIT License). Fictional demo payloads.
 
 <details>
 <summary>Show more repositories</summary>
@@ -104,7 +104,7 @@ Alternate diagram of the recorded comparison: [full-size artwork](./assets/check
 
 [Explore the technology stack and code examples](https://dkupratis-debug.github.io/#skills) for the languages, frameworks and delivery tools behind these projects. [Icon credits](assets/stack/NOTICE.txt).
 
-Python, TypeScript, FastAPI, PostgreSQL, and React.
+**Project stack:** Python · TypeScript · FastAPI · PostgreSQL · React
 
 **Support and IT background:** SAP ERP · NetSuite / ERP · AWS · Microsoft 365 · Google Workspace · security hardening
 
@@ -130,7 +130,7 @@ Try each example with Python’s standard library.
 
 - [**Email Header Analyzer**](https://github.com/dkupratis-debug/email-header-analyzer): stdlib-only Python CLI for SPF/DKIM/DMARC auth checks, chronological Received hop latency, and spoofing triage, with `--json` and `--strict` modes.
 - [**HTTP Security Auditor**](https://github.com/dkupratis-debug/http-security-auditor): Audits HTTP security headers, cookies, HTTPS redirects, and TLS certificate posture.
-  Defensive, stdlib-only Python 3.11+ CLI and report generator for auditing HTTP security headers, cookie flags, HTTPS redirect chains, and TLS certificate posture, with deterministic A–F grading, SSRF protection, offline demo profiles, text/JSON/Markdown/HTML/SARIF 2.1.0 output, and `--fail-under` CI gating (`ruff` and `pytest` checks in GitHub Actions CI; MIT License). The live `audit` command can make network requests.
+  - Defensive, stdlib-only Python 3.11+ CLI and report generator for auditing HTTP security headers, cookie flags, HTTPS redirect chains, and TLS certificate posture, with deterministic A–F grading, SSRF protection, offline demo profiles, text/JSON/Markdown/HTML/SARIF 2.1.0 output, and `--fail-under` CI gating (`ruff` and `pytest` checks in GitHub Actions CI; MIT License). The live `audit` command can make network requests.
 
 ## Defensive security
 
@@ -391,7 +391,7 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       <a href="https://github.com/dkupratis-debug/FlaskAppEnhanced">
         <picture>
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/flaskappenhanced-demo.png" />
-          <img src="assets/demos/flaskappenhanced-demo.gif" width="420" alt="Demo of FlaskAppEnhanced on the local development server. The home page shows Status Running, with links to /health, /launch, /learn, and /learn-lab. /health returns JSON with status ok. The Learning Dashboard checks Read README.md, then switches from Beginner (Track A) to Intermediate (Track B). The Interactive Learning Lab runs First PR flow: Step 1 of 3 creates branch docs/my-first-change, Step 2 of 3 commits Improve intro wording, with progress at 33% then 67%. The sample form is filled with Ada and shows Thanks, Ada. The Launchpad lists New Learners, Interactive Demo, Contribute, Community, Quality and Security, and Automation." />
+          <img src="assets/demos/flaskappenhanced-demo.gif" width="420" alt="Demo of FlaskAppEnhanced on the local development server. The home page links to health, launch, learn, and learn-lab. The clip then shows health JSON, the learning dashboard, the interactive lab, a sample form that thanks Ada, and the launchpad." />
         </picture>
         <br />
         <strong>FlaskAppEnhanced</strong>
@@ -401,7 +401,7 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       <a href="https://github.com/dkupratis-debug/sla-breach-radar">
         <picture>
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/sla-breach-radar-demo.png" />
-          <img src="assets/demos/sla-breach-radar-demo.gif" width="420" alt="Demo of SLA Breach Radar on the local FastAPI dashboard with fictional tickets. The empty queue shows 0 tickets, then Seed Sample Tickets loads 10 tickets: 2 breached, 2 at risk, 4 on track, and 2 met. The At risk filter shows NW-1002 and CR-2044. The P4 filter shows TT-5202 breached and AW-4102 met. Searching Northwind shows NW-1001 still breached and NW-1002 on track after a response, with counts 2 breached, 1 at risk, 5 on track, and 2 met. A webhook creates NW-1003, bringing the total to 11. Export Markdown opens the shift-handoff report with counts by SLA status and priority." />
+          <img src="assets/demos/sla-breach-radar-demo.gif" width="420" alt="Demo of SLA Breach Radar on the local FastAPI dashboard with fictional tickets. Sample tickets load with breached, at-risk, on-track, and met counts. Filters and search narrow the queue, a new ticket appears, and Export Markdown opens the shift-handoff report." />
         </picture>
         <br />
         <strong>SLA Breach Radar</strong>
@@ -413,7 +413,7 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       <a href="https://github.com/dkupratis-debug/http-security-auditor">
         <picture>
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/http-security-auditor-demo.png" />
-          <img src="assets/demos/http-security-auditor-demo.gif" width="420" alt="Demo of HTTP Security Auditor using the offline hardened, legacy, and misconfigured profiles. demo --help lists those profiles and text, json, markdown, html, and sarif formats. The hardened profile scores 100/100 Grade A with informational TLS notes. The legacy profile scores 0/100 Grade F with 18 findings, including TLS older than 1.2, a session cookie missing Secure, a certificate expiring within 30 days, and a non-permanent HTTP to HTTPS redirect. The misconfigured profile scores 0/100 Grade F with 15 findings, including missing HTTPS, SameSite=None without Secure, and wildcard CSP. The CLI writes hardened.html, legacy.md, and misconfigured.sarif, then shows the hardened HTML report, the misconfigured SARIF 2.1.0 report, --fail-under gating with exit 0 for hardened A and exit 1 for misconfigured F, and the legacy Markdown report." />
+          <img src="assets/demos/http-security-auditor-demo.gif" width="420" alt="Demo of HTTP Security Auditor using the offline hardened, legacy, and misconfigured profiles. The CLI prints A–F grades and findings, writes HTML, Markdown, and SARIF reports, and shows --fail-under gating with exit 0 for the hardened profile and exit 1 for the misconfigured profile." />
         </picture>
         <br />
         <strong>HTTP Security Auditor</strong>
@@ -423,7 +423,7 @@ Recorded repository demos use sample data. Select a clip to open its repository.
       <a href="https://github.com/dkupratis-debug/webhook-replay-debugger">
         <picture>
           <source media="(prefers-reduced-motion: reduce)" srcset="assets/demos/posters/webhook-replay-debugger-demo.png" />
-          <img src="assets/demos/webhook-replay-debugger-demo.gif" width="420" alt="Demo of Webhook Replay Debugger. The CLI signs a fictional invoice.paid payload with whsec_demo_fictional_primary, and verify prints valid. The local workbench starts with no events, then Sign and POST /webhook accepts evt_demo_workbench_001 with HTTP 200 accepted. A replay returns HTTP 200 duplicate, and a changed payload returns HTTP 409 conflict. A simulated 503 for evt_demo_retry_503 exhausts retries into the dead-letter queue with reason max_attempts_exhausted. Replaying that entry returns HTTP 200 accepted, marks the event delivered after 6 attempts, and empties the DLQ. The CLI simulate flaky-503-recovery scenario passes after HTTP 503, HTTP 429, and a later HTTP 200." />
+          <img src="assets/demos/webhook-replay-debugger-demo.gif" width="420" alt="Demo of Webhook Replay Debugger. The CLI signs and verifies a fictional payload. The local workbench accepts a first delivery, treats a replay as a duplicate, rejects a conflicting payload, and moves exhausted 503 retries into the dead-letter queue. Replaying that entry succeeds, and the flaky-503-recovery scenario later delivers." />
         </picture>
         <br />
         <strong>Webhook Replay Debugger</strong>

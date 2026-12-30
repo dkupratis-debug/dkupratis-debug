@@ -84,6 +84,24 @@ class ResponsiveArtwork(unittest.TestCase):
             "webhook-replay-debugger-demo",
         ):
             self.assertIn("assets/demos/" + name, samples)
+        self.assertNotIn("whsec_demo_fictional_primary", README)
+        new_alts = [
+            re.search(r'src="assets/demos/' + name + r'\.gif"[^>]* alt="([^"]+)"', README)[1]
+            for name in (
+                "flaskappenhanced-demo",
+                "sla-breach-radar-demo",
+                "http-security-auditor-demo",
+                "webhook-replay-debugger-demo",
+            )
+        ]
+        existing = [
+            alt for alt in re.findall(r'<img src="assets/demos/[^"]+\.gif"[^>]* alt="([^"]+)"', README)
+            if alt not in new_alts
+        ]
+        ceiling = max(len(alt) for alt in existing)
+        for alt in new_alts:
+            self.assertLessEqual(len(alt), ceiling)
+            self.assertGreater(len(alt), 120)
         for name in samples:
             poster = name.replace("/demos/", "/demos/posters/") + ".png"
             block = README.split('src="' + name + '.gif"')[0].rsplit('<picture>', 1)[1]
